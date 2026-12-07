@@ -1,3 +1,4 @@
+HEAD
 # F1 Intelligence
 
 F1 Intelligence is an educational motorsport analytics project. It combines a
@@ -110,3 +111,7 @@ earlier rounds in that test season; the model itself is not refit during that
 season. The 2024 live predictor still uses only 2024 data. The raw and processed
 CSV files are kept under `data`; runtime caches and the SQLite metadata
 database are ignored by Git.
+
+# F1-Intelligence
+AI-powered Formula 1 analytics, race prediction and strategy optimization platform.
+1127cabfa508a2e7ac08c410b38b6b4b4f646e97
