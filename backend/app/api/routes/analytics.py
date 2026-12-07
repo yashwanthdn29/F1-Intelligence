@@ -4,7 +4,7 @@ from math import ceil
 from pathlib import Path
 
 import pandas as pd
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, r2_score
@@ -72,37 +72,45 @@ def load_csv(filename: str):
     return df.to_dict(orient="records")
 
 @router.get("/drivers")
-def get_driver_standings():
-    data = load_csv("driver_standings_2024.csv")
+def get_driver_standings(
+    season: int = Query(2024, ge=2019, le=2026),
+):
+    data = load_csv(f"driver_standings_{season}.csv")
     return {
-        "season": 2024,
+        "season": season,
         "count": len(data),
         "data": data
     }
 
 @router.get("/teams")
-def get_team_standings():
-    data = load_csv("team_standings_2024.csv")
+def get_team_standings(
+    season: int = Query(2024, ge=2019, le=2026),
+):
+    data = load_csv(f"team_standings_{season}.csv")
     return {
-        "season": 2024,
+        "season": season,
         "count": len(data),
         "data": data
     }
 
 @router.get("/races")
-def get_race_summaries():
-    data = load_csv("race_summary_2024.csv")
+def get_race_summaries(
+    season: int = Query(2024, ge=2019, le=2026),
+):
+    data = load_csv(f"race_summary_{season}.csv")
     return {
-        "season": 2024,
+        "season": season,
         "count": len(data),
         "data": data
     }
 
 @router.get("/results")
-def get_race_results():
-    data = load_csv("driver_race_performance_2024.csv")
+def get_race_results(
+    season: int = Query(2024, ge=2019, le=2026),
+):
+    data = load_csv(f"driver_race_performance_{season}.csv")
     return {
-        "season": 2024,
+        "season": season,
         "count": len(data),
         "data": data
     }

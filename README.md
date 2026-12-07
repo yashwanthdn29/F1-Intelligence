@@ -78,6 +78,10 @@ of allowed origins before starting the API.
 - `POST /api/analytics/prediction/predict` — estimate for a driver, grid
   position, and 2024 round
 
+The `drivers`, `teams`, `races`, and `results` endpoints accept an optional
+`season` query parameter from 2019 to 2026; it defaults to 2024 (for example,
+`GET /api/analytics/drivers?season=2026`).
+
 Predictions are rejected when there are not enough earlier classified results.
 The response identifies the latest training round and reports both model and
 grid-baseline MAE so the estimate has context.

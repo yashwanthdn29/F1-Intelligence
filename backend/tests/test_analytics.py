@@ -4,7 +4,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import pandas as pd
-from fastapi import HTTPException
+from fastapi import FastAPI, HTTPException
+from fastapi.testclient import TestClient
 
 from app.api.routes import analytics
 
@@ -161,6 +162,113 @@ class PredictionModelTests(unittest.TestCase):
         self.assertEqual(result["round"], 9)
         self.assertGreaterEqual(result["training_records"], 30)
         self.assertIn("baseline_mae", result)
+
+
+class DashboardSeasonEndpointTests(unittest.TestCase):
+    ENDPOINTS = {
+        "/drivers": "driver_standings",
+        "/teams": "team_standings",
+        "/races": "race_summary",
+        "/results": "driver_race_performance",
+    }
+
+    def setUp(self):
+        self.temp_dir = tempfile.TemporaryDirectory()
+        self.data_dir = Path(self.temp_dir.name)
+        self.data_dir_patch = patch.object(
+            analytics,
+            "DATA_DIR",
+            self.data_dir,
+        )
+        self.data_dir_patch.start()
+
+        for season in (2019, 2024, 2026):
+            for filename_prefix in self.ENDPOINTS.values():
+                pd.DataFrame([
+                    {
+                        "season": season,
+                        "entry": f"{filename_prefix}-{season}-{index}",
+                    }
+                    for index in range(2)
+                ]).to_csv(
+                    self.data_dir
+                    / f"{filename_prefix}_{season}.csv",
+                    index=False,
+                )
+
+        app = FastAPI()
+        app.include_router(
+            analytics.router,
+            prefix="/api/analytics",
+        )
+        self.client = TestClient(app)
+
+    def tearDown(self):
+        self.client.close()
+        self.data_dir_patch.stop()
+        self.temp_dir.cleanup()
+
+    def test_endpoints_load_requested_season_data(self):
+        for endpoint, filename_prefix in self.ENDPOINTS.items():
+            for season in (2019, 2026):
+                with self.subTest(endpoint=endpoint, season=season):
+                    response = self.client.get(
+                        f"/api/analytics{endpoint}",
+                        params={"season": season},
+                    )
+
+                    self.assertEqual(response.status_code, 200)
+                    payload = response.json()
+                    self.assertEqual(payload["season"], season)
+                    self.assertEqual(payload["count"], 2)
+                    self.assertEqual(
+                        payload["data"][0]["entry"],
+                        f"{filename_prefix}-{season}-0",
+                    )
+
+    def test_endpoints_default_to_2024(self):
+        for endpoint, filename_prefix in self.ENDPOINTS.items():
+            with self.subTest(endpoint=endpoint):
+                response = self.client.get(
+                    f"/api/analytics{endpoint}"
+                )
+
+                self.assertEqual(response.status_code, 200)
+                payload = response.json()
+                self.assertEqual(payload["season"], 2024)
+                self.assertEqual(payload["count"], 2)
+                self.assertEqual(
+                    payload["data"][0]["entry"],
+                    f"{filename_prefix}-2024-0",
+                )
+
+    def test_invalid_season_values_return_validation_errors(self):
+        invalid_requests = (
+            ("/drivers", 2018),
+            ("/teams", 2027),
+            ("/races", "not-a-year"),
+            ("/results", 2027),
+        )
+        for endpoint, season in invalid_requests:
+            with self.subTest(endpoint=endpoint, season=season):
+                response = self.client.get(
+                    f"/api/analytics{endpoint}",
+                    params={"season": season},
+                )
+
+                self.assertEqual(response.status_code, 422)
+
+    def test_missing_season_file_preserves_load_csv_error(self):
+        response = self.client.get(
+            "/api/analytics/drivers",
+            params={"season": 2025},
+        )
+
+        self.assertEqual(response.status_code, 503)
+        self.assertEqual(
+            response.json()["detail"],
+            "Dataset not found: driver_standings_2025.csv",
+        )
 
 
 if __name__ == "__main__":
