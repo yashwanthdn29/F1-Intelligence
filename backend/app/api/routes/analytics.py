@@ -73,7 +73,7 @@ def load_csv(filename: str):
 
 @router.get("/drivers")
 def get_driver_standings(
-    season: int = Query(2024, ge=2019, le=2026),
+    season: int = Query(2026, ge=2019, le=2026),
 ):
     data = load_csv(f"driver_standings_{season}.csv")
     return {
@@ -84,7 +84,7 @@ def get_driver_standings(
 
 @router.get("/teams")
 def get_team_standings(
-    season: int = Query(2024, ge=2019, le=2026),
+    season: int = Query(2026, ge=2019, le=2026),
 ):
     data = load_csv(f"team_standings_{season}.csv")
     return {
@@ -95,7 +95,7 @@ def get_team_standings(
 
 @router.get("/races")
 def get_race_summaries(
-    season: int = Query(2024, ge=2019, le=2026),
+    season: int = Query(2026, ge=2019, le=2026),
 ):
     data = load_csv(f"race_summary_{season}.csv")
     return {
@@ -106,7 +106,7 @@ def get_race_summaries(
 
 @router.get("/results")
 def get_race_results(
-    season: int = Query(2024, ge=2019, le=2026),
+    season: int = Query(2026, ge=2019, le=2026),
 ):
     data = load_csv(f"driver_race_performance_{season}.csv")
     return {

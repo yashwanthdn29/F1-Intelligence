@@ -226,7 +226,7 @@ class DashboardSeasonEndpointTests(unittest.TestCase):
                         f"{filename_prefix}-{season}-0",
                     )
 
-    def test_endpoints_default_to_2024(self):
+    def test_endpoints_default_to_2026(self):
         for endpoint, filename_prefix in self.ENDPOINTS.items():
             with self.subTest(endpoint=endpoint):
                 response = self.client.get(
@@ -235,11 +235,11 @@ class DashboardSeasonEndpointTests(unittest.TestCase):
 
                 self.assertEqual(response.status_code, 200)
                 payload = response.json()
-                self.assertEqual(payload["season"], 2024)
+                self.assertEqual(payload["season"], 2026)
                 self.assertEqual(payload["count"], 2)
                 self.assertEqual(
                     payload["data"][0]["entry"],
-                    f"{filename_prefix}-2024-0",
+                    f"{filename_prefix}-2026-0",
                 )
 
     def test_invalid_season_values_return_validation_errors(self):

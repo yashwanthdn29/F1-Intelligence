@@ -15,6 +15,8 @@ import {
 const API = (
   import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/analytics"
 ).replace(/\/+$/, "");
+const DASHBOARD_SEASON = 2026;
+const PREDICTION_SEASON = 2024;
 
 interface Driver {
   driver: string;
@@ -108,6 +110,7 @@ interface PredictionResult {
 
 function App() {
   const [drivers, setDrivers] = useState<Driver[]>([]);
+  const [predictionDrivers, setPredictionDrivers] = useState<Driver[]>([]);
   const [teams, setTeams] = useState<Team[]>([]);
   const [races, setRaces] = useState<Race[]>([]);
   const [results, setResults] = useState<RaceResult[]>([]);
@@ -137,22 +140,36 @@ function App() {
 
   const fetchDashboardData = useCallback(
     () => Promise.all([
-      axios.get<{ data: Driver[] }>(`${API}/drivers`),
-      axios.get<{ data: Team[] }>(`${API}/teams`),
-      axios.get<{ data: Race[] }>(`${API}/races`),
-      axios.get<{ data: RaceResult[] }>(`${API}/results`)
+      axios.get<{ data: Driver[] }>(`${API}/drivers`, {
+        params: { season: DASHBOARD_SEASON }
+      }),
+      axios.get<{ data: Team[] }>(`${API}/teams`, {
+        params: { season: DASHBOARD_SEASON }
+      }),
+      axios.get<{ data: Race[] }>(`${API}/races`, {
+        params: { season: DASHBOARD_SEASON }
+      }),
+      axios.get<{ data: RaceResult[] }>(`${API}/results`, {
+        params: { season: DASHBOARD_SEASON }
+      }),
+      axios.get<{ data: Driver[] }>(`${API}/drivers`, {
+        params: { season: PREDICTION_SEASON }
+      })
     ]),
     []
   );
 
   const applyDashboardData = useCallback(
-    ([driverResponse, teamResponse, raceResponse, resultResponse]:
+    ([driverResponse, teamResponse, raceResponse, resultResponse,
+      predictionDriverResponse]:
       Awaited<ReturnType<typeof fetchDashboardData>>) => {
       const loadedDrivers = driverResponse.data.data;
       const loadedTeams = teamResponse.data.data;
       const loadedRaces = raceResponse.data.data;
+      const loadedPredictionDrivers = predictionDriverResponse.data.data;
 
       setDrivers(loadedDrivers);
+      setPredictionDrivers(loadedPredictionDrivers);
       setTeams(loadedTeams);
       setRaces(loadedRaces);
       setResults(resultResponse.data.data);
@@ -160,8 +177,11 @@ function App() {
       if (loadedDrivers.length > 1) {
         setDriverOne(loadedDrivers[0].driver);
         setDriverTwo(loadedDrivers[1].driver);
+      }
+
+      if (loadedPredictionDrivers.length > 0) {
         setPredictionDriver(
-          (current: string) => current || loadedDrivers[0].driver
+          (current: string) => current || loadedPredictionDrivers[0].driver
         );
       }
 
@@ -412,7 +432,7 @@ function App() {
         <h2>Preparing the race data</h2>
 
         <p className="muted">
-          Connecting to the 2024 season dataset...
+          Connecting to the {DASHBOARD_SEASON} season dataset...
         </p>
 
         <div className="loading-line">
@@ -471,7 +491,7 @@ function App() {
         <div className="topbar-right">
           <span className="season-pill">
             <span className="status-dot" />
-            HISTORICAL DATA / 2024
+            HISTORICAL DATA / {DASHBOARD_SEASON}
           </span>
 
           <button
@@ -536,7 +556,7 @@ function App() {
             </div>
 
             <p>Historical season dataset</p>
-            <strong>2024 SEASON</strong>
+            <strong>{DASHBOARD_SEASON} SEASON</strong>
           </div>
         </aside>
 
@@ -599,7 +619,7 @@ function App() {
               <div className="hero-photo-shade" />
 
               <div className="hero-photo-label">
-                <span>RACE VISUALIZATION / 2024</span>
+                <span>RACE VISUALIZATION / {DASHBOARD_SEASON}</span>
                 <strong>PRECISION IN EVERY LAP</strong>
               </div>
             </div>
@@ -619,7 +639,7 @@ function App() {
             </div>
 
             <span className="section-note">
-              2024 SEASON DATA · JOLPICA API
+              {DASHBOARD_SEASON} SEASON DATA · JOLPICA API
             </span>
           </div>
 
@@ -670,7 +690,7 @@ function App() {
               <h3>{champion?.driver || "—"}</h3>
 
               <p className="leader-team">
-                {champion?.team || "2024 season leader"}
+                {champion?.team || `${DASHBOARD_SEASON} season leader`}
               </p>
 
               <div className="leader-score">
@@ -707,7 +727,7 @@ function App() {
               </h3>
 
               <p className="leader-team">
-                2024 constructor standings
+                {DASHBOARD_SEASON} constructor standings
               </p>
 
               <div className="leader-score">
@@ -733,7 +753,7 @@ function App() {
             <SectionHeading
               index="01"
               title="Driver championship"
-              subtitle="Top 10 drivers ranked by 2024 race-result points"
+              subtitle={`Top 10 drivers ranked by ${DASHBOARD_SEASON} race-result points`}
             />
 
             <div className="chart-wrap chart-tall">
@@ -1141,8 +1161,8 @@ function App() {
                 <h2>AI race position predictor</h2>
 
                 <p>
-                  Explore an experimental machine-learning
-                  estimate using historical race data.
+                  This experimental model uses {PREDICTION_SEASON} race data,
+                  separate from the {DASHBOARD_SEASON} dashboard dataset.
                 </p>
               </div>
 
@@ -1163,7 +1183,7 @@ function App() {
                 >
                   <option value="">Select driver</option>
 
-                  {drivers.map(driver => (
+                  {predictionDrivers.map(driver => (
                     <option
                       key={driver.driver}
                       value={driver.driver}
@@ -1561,7 +1581,7 @@ function App() {
             <SectionHeading
               index="04"
               title="Constructor standings"
-              subtitle="2024 team performance leaderboard"
+              subtitle={`${DASHBOARD_SEASON} team performance leaderboard`}
             />
 
             <DataTable
@@ -1620,7 +1640,7 @@ function App() {
               <strong>ABOUT THIS DATASET</strong>
 
               <p>
-                This dashboard analyses historical 2024
+                This dashboard analyses historical {DASHBOARD_SEASON}
                 Formula 1 race-result data collected from
                 the Jolpica API. It includes driver and
                 constructor standings, race classifications,
@@ -1631,7 +1651,7 @@ function App() {
               </p>
             </div>
 
-            <span className="source-year">2024</span>
+            <span className="source-year">{DASHBOARD_SEASON}</span>
           </section>
 
           {/* FOOTER */}
@@ -1641,7 +1661,7 @@ function App() {
             </div>
 
             <span>
-              HISTORICAL FORMULA 1 ANALYTICS · 2024 SEASON
+              HISTORICAL FORMULA 1 ANALYTICS · {DASHBOARD_SEASON} SEASON
             </span>
 
             <a href="#overview">
@@ -1682,7 +1702,7 @@ function StatCard({
 
       <div className="stat-bottom">
         <span className="stat-accent" />
-        <span>2024 SEASON</span>
+        <span>{DASHBOARD_SEASON} SEASON</span>
       </div>
     </div>
   );

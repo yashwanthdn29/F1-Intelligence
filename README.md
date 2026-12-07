@@ -2,15 +2,16 @@ HEAD
 # F1 Intelligence
 
 F1 Intelligence is an educational motorsport analytics project. It combines a
-React dashboard, a FastAPI service, a reproducible 2024 results pipeline, and an
-experimental finishing-position model.
+React dashboard, a FastAPI service, a reproducible 2019–2026 results pipeline,
+and an experimental finishing-position model.
 
 ## What it includes
 
 - Driver and constructor standings, race summaries, and race-by-race analysis.
 - Driver comparisons, a pit-stop strategy simulator, and a race-position model.
 - Data ingestion from the [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/).
-- CSV-based processed data for the 2024 season.
+- CSV-based processed data for the 2019–2026 seasons, with the dashboard
+  defaulting to 2026.
 - A Random Forest model using starting grid and only prior driver results.
 - Chronological evaluation on the last 20% of race rounds, compared with a
   starting-grid-position baseline.
@@ -38,8 +39,8 @@ py -3.13 -m venv .venv
 python -m pip install -r backend\requirements.txt
 ```
 
-The processed 2024 CSV files are included. To download and process the
-2019–2026 seasons from the Jolpica API:
+The processed 2019–2026 CSV files are included. To refresh them from the
+Jolpica API:
 
 ```powershell
 python data-science\ingestion\download_season_data.py --start-year 2019 --end-year 2026
@@ -79,7 +80,7 @@ of allowed origins before starting the API.
   position, and 2024 round
 
 The `drivers`, `teams`, `races`, and `results` endpoints accept an optional
-`season` query parameter from 2019 to 2026; it defaults to 2024 (for example,
+`season` query parameter from 2019 to 2026; it defaults to 2026 (for example,
 `GET /api/analytics/drivers?season=2026`).
 
 Predictions are rejected when there are not enough earlier classified results.
