@@ -1,0 +1,5 @@
+fastapi>=0.110,<1
+pandas>=2.2,<4
+requests>=2.31,<3
+scikit-learn>=1.4,<2
+uvicorn[standard]>=0.29,<1

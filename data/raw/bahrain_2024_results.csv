@@ -1,0 +1,21 @@
+season,round,race_name,date,driver,driver_code,team,grid_position,finish_position,points,status
+2024,1,Bahrain Grand Prix,2024-03-02,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Sergio Pérez,PER,Red Bull,5,2,18,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Carlos Sainz,SAI,Ferrari,4,3,15,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Charles Leclerc,LEC,Ferrari,2,4,12,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,George Russell,RUS,Mercedes,3,5,10,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Lando Norris,NOR,McLaren,7,6,8,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Lewis Hamilton,HAM,Mercedes,9,7,6,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Oscar Piastri,PIA,McLaren,8,8,4,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Fernando Alonso,ALO,Aston Martin,6,9,2,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Lance Stroll,STR,Aston Martin,12,10,1,Finished
+2024,1,Bahrain Grand Prix,2024-03-02,Guanyu Zhou,ZHO,Sauber,17,11,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Kevin Magnussen,MAG,Haas F1 Team,15,12,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Daniel Ricciardo,RIC,RB F1 Team,14,13,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Yuki Tsunoda,TSU,RB F1 Team,11,14,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Alexander Albon,ALB,Williams,13,15,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Nico Hülkenberg,HUL,Haas F1 Team,10,16,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Esteban Ocon,OCO,Alpine F1 Team,19,17,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Pierre Gasly,GAS,Alpine F1 Team,20,18,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Valtteri Bottas,BOT,Sauber,16,19,0,Lapped
+2024,1,Bahrain Grand Prix,2024-03-02,Logan Sargeant,SAR,Williams,18,20,0,Lapped

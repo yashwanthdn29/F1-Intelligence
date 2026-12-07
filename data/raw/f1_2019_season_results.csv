@@ -1,0 +1,421 @@
+season,round,race_name,date,driver,driver_code,team,grid_position,finish_position,points,status
+2019,1,Australian Grand Prix,2019-03-17,Valtteri Bottas,BOT,Mercedes,2,1,26,Finished
+2019,1,Australian Grand Prix,2019-03-17,Lewis Hamilton,HAM,Mercedes,1,2,18,Finished
+2019,1,Australian Grand Prix,2019-03-17,Max Verstappen,VER,Red Bull,4,3,15,Finished
+2019,1,Australian Grand Prix,2019-03-17,Sebastian Vettel,VET,Ferrari,3,4,12,Finished
+2019,1,Australian Grand Prix,2019-03-17,Charles Leclerc,LEC,Ferrari,5,5,10,Finished
+2019,1,Australian Grand Prix,2019-03-17,Kevin Magnussen,MAG,Haas F1 Team,7,6,8,Finished
+2019,1,Australian Grand Prix,2019-03-17,Nico Hülkenberg,HUL,Renault,11,7,6,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Kimi Räikkönen,RAI,Alfa Romeo,9,8,4,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Lance Stroll,STR,Racing Point,16,9,2,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Daniil Kvyat,KVY,Toro Rosso,15,10,1,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Pierre Gasly,GAS,Red Bull,17,11,0,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Lando Norris,NOR,McLaren,8,12,0,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Sergio Pérez,PER,Racing Point,10,13,0,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Alexander Albon,ALB,Toro Rosso,13,14,0,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,Antonio Giovinazzi,GIO,Alfa Romeo,14,15,0,+1 Lap
+2019,1,Australian Grand Prix,2019-03-17,George Russell,RUS,Williams,19,16,0,+2 Laps
+2019,1,Australian Grand Prix,2019-03-17,Robert Kubica,KUB,Williams,20,17,0,+3 Laps
+2019,1,Australian Grand Prix,2019-03-17,Romain Grosjean,GRO,Haas F1 Team,6,18,0,Wheel
+2019,1,Australian Grand Prix,2019-03-17,Daniel Ricciardo,RIC,Renault,12,19,0,Damage
+2019,1,Australian Grand Prix,2019-03-17,Carlos Sainz,SAI,McLaren,18,20,0,Engine
+2019,2,Bahrain Grand Prix,2019-03-31,Lewis Hamilton,HAM,Mercedes,3,1,25,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Valtteri Bottas,BOT,Mercedes,4,2,18,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Charles Leclerc,LEC,Ferrari,1,3,16,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Max Verstappen,VER,Red Bull,5,4,12,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Sebastian Vettel,VET,Ferrari,2,5,10,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Lando Norris,NOR,McLaren,9,6,8,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Kimi Räikkönen,RAI,Alfa Romeo,8,7,6,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Pierre Gasly,GAS,Red Bull,13,8,4,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Alexander Albon,ALB,Toro Rosso,12,9,2,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Sergio Pérez,PER,Racing Point,14,10,1,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Antonio Giovinazzi,GIO,Alfa Romeo,16,11,0,Finished
+2019,2,Bahrain Grand Prix,2019-03-31,Daniil Kvyat,KVY,Toro Rosso,15,12,0,+1 Lap
+2019,2,Bahrain Grand Prix,2019-03-31,Kevin Magnussen,MAG,Haas F1 Team,6,13,0,+1 Lap
+2019,2,Bahrain Grand Prix,2019-03-31,Lance Stroll,STR,Racing Point,18,14,0,+1 Lap
+2019,2,Bahrain Grand Prix,2019-03-31,George Russell,RUS,Williams,19,15,0,+1 Lap
+2019,2,Bahrain Grand Prix,2019-03-31,Robert Kubica,KUB,Williams,20,16,0,+2 Laps
+2019,2,Bahrain Grand Prix,2019-03-31,Nico Hülkenberg,HUL,Renault,17,17,0,Engine
+2019,2,Bahrain Grand Prix,2019-03-31,Daniel Ricciardo,RIC,Renault,10,18,0,Out of fuel
+2019,2,Bahrain Grand Prix,2019-03-31,Carlos Sainz,SAI,McLaren,7,19,0,Collision damage
+2019,2,Bahrain Grand Prix,2019-03-31,Romain Grosjean,GRO,Haas F1 Team,11,20,0,Retired
+2019,3,Chinese Grand Prix,2019-04-14,Lewis Hamilton,HAM,Mercedes,2,1,25,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Valtteri Bottas,BOT,Mercedes,1,2,18,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Sebastian Vettel,VET,Ferrari,3,3,15,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Max Verstappen,VER,Red Bull,5,4,12,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Charles Leclerc,LEC,Ferrari,4,5,10,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Pierre Gasly,GAS,Red Bull,6,6,9,Finished
+2019,3,Chinese Grand Prix,2019-04-14,Daniel Ricciardo,RIC,Renault,7,7,6,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Sergio Pérez,PER,Racing Point,12,8,4,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Kimi Räikkönen,RAI,Alfa Romeo,13,9,2,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Alexander Albon,ALB,Toro Rosso,0,10,1,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Romain Grosjean,GRO,Haas F1 Team,10,11,0,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Lance Stroll,STR,Racing Point,16,12,0,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Kevin Magnussen,MAG,Haas F1 Team,9,13,0,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Carlos Sainz,SAI,McLaren,14,14,0,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,Antonio Giovinazzi,GIO,Alfa Romeo,19,15,0,+1 Lap
+2019,3,Chinese Grand Prix,2019-04-14,George Russell,RUS,Williams,17,16,0,+2 Laps
+2019,3,Chinese Grand Prix,2019-04-14,Robert Kubica,KUB,Williams,18,17,0,+2 Laps
+2019,3,Chinese Grand Prix,2019-04-14,Lando Norris,NOR,McLaren,15,18,0,Collision
+2019,3,Chinese Grand Prix,2019-04-14,Daniil Kvyat,KVY,Toro Rosso,11,19,0,Collision
+2019,3,Chinese Grand Prix,2019-04-14,Nico Hülkenberg,HUL,Renault,8,20,0,Power Unit
+2019,4,Azerbaijan Grand Prix,2019-04-28,Valtteri Bottas,BOT,Mercedes,1,1,25,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Lewis Hamilton,HAM,Mercedes,2,2,18,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Sebastian Vettel,VET,Ferrari,3,3,15,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Max Verstappen,VER,Red Bull,4,4,12,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Charles Leclerc,LEC,Ferrari,8,5,11,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Sergio Pérez,PER,Racing Point,5,6,8,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Carlos Sainz,SAI,McLaren,9,7,6,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Lando Norris,NOR,McLaren,7,8,4,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Lance Stroll,STR,Racing Point,13,9,2,Finished
+2019,4,Azerbaijan Grand Prix,2019-04-28,Kimi Räikkönen,RAI,Alfa Romeo,0,10,1,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,Alexander Albon,ALB,Toro Rosso,11,11,0,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,Antonio Giovinazzi,GIO,Alfa Romeo,17,12,0,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,Kevin Magnussen,MAG,Haas F1 Team,12,13,0,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,Nico Hülkenberg,HUL,Renault,15,14,0,+1 Lap
+2019,4,Azerbaijan Grand Prix,2019-04-28,George Russell,RUS,Williams,16,15,0,+2 Laps
+2019,4,Azerbaijan Grand Prix,2019-04-28,Robert Kubica,KUB,Williams,0,16,0,+2 Laps
+2019,4,Azerbaijan Grand Prix,2019-04-28,Pierre Gasly,GAS,Red Bull,0,17,0,Transmission
+2019,4,Azerbaijan Grand Prix,2019-04-28,Romain Grosjean,GRO,Haas F1 Team,14,18,0,Brakes
+2019,4,Azerbaijan Grand Prix,2019-04-28,Daniil Kvyat,KVY,Toro Rosso,6,19,0,Collision
+2019,4,Azerbaijan Grand Prix,2019-04-28,Daniel Ricciardo,RIC,Renault,10,20,0,Collision
+2019,5,Spanish Grand Prix,2019-05-12,Lewis Hamilton,HAM,Mercedes,2,1,26,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Valtteri Bottas,BOT,Mercedes,1,2,18,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Max Verstappen,VER,Red Bull,4,3,15,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Sebastian Vettel,VET,Ferrari,3,4,12,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Charles Leclerc,LEC,Ferrari,5,5,10,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Pierre Gasly,GAS,Red Bull,6,6,8,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Kevin Magnussen,MAG,Haas F1 Team,8,7,6,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Carlos Sainz,SAI,McLaren,12,8,4,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Daniil Kvyat,KVY,Toro Rosso,9,9,2,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Romain Grosjean,GRO,Haas F1 Team,7,10,1,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Alexander Albon,ALB,Toro Rosso,11,11,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Daniel Ricciardo,RIC,Renault,13,12,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Nico Hülkenberg,HUL,Renault,0,13,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Kimi Räikkönen,RAI,Alfa Romeo,14,14,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Sergio Pérez,PER,Racing Point,15,15,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,Antonio Giovinazzi,GIO,Alfa Romeo,18,16,0,Finished
+2019,5,Spanish Grand Prix,2019-05-12,George Russell,RUS,Williams,19,17,0,+1 Lap
+2019,5,Spanish Grand Prix,2019-05-12,Robert Kubica,KUB,Williams,17,18,0,+1 Lap
+2019,5,Spanish Grand Prix,2019-05-12,Lance Stroll,STR,Racing Point,16,19,0,Collision
+2019,5,Spanish Grand Prix,2019-05-12,Lando Norris,NOR,McLaren,10,20,0,Collision
+2019,6,Monaco Grand Prix,2019-05-26,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Sebastian Vettel,VET,Ferrari,4,2,18,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Valtteri Bottas,BOT,Mercedes,2,3,15,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Max Verstappen,VER,Red Bull,3,4,12,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Pierre Gasly,GAS,Red Bull,8,5,11,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Carlos Sainz,SAI,McLaren,9,6,8,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Daniil Kvyat,KVY,Toro Rosso,7,7,6,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Alexander Albon,ALB,Toro Rosso,10,8,4,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Daniel Ricciardo,RIC,Renault,6,9,2,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Romain Grosjean,GRO,Haas F1 Team,13,10,1,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Lando Norris,NOR,McLaren,12,11,0,Finished
+2019,6,Monaco Grand Prix,2019-05-26,Sergio Pérez,PER,Racing Point,16,12,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Nico Hülkenberg,HUL,Renault,11,13,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Kevin Magnussen,MAG,Haas F1 Team,5,14,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,George Russell,RUS,Williams,19,15,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Lance Stroll,STR,Racing Point,17,16,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Kimi Räikkönen,RAI,Alfa Romeo,14,17,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Robert Kubica,KUB,Williams,20,18,0,+1 Lap
+2019,6,Monaco Grand Prix,2019-05-26,Antonio Giovinazzi,GIO,Alfa Romeo,18,19,0,+2 Laps
+2019,6,Monaco Grand Prix,2019-05-26,Charles Leclerc,LEC,Ferrari,15,20,0,Collision
+2019,7,Canadian Grand Prix,2019-06-09,Lewis Hamilton,HAM,Mercedes,2,1,25,Finished
+2019,7,Canadian Grand Prix,2019-06-09,Sebastian Vettel,VET,Ferrari,1,2,18,Finished
+2019,7,Canadian Grand Prix,2019-06-09,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2019,7,Canadian Grand Prix,2019-06-09,Valtteri Bottas,BOT,Mercedes,6,4,13,Finished
+2019,7,Canadian Grand Prix,2019-06-09,Max Verstappen,VER,Red Bull,9,5,10,Finished
+2019,7,Canadian Grand Prix,2019-06-09,Daniel Ricciardo,RIC,Renault,4,6,8,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Nico Hülkenberg,HUL,Renault,7,7,6,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Pierre Gasly,GAS,Red Bull,5,8,4,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Lance Stroll,STR,Racing Point,17,9,2,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Daniil Kvyat,KVY,Toro Rosso,10,10,1,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Carlos Sainz,SAI,McLaren,11,11,0,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Sergio Pérez,PER,Racing Point,15,12,0,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Antonio Giovinazzi,GIO,Alfa Romeo,12,13,0,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Romain Grosjean,GRO,Haas F1 Team,14,14,0,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,Kimi Räikkönen,RAI,Alfa Romeo,16,15,0,+1 Lap
+2019,7,Canadian Grand Prix,2019-06-09,George Russell,RUS,Williams,18,16,0,+2 Laps
+2019,7,Canadian Grand Prix,2019-06-09,Kevin Magnussen,MAG,Haas F1 Team,0,17,0,+2 Laps
+2019,7,Canadian Grand Prix,2019-06-09,Robert Kubica,KUB,Williams,19,18,0,+3 Laps
+2019,7,Canadian Grand Prix,2019-06-09,Alexander Albon,ALB,Toro Rosso,13,19,0,Collision damage
+2019,7,Canadian Grand Prix,2019-06-09,Lando Norris,NOR,McLaren,8,20,0,Suspension
+2019,8,French Grand Prix,2019-06-23,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished
+2019,8,French Grand Prix,2019-06-23,Valtteri Bottas,BOT,Mercedes,2,2,18,Finished
+2019,8,French Grand Prix,2019-06-23,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2019,8,French Grand Prix,2019-06-23,Max Verstappen,VER,Red Bull,4,4,12,Finished
+2019,8,French Grand Prix,2019-06-23,Sebastian Vettel,VET,Ferrari,7,5,11,Finished
+2019,8,French Grand Prix,2019-06-23,Carlos Sainz,SAI,McLaren,6,6,8,Finished
+2019,8,French Grand Prix,2019-06-23,Kimi Räikkönen,RAI,Alfa Romeo,12,7,6,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Nico Hülkenberg,HUL,Renault,13,8,4,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Lando Norris,NOR,McLaren,5,9,2,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Pierre Gasly,GAS,Red Bull,9,10,1,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Daniel Ricciardo,RIC,Renault,8,11,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Sergio Pérez,PER,Racing Point,14,12,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Lance Stroll,STR,Racing Point,17,13,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Daniil Kvyat,KVY,Toro Rosso,19,14,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Alexander Albon,ALB,Toro Rosso,11,15,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Antonio Giovinazzi,GIO,Alfa Romeo,10,16,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Kevin Magnussen,MAG,Haas F1 Team,15,17,0,+1 Lap
+2019,8,French Grand Prix,2019-06-23,Robert Kubica,KUB,Williams,18,18,0,+2 Laps
+2019,8,French Grand Prix,2019-06-23,George Russell,RUS,Williams,20,19,0,+2 Laps
+2019,8,French Grand Prix,2019-06-23,Romain Grosjean,GRO,Haas F1 Team,16,20,0,Retired
+2019,9,Austrian Grand Prix,2019-06-30,Max Verstappen,VER,Red Bull,2,1,26,Finished
+2019,9,Austrian Grand Prix,2019-06-30,Charles Leclerc,LEC,Ferrari,1,2,18,Finished
+2019,9,Austrian Grand Prix,2019-06-30,Valtteri Bottas,BOT,Mercedes,3,3,15,Finished
+2019,9,Austrian Grand Prix,2019-06-30,Sebastian Vettel,VET,Ferrari,9,4,12,Finished
+2019,9,Austrian Grand Prix,2019-06-30,Lewis Hamilton,HAM,Mercedes,4,5,10,Finished
+2019,9,Austrian Grand Prix,2019-06-30,Lando Norris,NOR,McLaren,5,6,8,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Pierre Gasly,GAS,Red Bull,8,7,6,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Carlos Sainz,SAI,McLaren,19,8,4,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Kimi Räikkönen,RAI,Alfa Romeo,6,9,2,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Antonio Giovinazzi,GIO,Alfa Romeo,7,10,1,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Sergio Pérez,PER,Racing Point,13,11,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Daniel Ricciardo,RIC,Renault,12,12,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Nico Hülkenberg,HUL,Renault,15,13,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Lance Stroll,STR,Racing Point,14,14,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Alexander Albon,ALB,Toro Rosso,18,15,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Romain Grosjean,GRO,Haas F1 Team,11,16,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,Daniil Kvyat,KVY,Toro Rosso,16,17,0,+1 Lap
+2019,9,Austrian Grand Prix,2019-06-30,George Russell,RUS,Williams,0,18,0,+2 Laps
+2019,9,Austrian Grand Prix,2019-06-30,Kevin Magnussen,MAG,Haas F1 Team,10,19,0,+2 Laps
+2019,9,Austrian Grand Prix,2019-06-30,Robert Kubica,KUB,Williams,17,20,0,+3 Laps
+2019,10,British Grand Prix,2019-07-14,Lewis Hamilton,HAM,Mercedes,2,1,26,Finished
+2019,10,British Grand Prix,2019-07-14,Valtteri Bottas,BOT,Mercedes,1,2,18,Finished
+2019,10,British Grand Prix,2019-07-14,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2019,10,British Grand Prix,2019-07-14,Pierre Gasly,GAS,Red Bull,5,4,12,Finished
+2019,10,British Grand Prix,2019-07-14,Max Verstappen,VER,Red Bull,4,5,10,Finished
+2019,10,British Grand Prix,2019-07-14,Carlos Sainz,SAI,McLaren,13,6,8,Finished
+2019,10,British Grand Prix,2019-07-14,Daniel Ricciardo,RIC,Renault,7,7,6,Finished
+2019,10,British Grand Prix,2019-07-14,Kimi Räikkönen,RAI,Alfa Romeo,12,8,4,Finished
+2019,10,British Grand Prix,2019-07-14,Daniil Kvyat,KVY,Toro Rosso,17,9,2,Finished
+2019,10,British Grand Prix,2019-07-14,Nico Hülkenberg,HUL,Renault,10,10,1,Finished
+2019,10,British Grand Prix,2019-07-14,Lando Norris,NOR,McLaren,8,11,0,Finished
+2019,10,British Grand Prix,2019-07-14,Alexander Albon,ALB,Toro Rosso,9,12,0,Finished
+2019,10,British Grand Prix,2019-07-14,Lance Stroll,STR,Racing Point,18,13,0,Finished
+2019,10,British Grand Prix,2019-07-14,George Russell,RUS,Williams,19,14,0,+1 Lap
+2019,10,British Grand Prix,2019-07-14,Robert Kubica,KUB,Williams,20,15,0,+1 Lap
+2019,10,British Grand Prix,2019-07-14,Sebastian Vettel,VET,Ferrari,6,16,0,+1 Lap
+2019,10,British Grand Prix,2019-07-14,Sergio Pérez,PER,Racing Point,15,17,0,+1 Lap
+2019,10,British Grand Prix,2019-07-14,Antonio Giovinazzi,GIO,Alfa Romeo,11,18,0,Spun off
+2019,10,British Grand Prix,2019-07-14,Romain Grosjean,GRO,Haas F1 Team,14,19,0,Collision
+2019,10,British Grand Prix,2019-07-14,Kevin Magnussen,MAG,Haas F1 Team,16,20,0,Collision
+2019,11,German Grand Prix,2019-07-28,Max Verstappen,VER,Red Bull,2,1,26,Finished
+2019,11,German Grand Prix,2019-07-28,Sebastian Vettel,VET,Ferrari,20,2,18,Finished
+2019,11,German Grand Prix,2019-07-28,Daniil Kvyat,KVY,Toro Rosso,14,3,15,Finished
+2019,11,German Grand Prix,2019-07-28,Lance Stroll,STR,Racing Point,15,4,12,Finished
+2019,11,German Grand Prix,2019-07-28,Carlos Sainz,SAI,McLaren,7,5,10,Finished
+2019,11,German Grand Prix,2019-07-28,Alexander Albon,ALB,Toro Rosso,16,6,8,Finished
+2019,11,German Grand Prix,2019-07-28,Romain Grosjean,GRO,Haas F1 Team,6,7,6,Finished
+2019,11,German Grand Prix,2019-07-28,Kevin Magnussen,MAG,Haas F1 Team,12,8,4,Finished
+2019,11,German Grand Prix,2019-07-28,Lewis Hamilton,HAM,Mercedes,1,9,2,Finished
+2019,11,German Grand Prix,2019-07-28,Robert Kubica,KUB,Williams,18,10,1,Finished
+2019,11,German Grand Prix,2019-07-28,George Russell,RUS,Williams,17,11,0,Finished
+2019,11,German Grand Prix,2019-07-28,Kimi Räikkönen,RAI,Alfa Romeo,5,12,0,Finished
+2019,11,German Grand Prix,2019-07-28,Antonio Giovinazzi,GIO,Alfa Romeo,11,13,0,Finished
+2019,11,German Grand Prix,2019-07-28,Pierre Gasly,GAS,Red Bull,4,14,0,Collision
+2019,11,German Grand Prix,2019-07-28,Valtteri Bottas,BOT,Mercedes,3,15,0,Accident
+2019,11,German Grand Prix,2019-07-28,Nico Hülkenberg,HUL,Renault,9,16,0,Accident
+2019,11,German Grand Prix,2019-07-28,Charles Leclerc,LEC,Ferrari,10,17,0,Accident
+2019,11,German Grand Prix,2019-07-28,Lando Norris,NOR,McLaren,19,18,0,Power loss
+2019,11,German Grand Prix,2019-07-28,Daniel Ricciardo,RIC,Renault,13,19,0,Exhaust
+2019,11,German Grand Prix,2019-07-28,Sergio Pérez,PER,Racing Point,8,20,0,Spun off
+2019,12,Hungarian Grand Prix,2019-08-04,Lewis Hamilton,HAM,Mercedes,3,1,25,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,Max Verstappen,VER,Red Bull,1,2,19,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,Sebastian Vettel,VET,Ferrari,5,3,15,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,Charles Leclerc,LEC,Ferrari,4,4,12,Finished
+2019,12,Hungarian Grand Prix,2019-08-04,Carlos Sainz,SAI,McLaren,8,5,10,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Pierre Gasly,GAS,Red Bull,6,6,8,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Kimi Räikkönen,RAI,Alfa Romeo,10,7,6,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Valtteri Bottas,BOT,Mercedes,2,8,4,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Lando Norris,NOR,McLaren,7,9,2,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Alexander Albon,ALB,Toro Rosso,12,10,1,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Sergio Pérez,PER,Racing Point,16,11,0,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Nico Hülkenberg,HUL,Renault,11,12,0,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Kevin Magnussen,MAG,Haas F1 Team,14,13,0,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Daniel Ricciardo,RIC,Renault,20,14,0,+1 Lap
+2019,12,Hungarian Grand Prix,2019-08-04,Daniil Kvyat,KVY,Toro Rosso,13,15,0,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,George Russell,RUS,Williams,15,16,0,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,Lance Stroll,STR,Racing Point,18,17,0,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,Antonio Giovinazzi,GIO,Alfa Romeo,17,18,0,+2 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,Robert Kubica,KUB,Williams,19,19,0,+3 Laps
+2019,12,Hungarian Grand Prix,2019-08-04,Romain Grosjean,GRO,Haas F1 Team,9,20,0,Water pressure
+2019,13,Belgian Grand Prix,2019-09-01,Charles Leclerc,LEC,Ferrari,1,1,25,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Lewis Hamilton,HAM,Mercedes,3,2,18,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Valtteri Bottas,BOT,Mercedes,4,3,15,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Sebastian Vettel,VET,Ferrari,2,4,13,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Alexander Albon,ALB,Red Bull,17,5,10,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Sergio Pérez,PER,Racing Point,7,6,8,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Daniil Kvyat,KVY,Toro Rosso,19,7,6,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Nico Hülkenberg,HUL,Renault,12,8,4,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Pierre Gasly,GAS,Toro Rosso,13,9,2,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Lance Stroll,STR,Racing Point,16,10,1,Finished
+2019,13,Belgian Grand Prix,2019-09-01,Lando Norris,NOR,McLaren,11,11,0,Engine
+2019,13,Belgian Grand Prix,2019-09-01,Kevin Magnussen,MAG,Haas F1 Team,8,12,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,Romain Grosjean,GRO,Haas F1 Team,9,13,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,Daniel Ricciardo,RIC,Renault,10,14,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,George Russell,RUS,Williams,14,15,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,Kimi Räikkönen,RAI,Alfa Romeo,6,16,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,Robert Kubica,KUB,Williams,0,17,0,+1 Lap
+2019,13,Belgian Grand Prix,2019-09-01,Antonio Giovinazzi,GIO,Alfa Romeo,18,18,0,Accident
+2019,13,Belgian Grand Prix,2019-09-01,Carlos Sainz,SAI,McLaren,15,19,0,Power loss
+2019,13,Belgian Grand Prix,2019-09-01,Max Verstappen,VER,Red Bull,5,20,0,Accident
+2019,14,Italian Grand Prix,2019-09-08,Charles Leclerc,LEC,Ferrari,1,1,25,Finished
+2019,14,Italian Grand Prix,2019-09-08,Valtteri Bottas,BOT,Mercedes,3,2,18,Finished
+2019,14,Italian Grand Prix,2019-09-08,Lewis Hamilton,HAM,Mercedes,2,3,16,Finished
+2019,14,Italian Grand Prix,2019-09-08,Daniel Ricciardo,RIC,Renault,5,4,12,Finished
+2019,14,Italian Grand Prix,2019-09-08,Nico Hülkenberg,HUL,Renault,6,5,10,Finished
+2019,14,Italian Grand Prix,2019-09-08,Alexander Albon,ALB,Red Bull,8,6,8,Finished
+2019,14,Italian Grand Prix,2019-09-08,Sergio Pérez,PER,Racing Point,18,7,6,Finished
+2019,14,Italian Grand Prix,2019-09-08,Max Verstappen,VER,Red Bull,19,8,4,Finished
+2019,14,Italian Grand Prix,2019-09-08,Antonio Giovinazzi,GIO,Alfa Romeo,10,9,2,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Lando Norris,NOR,McLaren,16,10,1,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Pierre Gasly,GAS,Toro Rosso,17,11,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Lance Stroll,STR,Racing Point,9,12,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Sebastian Vettel,VET,Ferrari,4,13,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,George Russell,RUS,Williams,14,14,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Kimi Räikkönen,RAI,Alfa Romeo,0,15,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Romain Grosjean,GRO,Haas F1 Team,13,16,0,+1 Lap
+2019,14,Italian Grand Prix,2019-09-08,Robert Kubica,KUB,Williams,15,17,0,+2 Laps
+2019,14,Italian Grand Prix,2019-09-08,Kevin Magnussen,MAG,Haas F1 Team,11,18,0,Hydraulics
+2019,14,Italian Grand Prix,2019-09-08,Daniil Kvyat,KVY,Toro Rosso,12,19,0,Engine
+2019,14,Italian Grand Prix,2019-09-08,Carlos Sainz,SAI,McLaren,7,20,0,Wheel
+2019,15,Singapore Grand Prix,2019-09-22,Sebastian Vettel,VET,Ferrari,3,1,25,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Charles Leclerc,LEC,Ferrari,1,2,18,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Max Verstappen,VER,Red Bull,4,3,15,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Lewis Hamilton,HAM,Mercedes,2,4,12,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Valtteri Bottas,BOT,Mercedes,5,5,10,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Alexander Albon,ALB,Red Bull,6,6,8,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Lando Norris,NOR,McLaren,9,7,6,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Pierre Gasly,GAS,Toro Rosso,11,8,4,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Nico Hülkenberg,HUL,Renault,8,9,2,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Antonio Giovinazzi,GIO,Alfa Romeo,10,10,1,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Romain Grosjean,GRO,Haas F1 Team,17,11,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Carlos Sainz,SAI,McLaren,7,12,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Lance Stroll,STR,Racing Point,16,13,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Daniel Ricciardo,RIC,Renault,20,14,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Daniil Kvyat,KVY,Toro Rosso,14,15,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Robert Kubica,KUB,Williams,19,16,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Kevin Magnussen,MAG,Haas F1 Team,13,17,0,Finished
+2019,15,Singapore Grand Prix,2019-09-22,Kimi Räikkönen,RAI,Alfa Romeo,12,18,0,Collision
+2019,15,Singapore Grand Prix,2019-09-22,Sergio Pérez,PER,Racing Point,15,19,0,Engine
+2019,15,Singapore Grand Prix,2019-09-22,George Russell,RUS,Williams,18,20,0,Collision
+2019,16,Russian Grand Prix,2019-09-29,Lewis Hamilton,HAM,Mercedes,2,1,26,Finished
+2019,16,Russian Grand Prix,2019-09-29,Valtteri Bottas,BOT,Mercedes,4,2,18,Finished
+2019,16,Russian Grand Prix,2019-09-29,Charles Leclerc,LEC,Ferrari,1,3,15,Finished
+2019,16,Russian Grand Prix,2019-09-29,Max Verstappen,VER,Red Bull,9,4,12,Finished
+2019,16,Russian Grand Prix,2019-09-29,Alexander Albon,ALB,Red Bull,0,5,10,Finished
+2019,16,Russian Grand Prix,2019-09-29,Carlos Sainz,SAI,McLaren,5,6,8,Finished
+2019,16,Russian Grand Prix,2019-09-29,Sergio Pérez,PER,Racing Point,11,7,6,Finished
+2019,16,Russian Grand Prix,2019-09-29,Lando Norris,NOR,McLaren,7,8,4,Finished
+2019,16,Russian Grand Prix,2019-09-29,Kevin Magnussen,MAG,Haas F1 Team,13,9,2,Finished
+2019,16,Russian Grand Prix,2019-09-29,Nico Hülkenberg,HUL,Renault,6,10,1,Finished
+2019,16,Russian Grand Prix,2019-09-29,Lance Stroll,STR,Racing Point,14,11,0,Finished
+2019,16,Russian Grand Prix,2019-09-29,Daniil Kvyat,KVY,Toro Rosso,19,12,0,Finished
+2019,16,Russian Grand Prix,2019-09-29,Kimi Räikkönen,RAI,Alfa Romeo,15,13,0,Finished
+2019,16,Russian Grand Prix,2019-09-29,Pierre Gasly,GAS,Toro Rosso,16,14,0,Finished
+2019,16,Russian Grand Prix,2019-09-29,Antonio Giovinazzi,GIO,Alfa Romeo,12,15,0,Finished
+2019,16,Russian Grand Prix,2019-09-29,Robert Kubica,KUB,Williams,18,16,0,Brakes
+2019,16,Russian Grand Prix,2019-09-29,George Russell,RUS,Williams,17,17,0,Brakes
+2019,16,Russian Grand Prix,2019-09-29,Sebastian Vettel,VET,Ferrari,3,18,0,Power loss
+2019,16,Russian Grand Prix,2019-09-29,Daniel Ricciardo,RIC,Renault,10,19,0,Collision
+2019,16,Russian Grand Prix,2019-09-29,Romain Grosjean,GRO,Haas F1 Team,8,20,0,Collision
+2019,17,Japanese Grand Prix,2019-10-13,Valtteri Bottas,BOT,Mercedes,3,1,25,Finished
+2019,17,Japanese Grand Prix,2019-10-13,Sebastian Vettel,VET,Ferrari,1,2,18,Finished
+2019,17,Japanese Grand Prix,2019-10-13,Lewis Hamilton,HAM,Mercedes,4,3,16,Finished
+2019,17,Japanese Grand Prix,2019-10-13,Alexander Albon,ALB,Red Bull,6,4,12,Finished
+2019,17,Japanese Grand Prix,2019-10-13,Carlos Sainz,SAI,McLaren,7,5,10,Finished
+2019,17,Japanese Grand Prix,2019-10-13,Charles Leclerc,LEC,Ferrari,2,6,8,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Pierre Gasly,GAS,Toro Rosso,9,7,6,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Sergio Pérez,PER,Racing Point,17,8,4,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Lance Stroll,STR,Racing Point,12,9,2,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Daniil Kvyat,KVY,Toro Rosso,14,10,1,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Lando Norris,NOR,McLaren,8,11,0,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Kimi Räikkönen,RAI,Alfa Romeo,13,12,0,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Romain Grosjean,GRO,Haas F1 Team,10,13,0,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Antonio Giovinazzi,GIO,Alfa Romeo,11,14,0,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,Kevin Magnussen,MAG,Haas F1 Team,19,15,0,+1 Lap
+2019,17,Japanese Grand Prix,2019-10-13,George Russell,RUS,Williams,18,16,0,+2 Laps
+2019,17,Japanese Grand Prix,2019-10-13,Robert Kubica,KUB,Williams,0,17,0,+2 Laps
+2019,17,Japanese Grand Prix,2019-10-13,Max Verstappen,VER,Red Bull,5,18,0,Brakes
+2019,17,Japanese Grand Prix,2019-10-13,Daniel Ricciardo,RIC,Renault,16,19,0,Disqualified
+2019,17,Japanese Grand Prix,2019-10-13,Nico Hülkenberg,HUL,Renault,15,20,0,Disqualified
+2019,18,Mexican Grand Prix,2019-10-27,Lewis Hamilton,HAM,Mercedes,3,1,25,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Sebastian Vettel,VET,Ferrari,2,2,18,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Valtteri Bottas,BOT,Mercedes,6,3,15,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Charles Leclerc,LEC,Ferrari,1,4,13,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Alexander Albon,ALB,Red Bull,5,5,10,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Max Verstappen,VER,Red Bull,4,6,8,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Sergio Pérez,PER,Racing Point,11,7,6,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Daniel Ricciardo,RIC,Renault,13,8,4,Finished
+2019,18,Mexican Grand Prix,2019-10-27,Pierre Gasly,GAS,Toro Rosso,10,9,2,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Nico Hülkenberg,HUL,Renault,12,10,1,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Daniil Kvyat,KVY,Toro Rosso,9,11,0,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Lance Stroll,STR,Racing Point,16,12,0,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Carlos Sainz,SAI,McLaren,7,13,0,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Antonio Giovinazzi,GIO,Alfa Romeo,15,14,0,+1 Lap
+2019,18,Mexican Grand Prix,2019-10-27,Kevin Magnussen,MAG,Haas F1 Team,17,15,0,+2 Laps
+2019,18,Mexican Grand Prix,2019-10-27,George Russell,RUS,Williams,19,16,0,+2 Laps
+2019,18,Mexican Grand Prix,2019-10-27,Romain Grosjean,GRO,Haas F1 Team,18,17,0,+2 Laps
+2019,18,Mexican Grand Prix,2019-10-27,Robert Kubica,KUB,Williams,20,18,0,+2 Laps
+2019,18,Mexican Grand Prix,2019-10-27,Kimi Räikkönen,RAI,Alfa Romeo,14,19,0,Overheating
+2019,18,Mexican Grand Prix,2019-10-27,Lando Norris,NOR,McLaren,8,20,0,Withdrew
+2019,19,United States Grand Prix,2019-11-03,Valtteri Bottas,BOT,Mercedes,1,1,25,Finished
+2019,19,United States Grand Prix,2019-11-03,Lewis Hamilton,HAM,Mercedes,5,2,18,Finished
+2019,19,United States Grand Prix,2019-11-03,Max Verstappen,VER,Red Bull,3,3,15,Finished
+2019,19,United States Grand Prix,2019-11-03,Charles Leclerc,LEC,Ferrari,4,4,13,Finished
+2019,19,United States Grand Prix,2019-11-03,Alexander Albon,ALB,Red Bull,6,5,10,Finished
+2019,19,United States Grand Prix,2019-11-03,Daniel Ricciardo,RIC,Renault,9,6,8,Finished
+2019,19,United States Grand Prix,2019-11-03,Lando Norris,NOR,McLaren,8,7,6,Finished
+2019,19,United States Grand Prix,2019-11-03,Carlos Sainz,SAI,McLaren,7,8,4,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Nico Hülkenberg,HUL,Renault,11,9,2,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Sergio Pérez,PER,Racing Point,0,10,1,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Kimi Räikkönen,RAI,Alfa Romeo,17,11,0,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Daniil Kvyat,KVY,Toro Rosso,13,12,0,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Lance Stroll,STR,Racing Point,14,13,0,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Antonio Giovinazzi,GIO,Alfa Romeo,16,14,0,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Romain Grosjean,GRO,Haas F1 Team,15,15,0,+1 Lap
+2019,19,United States Grand Prix,2019-11-03,Pierre Gasly,GAS,Toro Rosso,10,16,0,Suspension
+2019,19,United States Grand Prix,2019-11-03,George Russell,RUS,Williams,18,17,0,+2 Laps
+2019,19,United States Grand Prix,2019-11-03,Kevin Magnussen,MAG,Haas F1 Team,12,18,0,Brakes
+2019,19,United States Grand Prix,2019-11-03,Robert Kubica,KUB,Williams,19,19,0,Oil leak
+2019,19,United States Grand Prix,2019-11-03,Sebastian Vettel,VET,Ferrari,2,20,0,Suspension
+2019,20,Brazilian Grand Prix,2019-11-17,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Pierre Gasly,GAS,Toro Rosso,6,2,18,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Carlos Sainz,SAI,McLaren,20,3,15,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Kimi Räikkönen,RAI,Alfa Romeo,8,4,12,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Antonio Giovinazzi,GIO,Alfa Romeo,12,5,10,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Daniel Ricciardo,RIC,Renault,11,6,8,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Lewis Hamilton,HAM,Mercedes,3,7,6,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Lando Norris,NOR,McLaren,10,8,4,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Sergio Pérez,PER,Racing Point,15,9,2,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Daniil Kvyat,KVY,Toro Rosso,16,10,1,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Kevin Magnussen,MAG,Haas F1 Team,9,11,0,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,George Russell,RUS,Williams,18,12,0,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Romain Grosjean,GRO,Haas F1 Team,7,13,0,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Alexander Albon,ALB,Red Bull,5,14,0,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Nico Hülkenberg,HUL,Renault,13,15,0,Finished
+2019,20,Brazilian Grand Prix,2019-11-17,Robert Kubica,KUB,Williams,19,16,0,+1 Lap
+2019,20,Brazilian Grand Prix,2019-11-17,Sebastian Vettel,VET,Ferrari,2,17,0,Collision
+2019,20,Brazilian Grand Prix,2019-11-17,Charles Leclerc,LEC,Ferrari,14,18,0,Collision
+2019,20,Brazilian Grand Prix,2019-11-17,Lance Stroll,STR,Racing Point,17,19,0,Suspension
+2019,20,Brazilian Grand Prix,2019-11-17,Valtteri Bottas,BOT,Mercedes,4,20,0,Power Unit
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Lewis Hamilton,HAM,Mercedes,1,1,26,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Max Verstappen,VER,Red Bull,2,2,18,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Valtteri Bottas,BOT,Mercedes,20,4,12,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Sebastian Vettel,VET,Ferrari,4,5,10,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Alexander Albon,ALB,Red Bull,5,6,8,Finished
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Sergio Pérez,PER,Racing Point,10,7,6,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Lando Norris,NOR,McLaren,6,8,4,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Daniil Kvyat,KVY,Toro Rosso,13,9,2,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Carlos Sainz,SAI,McLaren,8,10,1,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Daniel Ricciardo,RIC,Renault,7,11,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Nico Hülkenberg,HUL,Renault,9,12,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Kimi Räikkönen,RAI,Alfa Romeo,17,13,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Kevin Magnussen,MAG,Haas F1 Team,14,14,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Romain Grosjean,GRO,Haas F1 Team,15,15,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Antonio Giovinazzi,GIO,Alfa Romeo,16,16,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,George Russell,RUS,Williams,18,17,0,+1 Lap
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Pierre Gasly,GAS,Toro Rosso,11,18,0,+2 Laps
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Robert Kubica,KUB,Williams,19,19,0,+2 Laps
+2019,21,Abu Dhabi Grand Prix,2019-12-01,Lance Stroll,STR,Racing Point,12,20,0,Brakes

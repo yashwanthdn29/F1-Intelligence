@@ -1,0 +1,480 @@
+season,round,race_name,date,driver,driver_code,team,grid_position,finish_position,points,status
+2025,1,Australian Grand Prix,2025-03-16,Lando Norris,NOR,McLaren,1,1,25,Finished
+2025,1,Australian Grand Prix,2025-03-16,Max Verstappen,VER,Red Bull,3,2,18,Finished
+2025,1,Australian Grand Prix,2025-03-16,George Russell,RUS,Mercedes,4,3,15,Finished
+2025,1,Australian Grand Prix,2025-03-16,Andrea Kimi Antonelli,ANT,Mercedes,16,4,12,Finished
+2025,1,Australian Grand Prix,2025-03-16,Alexander Albon,ALB,Williams,6,5,10,Finished
+2025,1,Australian Grand Prix,2025-03-16,Lance Stroll,STR,Aston Martin,13,6,8,Finished
+2025,1,Australian Grand Prix,2025-03-16,Nico Hülkenberg,HUL,Sauber,17,7,6,Finished
+2025,1,Australian Grand Prix,2025-03-16,Charles Leclerc,LEC,Ferrari,7,8,4,Finished
+2025,1,Australian Grand Prix,2025-03-16,Oscar Piastri,PIA,McLaren,2,9,2,Finished
+2025,1,Australian Grand Prix,2025-03-16,Lewis Hamilton,HAM,Ferrari,8,10,1,Finished
+2025,1,Australian Grand Prix,2025-03-16,Pierre Gasly,GAS,Alpine F1 Team,9,11,0,Finished
+2025,1,Australian Grand Prix,2025-03-16,Yuki Tsunoda,TSU,RB F1 Team,5,12,0,Finished
+2025,1,Australian Grand Prix,2025-03-16,Esteban Ocon,OCO,Haas F1 Team,19,13,0,Finished
+2025,1,Australian Grand Prix,2025-03-16,Oliver Bearman,BEA,Haas F1 Team,20,14,0,Finished
+2025,1,Australian Grand Prix,2025-03-16,Liam Lawson,LAW,Red Bull,18,15,0,Retired
+2025,1,Australian Grand Prix,2025-03-16,Gabriel Bortoleto,BOR,Sauber,15,16,0,Retired
+2025,1,Australian Grand Prix,2025-03-16,Fernando Alonso,ALO,Aston Martin,12,17,0,Retired
+2025,1,Australian Grand Prix,2025-03-16,Carlos Sainz,SAI,Williams,10,18,0,Retired
+2025,1,Australian Grand Prix,2025-03-16,Jack Doohan,DOO,Alpine F1 Team,14,19,0,Retired
+2025,1,Australian Grand Prix,2025-03-16,Isack Hadjar,HAD,RB F1 Team,11,20,0,Retired
+2025,2,Chinese Grand Prix,2025-03-23,Oscar Piastri,PIA,McLaren,1,1,25,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Lando Norris,NOR,McLaren,3,2,18,Finished
+2025,2,Chinese Grand Prix,2025-03-23,George Russell,RUS,Mercedes,2,3,15,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Max Verstappen,VER,Red Bull,4,4,12,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Esteban Ocon,OCO,Haas F1 Team,11,5,10,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Andrea Kimi Antonelli,ANT,Mercedes,8,6,8,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Alexander Albon,ALB,Williams,10,7,6,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Oliver Bearman,BEA,Haas F1 Team,17,8,4,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Lance Stroll,STR,Aston Martin,14,9,2,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Carlos Sainz,SAI,Williams,15,10,1,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Isack Hadjar,HAD,RB F1 Team,7,11,0,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Liam Lawson,LAW,Red Bull,20,12,0,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Jack Doohan,DOO,Alpine F1 Team,18,13,0,Finished
+2025,2,Chinese Grand Prix,2025-03-23,Gabriel Bortoleto,BOR,Sauber,19,14,0,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,Nico Hülkenberg,HUL,Sauber,12,15,0,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,Yuki Tsunoda,TSU,RB F1 Team,9,16,0,Lapped
+2025,2,Chinese Grand Prix,2025-03-23,Fernando Alonso,ALO,Aston Martin,13,17,0,Retired
+2025,2,Chinese Grand Prix,2025-03-23,Charles Leclerc,LEC,Ferrari,6,18,0,Disqualified
+2025,2,Chinese Grand Prix,2025-03-23,Lewis Hamilton,HAM,Ferrari,5,19,0,Disqualified
+2025,2,Chinese Grand Prix,2025-03-23,Pierre Gasly,GAS,Alpine F1 Team,16,20,0,Disqualified
+2025,3,Japanese Grand Prix,2025-04-06,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Lando Norris,NOR,McLaren,2,2,18,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Oscar Piastri,PIA,McLaren,3,3,15,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Charles Leclerc,LEC,Ferrari,4,4,12,Finished
+2025,3,Japanese Grand Prix,2025-04-06,George Russell,RUS,Mercedes,5,5,10,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Andrea Kimi Antonelli,ANT,Mercedes,6,6,8,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Lewis Hamilton,HAM,Ferrari,8,7,6,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Isack Hadjar,HAD,RB F1 Team,7,8,4,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Alexander Albon,ALB,Williams,9,9,2,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Oliver Bearman,BEA,Haas F1 Team,10,10,1,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Fernando Alonso,ALO,Aston Martin,12,11,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Yuki Tsunoda,TSU,Red Bull,14,12,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Pierre Gasly,GAS,Alpine F1 Team,11,13,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Carlos Sainz,SAI,Williams,15,14,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Jack Doohan,DOO,Alpine F1 Team,19,15,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Nico Hülkenberg,HUL,Sauber,16,16,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Liam Lawson,LAW,RB F1 Team,13,17,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Esteban Ocon,OCO,Haas F1 Team,18,18,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Gabriel Bortoleto,BOR,Sauber,17,19,0,Finished
+2025,3,Japanese Grand Prix,2025-04-06,Lance Stroll,STR,Aston Martin,20,20,0,Lapped
+2025,4,Bahrain Grand Prix,2025-04-13,Oscar Piastri,PIA,McLaren,1,1,25,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,George Russell,RUS,Mercedes,3,2,18,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Lando Norris,NOR,McLaren,6,3,15,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Charles Leclerc,LEC,Ferrari,2,4,12,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Lewis Hamilton,HAM,Ferrari,9,5,10,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Max Verstappen,VER,Red Bull,7,6,8,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Pierre Gasly,GAS,Alpine F1 Team,4,7,6,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Esteban Ocon,OCO,Haas F1 Team,14,8,4,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Yuki Tsunoda,TSU,Red Bull,10,9,2,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Oliver Bearman,BEA,Haas F1 Team,20,10,1,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Andrea Kimi Antonelli,ANT,Mercedes,5,11,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Alexander Albon,ALB,Williams,15,12,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Isack Hadjar,HAD,RB F1 Team,12,13,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Jack Doohan,DOO,Alpine F1 Team,11,14,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Fernando Alonso,ALO,Aston Martin,13,15,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Liam Lawson,LAW,RB F1 Team,17,16,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Lance Stroll,STR,Aston Martin,19,17,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Gabriel Bortoleto,BOR,Sauber,18,18,0,Finished
+2025,4,Bahrain Grand Prix,2025-04-13,Carlos Sainz,SAI,Williams,8,19,0,Retired
+2025,4,Bahrain Grand Prix,2025-04-13,Nico Hülkenberg,HUL,Sauber,16,20,0,Disqualified
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Oscar Piastri,PIA,McLaren,2,1,25,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Max Verstappen,VER,Red Bull,1,2,18,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Charles Leclerc,LEC,Ferrari,4,3,15,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Lando Norris,NOR,McLaren,10,4,12,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,George Russell,RUS,Mercedes,3,5,10,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Andrea Kimi Antonelli,ANT,Mercedes,5,6,8,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Lewis Hamilton,HAM,Ferrari,7,7,6,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Carlos Sainz,SAI,Williams,6,8,4,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Alexander Albon,ALB,Williams,11,9,2,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Isack Hadjar,HAD,RB F1 Team,14,10,1,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Fernando Alonso,ALO,Aston Martin,13,11,0,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Liam Lawson,LAW,RB F1 Team,12,12,0,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Oliver Bearman,BEA,Haas F1 Team,15,13,0,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Esteban Ocon,OCO,Haas F1 Team,19,14,0,Finished
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Nico Hülkenberg,HUL,Sauber,18,15,0,Lapped
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Lance Stroll,STR,Aston Martin,16,16,0,Lapped
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Jack Doohan,DOO,Alpine F1 Team,17,17,0,Lapped
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Gabriel Bortoleto,BOR,Sauber,20,18,0,Lapped
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Yuki Tsunoda,TSU,Red Bull,8,19,0,Retired
+2025,5,Saudi Arabian Grand Prix,2025-04-20,Pierre Gasly,GAS,Alpine F1 Team,9,20,0,Retired
+2025,6,Miami Grand Prix,2025-05-04,Oscar Piastri,PIA,McLaren,4,1,25,Finished
+2025,6,Miami Grand Prix,2025-05-04,Lando Norris,NOR,McLaren,2,2,18,Finished
+2025,6,Miami Grand Prix,2025-05-04,George Russell,RUS,Mercedes,5,3,15,Finished
+2025,6,Miami Grand Prix,2025-05-04,Max Verstappen,VER,Red Bull,1,4,12,Finished
+2025,6,Miami Grand Prix,2025-05-04,Alexander Albon,ALB,Williams,7,5,10,Finished
+2025,6,Miami Grand Prix,2025-05-04,Andrea Kimi Antonelli,ANT,Mercedes,3,6,8,Finished
+2025,6,Miami Grand Prix,2025-05-04,Charles Leclerc,LEC,Ferrari,8,7,6,Finished
+2025,6,Miami Grand Prix,2025-05-04,Lewis Hamilton,HAM,Ferrari,12,8,4,Finished
+2025,6,Miami Grand Prix,2025-05-04,Carlos Sainz,SAI,Williams,6,9,2,Finished
+2025,6,Miami Grand Prix,2025-05-04,Yuki Tsunoda,TSU,Red Bull,10,10,1,Finished
+2025,6,Miami Grand Prix,2025-05-04,Isack Hadjar,HAD,RB F1 Team,11,11,0,Finished
+2025,6,Miami Grand Prix,2025-05-04,Esteban Ocon,OCO,Haas F1 Team,9,12,0,Finished
+2025,6,Miami Grand Prix,2025-05-04,Pierre Gasly,GAS,Alpine F1 Team,20,13,0,Finished
+2025,6,Miami Grand Prix,2025-05-04,Nico Hülkenberg,HUL,Sauber,16,14,0,Lapped
+2025,6,Miami Grand Prix,2025-05-04,Fernando Alonso,ALO,Aston Martin,17,15,0,Lapped
+2025,6,Miami Grand Prix,2025-05-04,Lance Stroll,STR,Aston Martin,18,16,0,Lapped
+2025,6,Miami Grand Prix,2025-05-04,Liam Lawson,LAW,RB F1 Team,15,17,0,Retired
+2025,6,Miami Grand Prix,2025-05-04,Gabriel Bortoleto,BOR,Sauber,13,18,0,Retired
+2025,6,Miami Grand Prix,2025-05-04,Oliver Bearman,BEA,Haas F1 Team,19,19,0,Retired
+2025,6,Miami Grand Prix,2025-05-04,Jack Doohan,DOO,Alpine F1 Team,14,20,0,Retired
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Max Verstappen,VER,Red Bull,2,1,25,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Lando Norris,NOR,McLaren,4,2,18,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Oscar Piastri,PIA,McLaren,1,3,15,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Lewis Hamilton,HAM,Ferrari,12,4,12,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Alexander Albon,ALB,Williams,7,5,10,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Charles Leclerc,LEC,Ferrari,11,6,8,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,George Russell,RUS,Mercedes,3,7,6,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Carlos Sainz,SAI,Williams,6,8,4,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Isack Hadjar,HAD,RB F1 Team,9,9,2,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Yuki Tsunoda,TSU,Red Bull,20,10,1,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Fernando Alonso,ALO,Aston Martin,5,11,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Nico Hülkenberg,HUL,Sauber,17,12,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Pierre Gasly,GAS,Alpine F1 Team,10,13,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Liam Lawson,LAW,RB F1 Team,15,14,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Lance Stroll,STR,Aston Martin,8,15,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Franco Colapinto,COL,Alpine F1 Team,16,16,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Oliver Bearman,BEA,Haas F1 Team,19,17,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Gabriel Bortoleto,BOR,Sauber,14,18,0,Finished
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Andrea Kimi Antonelli,ANT,Mercedes,13,19,0,Retired
+2025,7,Emilia Romagna Grand Prix,2025-05-18,Esteban Ocon,OCO,Haas F1 Team,18,20,0,Retired
+2025,8,Monaco Grand Prix,2025-05-25,Lando Norris,NOR,McLaren,1,1,25,Finished
+2025,8,Monaco Grand Prix,2025-05-25,Charles Leclerc,LEC,Ferrari,2,2,18,Finished
+2025,8,Monaco Grand Prix,2025-05-25,Oscar Piastri,PIA,McLaren,3,3,15,Finished
+2025,8,Monaco Grand Prix,2025-05-25,Max Verstappen,VER,Red Bull,4,4,12,Finished
+2025,8,Monaco Grand Prix,2025-05-25,Lewis Hamilton,HAM,Ferrari,7,5,10,Finished
+2025,8,Monaco Grand Prix,2025-05-25,Isack Hadjar,HAD,RB F1 Team,5,6,8,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Esteban Ocon,OCO,Haas F1 Team,8,7,6,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Liam Lawson,LAW,RB F1 Team,9,8,4,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Alexander Albon,ALB,Williams,10,9,2,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Carlos Sainz,SAI,Williams,11,10,1,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,George Russell,RUS,Mercedes,14,11,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Oliver Bearman,BEA,Haas F1 Team,20,12,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Franco Colapinto,COL,Alpine F1 Team,18,13,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Gabriel Bortoleto,BOR,Sauber,16,14,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Lance Stroll,STR,Aston Martin,19,15,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Nico Hülkenberg,HUL,Sauber,13,16,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Yuki Tsunoda,TSU,Red Bull,12,17,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Andrea Kimi Antonelli,ANT,Mercedes,15,18,0,Lapped
+2025,8,Monaco Grand Prix,2025-05-25,Fernando Alonso,ALO,Aston Martin,6,19,0,Retired
+2025,8,Monaco Grand Prix,2025-05-25,Pierre Gasly,GAS,Alpine F1 Team,17,20,0,Retired
+2025,9,Spanish Grand Prix,2025-06-01,Oscar Piastri,PIA,McLaren,1,1,25,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Lando Norris,NOR,McLaren,2,2,18,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Charles Leclerc,LEC,Ferrari,7,3,15,Finished
+2025,9,Spanish Grand Prix,2025-06-01,George Russell,RUS,Mercedes,4,4,12,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Nico Hülkenberg,HUL,Sauber,15,5,10,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Lewis Hamilton,HAM,Ferrari,5,6,8,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Isack Hadjar,HAD,RB F1 Team,9,7,6,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Pierre Gasly,GAS,Alpine F1 Team,8,8,4,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Fernando Alonso,ALO,Aston Martin,10,9,2,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Max Verstappen,VER,Red Bull,3,10,1,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Liam Lawson,LAW,RB F1 Team,13,11,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Gabriel Bortoleto,BOR,Sauber,12,12,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Yuki Tsunoda,TSU,Red Bull,19,13,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Carlos Sainz,SAI,Williams,17,14,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Franco Colapinto,COL,Alpine F1 Team,18,15,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Esteban Ocon,OCO,Haas F1 Team,16,16,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Oliver Bearman,BEA,Haas F1 Team,14,17,0,Finished
+2025,9,Spanish Grand Prix,2025-06-01,Andrea Kimi Antonelli,ANT,Mercedes,6,18,0,Retired
+2025,9,Spanish Grand Prix,2025-06-01,Alexander Albon,ALB,Williams,11,19,0,Retired
+2025,10,Canadian Grand Prix,2025-06-15,George Russell,RUS,Mercedes,1,1,25,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Max Verstappen,VER,Red Bull,2,2,18,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Andrea Kimi Antonelli,ANT,Mercedes,4,3,15,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Oscar Piastri,PIA,McLaren,3,4,12,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Charles Leclerc,LEC,Ferrari,8,5,10,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Lewis Hamilton,HAM,Ferrari,5,6,8,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Fernando Alonso,ALO,Aston Martin,6,7,6,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Nico Hülkenberg,HUL,Sauber,11,8,4,Finished
+2025,10,Canadian Grand Prix,2025-06-15,Esteban Ocon,OCO,Haas F1 Team,14,9,2,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Carlos Sainz,SAI,Williams,16,10,1,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Oliver Bearman,BEA,Haas F1 Team,13,11,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Yuki Tsunoda,TSU,Red Bull,18,12,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Franco Colapinto,COL,Alpine F1 Team,10,13,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Gabriel Bortoleto,BOR,Sauber,15,14,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Pierre Gasly,GAS,Alpine F1 Team,20,15,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Isack Hadjar,HAD,RB F1 Team,12,16,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Lance Stroll,STR,Aston Martin,17,17,0,Lapped
+2025,10,Canadian Grand Prix,2025-06-15,Lando Norris,NOR,McLaren,7,18,0,Retired
+2025,10,Canadian Grand Prix,2025-06-15,Liam Lawson,LAW,RB F1 Team,19,19,0,Retired
+2025,10,Canadian Grand Prix,2025-06-15,Alexander Albon,ALB,Williams,9,20,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,Lando Norris,NOR,McLaren,1,1,25,Finished
+2025,11,Austrian Grand Prix,2025-06-29,Oscar Piastri,PIA,McLaren,3,2,18,Finished
+2025,11,Austrian Grand Prix,2025-06-29,Charles Leclerc,LEC,Ferrari,2,3,15,Finished
+2025,11,Austrian Grand Prix,2025-06-29,Lewis Hamilton,HAM,Ferrari,4,4,12,Finished
+2025,11,Austrian Grand Prix,2025-06-29,George Russell,RUS,Mercedes,5,5,10,Finished
+2025,11,Austrian Grand Prix,2025-06-29,Liam Lawson,LAW,RB F1 Team,6,6,8,Finished
+2025,11,Austrian Grand Prix,2025-06-29,Fernando Alonso,ALO,Aston Martin,11,7,6,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Gabriel Bortoleto,BOR,Sauber,8,8,4,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Nico Hülkenberg,HUL,Sauber,20,9,2,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Esteban Ocon,OCO,Haas F1 Team,17,10,1,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Oliver Bearman,BEA,Haas F1 Team,15,11,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Isack Hadjar,HAD,RB F1 Team,13,12,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Pierre Gasly,GAS,Alpine F1 Team,10,13,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Lance Stroll,STR,Aston Martin,16,14,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Franco Colapinto,COL,Alpine F1 Team,14,15,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Yuki Tsunoda,TSU,Red Bull,18,16,0,Lapped
+2025,11,Austrian Grand Prix,2025-06-29,Alexander Albon,ALB,Williams,12,17,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,Max Verstappen,VER,Red Bull,7,18,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,Andrea Kimi Antonelli,ANT,Mercedes,9,19,0,Retired
+2025,11,Austrian Grand Prix,2025-06-29,Carlos Sainz,SAI,Williams,19,20,0,Did not start
+2025,12,British Grand Prix,2025-07-06,Lando Norris,NOR,McLaren,3,1,25,Finished
+2025,12,British Grand Prix,2025-07-06,Oscar Piastri,PIA,McLaren,2,2,18,Finished
+2025,12,British Grand Prix,2025-07-06,Nico Hülkenberg,HUL,Sauber,19,3,15,Finished
+2025,12,British Grand Prix,2025-07-06,Lewis Hamilton,HAM,Ferrari,5,4,12,Finished
+2025,12,British Grand Prix,2025-07-06,Max Verstappen,VER,Red Bull,1,5,10,Finished
+2025,12,British Grand Prix,2025-07-06,Pierre Gasly,GAS,Alpine F1 Team,8,6,8,Finished
+2025,12,British Grand Prix,2025-07-06,Lance Stroll,STR,Aston Martin,17,7,6,Finished
+2025,12,British Grand Prix,2025-07-06,Alexander Albon,ALB,Williams,13,8,4,Finished
+2025,12,British Grand Prix,2025-07-06,Fernando Alonso,ALO,Aston Martin,7,9,2,Finished
+2025,12,British Grand Prix,2025-07-06,George Russell,RUS,Mercedes,4,10,1,Finished
+2025,12,British Grand Prix,2025-07-06,Oliver Bearman,BEA,Haas F1 Team,18,11,0,Finished
+2025,12,British Grand Prix,2025-07-06,Carlos Sainz,SAI,Williams,9,12,0,Finished
+2025,12,British Grand Prix,2025-07-06,Esteban Ocon,OCO,Haas F1 Team,14,13,0,Finished
+2025,12,British Grand Prix,2025-07-06,Charles Leclerc,LEC,Ferrari,6,14,0,Finished
+2025,12,British Grand Prix,2025-07-06,Yuki Tsunoda,TSU,Red Bull,11,15,0,Lapped
+2025,12,British Grand Prix,2025-07-06,Andrea Kimi Antonelli,ANT,Mercedes,10,16,0,Retired
+2025,12,British Grand Prix,2025-07-06,Isack Hadjar,HAD,RB F1 Team,12,17,0,Retired
+2025,12,British Grand Prix,2025-07-06,Gabriel Bortoleto,BOR,Sauber,16,18,0,Retired
+2025,12,British Grand Prix,2025-07-06,Liam Lawson,LAW,RB F1 Team,15,19,0,Retired
+2025,12,British Grand Prix,2025-07-06,Franco Colapinto,COL,Alpine F1 Team,20,20,0,Did not start
+2025,13,Belgian Grand Prix,2025-07-27,Oscar Piastri,PIA,McLaren,2,1,25,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Lando Norris,NOR,McLaren,1,2,18,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Max Verstappen,VER,Red Bull,4,4,12,Finished
+2025,13,Belgian Grand Prix,2025-07-27,George Russell,RUS,Mercedes,6,5,10,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Alexander Albon,ALB,Williams,5,6,8,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Lewis Hamilton,HAM,Ferrari,18,7,6,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Liam Lawson,LAW,RB F1 Team,9,8,4,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Gabriel Bortoleto,BOR,Sauber,10,9,2,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Pierre Gasly,GAS,Alpine F1 Team,13,10,1,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Oliver Bearman,BEA,Haas F1 Team,12,11,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Nico Hülkenberg,HUL,Sauber,14,12,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Yuki Tsunoda,TSU,Red Bull,7,13,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Lance Stroll,STR,Aston Martin,16,14,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Esteban Ocon,OCO,Haas F1 Team,11,15,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Andrea Kimi Antonelli,ANT,Mercedes,19,16,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Fernando Alonso,ALO,Aston Martin,20,17,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Carlos Sainz,SAI,Williams,17,18,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Franco Colapinto,COL,Alpine F1 Team,15,19,0,Finished
+2025,13,Belgian Grand Prix,2025-07-27,Isack Hadjar,HAD,RB F1 Team,8,20,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Lando Norris,NOR,McLaren,3,1,25,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Oscar Piastri,PIA,McLaren,2,2,18,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,George Russell,RUS,Mercedes,4,3,15,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Charles Leclerc,LEC,Ferrari,1,4,12,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Fernando Alonso,ALO,Aston Martin,5,5,10,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Gabriel Bortoleto,BOR,Sauber,7,6,8,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Lance Stroll,STR,Aston Martin,6,7,6,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Liam Lawson,LAW,RB F1 Team,9,8,4,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Max Verstappen,VER,Red Bull,8,9,2,Finished
+2025,14,Hungarian Grand Prix,2025-08-03,Andrea Kimi Antonelli,ANT,Mercedes,15,10,1,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Isack Hadjar,HAD,RB F1 Team,10,11,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Lewis Hamilton,HAM,Ferrari,12,12,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Nico Hülkenberg,HUL,Sauber,18,13,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Carlos Sainz,SAI,Williams,13,14,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Alexander Albon,ALB,Williams,19,15,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Esteban Ocon,OCO,Haas F1 Team,17,16,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Yuki Tsunoda,TSU,Red Bull,20,17,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Franco Colapinto,COL,Alpine F1 Team,14,18,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Pierre Gasly,GAS,Alpine F1 Team,16,19,0,Lapped
+2025,14,Hungarian Grand Prix,2025-08-03,Oliver Bearman,BEA,Haas F1 Team,11,20,0,Retired
+2025,15,Dutch Grand Prix,2025-08-31,Oscar Piastri,PIA,McLaren,1,1,25,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Max Verstappen,VER,Red Bull,3,2,18,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Isack Hadjar,HAD,RB F1 Team,4,3,15,Finished
+2025,15,Dutch Grand Prix,2025-08-31,George Russell,RUS,Mercedes,5,4,12,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Alexander Albon,ALB,Williams,15,5,10,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Oliver Bearman,BEA,Haas F1 Team,20,6,8,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Lance Stroll,STR,Aston Martin,19,7,6,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Fernando Alonso,ALO,Aston Martin,10,8,4,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Yuki Tsunoda,TSU,Red Bull,12,9,2,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Esteban Ocon,OCO,Haas F1 Team,18,10,1,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Franco Colapinto,COL,Alpine F1 Team,16,11,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Liam Lawson,LAW,RB F1 Team,8,12,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Carlos Sainz,SAI,Williams,9,13,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Nico Hülkenberg,HUL,Sauber,17,14,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Gabriel Bortoleto,BOR,Sauber,13,15,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Andrea Kimi Antonelli,ANT,Mercedes,11,16,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Pierre Gasly,GAS,Alpine F1 Team,14,17,0,Finished
+2025,15,Dutch Grand Prix,2025-08-31,Lando Norris,NOR,McLaren,2,18,0,Retired
+2025,15,Dutch Grand Prix,2025-08-31,Charles Leclerc,LEC,Ferrari,6,19,0,Retired
+2025,15,Dutch Grand Prix,2025-08-31,Lewis Hamilton,HAM,Ferrari,7,20,0,Retired
+2025,16,Italian Grand Prix,2025-09-07,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2025,16,Italian Grand Prix,2025-09-07,Lando Norris,NOR,McLaren,2,2,18,Finished
+2025,16,Italian Grand Prix,2025-09-07,Oscar Piastri,PIA,McLaren,3,3,15,Finished
+2025,16,Italian Grand Prix,2025-09-07,Charles Leclerc,LEC,Ferrari,4,4,12,Finished
+2025,16,Italian Grand Prix,2025-09-07,George Russell,RUS,Mercedes,5,5,10,Finished
+2025,16,Italian Grand Prix,2025-09-07,Lewis Hamilton,HAM,Ferrari,10,6,8,Finished
+2025,16,Italian Grand Prix,2025-09-07,Alexander Albon,ALB,Williams,14,7,6,Finished
+2025,16,Italian Grand Prix,2025-09-07,Gabriel Bortoleto,BOR,Sauber,7,8,4,Finished
+2025,16,Italian Grand Prix,2025-09-07,Andrea Kimi Antonelli,ANT,Mercedes,6,9,2,Finished
+2025,16,Italian Grand Prix,2025-09-07,Isack Hadjar,HAD,RB F1 Team,19,10,1,Finished
+2025,16,Italian Grand Prix,2025-09-07,Carlos Sainz,SAI,Williams,13,11,0,Finished
+2025,16,Italian Grand Prix,2025-09-07,Oliver Bearman,BEA,Haas F1 Team,11,12,0,Finished
+2025,16,Italian Grand Prix,2025-09-07,Yuki Tsunoda,TSU,Red Bull,9,13,0,Finished
+2025,16,Italian Grand Prix,2025-09-07,Liam Lawson,LAW,RB F1 Team,18,14,0,Finished
+2025,16,Italian Grand Prix,2025-09-07,Esteban Ocon,OCO,Haas F1 Team,15,15,0,Lapped
+2025,16,Italian Grand Prix,2025-09-07,Pierre Gasly,GAS,Alpine F1 Team,20,16,0,Lapped
+2025,16,Italian Grand Prix,2025-09-07,Franco Colapinto,COL,Alpine F1 Team,17,17,0,Lapped
+2025,16,Italian Grand Prix,2025-09-07,Lance Stroll,STR,Aston Martin,16,18,0,Lapped
+2025,16,Italian Grand Prix,2025-09-07,Fernando Alonso,ALO,Aston Martin,8,19,0,Retired
+2025,16,Italian Grand Prix,2025-09-07,Nico Hülkenberg,HUL,Sauber,12,20,0,Did not start
+2025,17,Azerbaijan Grand Prix,2025-09-21,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,George Russell,RUS,Mercedes,5,2,18,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Carlos Sainz,SAI,Williams,2,3,15,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Andrea Kimi Antonelli,ANT,Mercedes,4,4,12,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Liam Lawson,LAW,RB F1 Team,3,5,10,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Yuki Tsunoda,TSU,Red Bull,6,6,8,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Lando Norris,NOR,McLaren,7,7,6,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Lewis Hamilton,HAM,Ferrari,12,8,4,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Charles Leclerc,LEC,Ferrari,10,9,2,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Isack Hadjar,HAD,RB F1 Team,8,10,1,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Gabriel Bortoleto,BOR,Sauber,13,11,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Oliver Bearman,BEA,Haas F1 Team,15,12,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Alexander Albon,ALB,Williams,19,13,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Esteban Ocon,OCO,Haas F1 Team,20,14,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Fernando Alonso,ALO,Aston Martin,11,15,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Nico Hülkenberg,HUL,Sauber,17,16,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Lance Stroll,STR,Aston Martin,14,17,0,Finished
+2025,17,Azerbaijan Grand Prix,2025-09-21,Pierre Gasly,GAS,Alpine F1 Team,18,18,0,Lapped
+2025,17,Azerbaijan Grand Prix,2025-09-21,Franco Colapinto,COL,Alpine F1 Team,16,19,0,Lapped
+2025,17,Azerbaijan Grand Prix,2025-09-21,Oscar Piastri,PIA,McLaren,9,20,0,Retired
+2025,18,Singapore Grand Prix,2025-10-05,George Russell,RUS,Mercedes,1,1,25,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Max Verstappen,VER,Red Bull,2,2,18,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Lando Norris,NOR,McLaren,5,3,15,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Oscar Piastri,PIA,McLaren,3,4,12,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Andrea Kimi Antonelli,ANT,Mercedes,4,5,10,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Charles Leclerc,LEC,Ferrari,7,6,8,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Fernando Alonso,ALO,Aston Martin,10,7,6,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Lewis Hamilton,HAM,Ferrari,6,8,4,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Oliver Bearman,BEA,Haas F1 Team,9,9,2,Finished
+2025,18,Singapore Grand Prix,2025-10-05,Carlos Sainz,SAI,Williams,18,10,1,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Isack Hadjar,HAD,RB F1 Team,8,11,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Yuki Tsunoda,TSU,Red Bull,13,12,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Lance Stroll,STR,Aston Martin,15,13,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Alexander Albon,ALB,Williams,20,14,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Liam Lawson,LAW,RB F1 Team,12,15,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Franco Colapinto,COL,Alpine F1 Team,16,16,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Gabriel Bortoleto,BOR,Sauber,14,17,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Esteban Ocon,OCO,Haas F1 Team,17,18,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Pierre Gasly,GAS,Alpine F1 Team,19,19,0,Lapped
+2025,18,Singapore Grand Prix,2025-10-05,Nico Hülkenberg,HUL,Sauber,11,20,0,Lapped
+2025,19,United States Grand Prix,2025-10-19,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2025,19,United States Grand Prix,2025-10-19,Lando Norris,NOR,McLaren,2,2,18,Finished
+2025,19,United States Grand Prix,2025-10-19,Charles Leclerc,LEC,Ferrari,3,3,15,Finished
+2025,19,United States Grand Prix,2025-10-19,Lewis Hamilton,HAM,Ferrari,5,4,12,Finished
+2025,19,United States Grand Prix,2025-10-19,Oscar Piastri,PIA,McLaren,6,5,10,Finished
+2025,19,United States Grand Prix,2025-10-19,George Russell,RUS,Mercedes,4,6,8,Finished
+2025,19,United States Grand Prix,2025-10-19,Yuki Tsunoda,TSU,Red Bull,13,7,6,Finished
+2025,19,United States Grand Prix,2025-10-19,Nico Hülkenberg,HUL,Sauber,11,8,4,Finished
+2025,19,United States Grand Prix,2025-10-19,Oliver Bearman,BEA,Haas F1 Team,8,9,2,Finished
+2025,19,United States Grand Prix,2025-10-19,Fernando Alonso,ALO,Aston Martin,10,10,1,Finished
+2025,19,United States Grand Prix,2025-10-19,Liam Lawson,LAW,RB F1 Team,12,11,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Lance Stroll,STR,Aston Martin,19,12,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Andrea Kimi Antonelli,ANT,Mercedes,7,13,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Alexander Albon,ALB,Williams,18,14,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Esteban Ocon,OCO,Haas F1 Team,17,15,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Isack Hadjar,HAD,RB F1 Team,20,16,0,Finished
+2025,19,United States Grand Prix,2025-10-19,Franco Colapinto,COL,Alpine F1 Team,15,17,0,Lapped
+2025,19,United States Grand Prix,2025-10-19,Gabriel Bortoleto,BOR,Sauber,16,18,0,Lapped
+2025,19,United States Grand Prix,2025-10-19,Pierre Gasly,GAS,Alpine F1 Team,14,19,0,Lapped
+2025,19,United States Grand Prix,2025-10-19,Carlos Sainz,SAI,Williams,9,20,0,Retired
+2025,20,Mexico City Grand Prix,2025-10-26,Lando Norris,NOR,McLaren,1,1,25,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Charles Leclerc,LEC,Ferrari,2,2,18,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Max Verstappen,VER,Red Bull,5,3,15,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Oliver Bearman,BEA,Haas F1 Team,9,4,12,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Oscar Piastri,PIA,McLaren,7,5,10,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Andrea Kimi Antonelli,ANT,Mercedes,6,6,8,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,George Russell,RUS,Mercedes,4,7,6,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Lewis Hamilton,HAM,Ferrari,3,8,4,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Esteban Ocon,OCO,Haas F1 Team,11,9,2,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Gabriel Bortoleto,BOR,Sauber,16,10,1,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Yuki Tsunoda,TSU,Red Bull,10,11,0,Finished
+2025,20,Mexico City Grand Prix,2025-10-26,Alexander Albon,ALB,Williams,17,12,0,Lapped
+2025,20,Mexico City Grand Prix,2025-10-26,Isack Hadjar,HAD,RB F1 Team,8,13,0,Lapped
+2025,20,Mexico City Grand Prix,2025-10-26,Lance Stroll,STR,Aston Martin,19,14,0,Lapped
+2025,20,Mexico City Grand Prix,2025-10-26,Pierre Gasly,GAS,Alpine F1 Team,18,15,0,Lapped
+2025,20,Mexico City Grand Prix,2025-10-26,Franco Colapinto,COL,Alpine F1 Team,20,16,0,Lapped
+2025,20,Mexico City Grand Prix,2025-10-26,Carlos Sainz,SAI,Williams,12,17,0,Retired
+2025,20,Mexico City Grand Prix,2025-10-26,Fernando Alonso,ALO,Aston Martin,14,18,0,Retired
+2025,20,Mexico City Grand Prix,2025-10-26,Nico Hülkenberg,HUL,Sauber,13,19,0,Retired
+2025,20,Mexico City Grand Prix,2025-10-26,Liam Lawson,LAW,RB F1 Team,15,20,0,Retired
+2025,21,São Paulo Grand Prix,2025-11-09,Lando Norris,NOR,McLaren,1,1,25,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Andrea Kimi Antonelli,ANT,Mercedes,2,2,18,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Max Verstappen,VER,Red Bull,19,3,15,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,George Russell,RUS,Mercedes,6,4,12,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Oscar Piastri,PIA,McLaren,4,5,10,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Oliver Bearman,BEA,Haas F1 Team,8,6,8,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Liam Lawson,LAW,RB F1 Team,7,7,6,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Isack Hadjar,HAD,RB F1 Team,5,8,4,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Nico Hülkenberg,HUL,Sauber,10,9,2,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Pierre Gasly,GAS,Alpine F1 Team,9,10,1,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Alexander Albon,ALB,Williams,12,11,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Esteban Ocon,OCO,Haas F1 Team,20,12,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Carlos Sainz,SAI,Williams,15,13,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Fernando Alonso,ALO,Aston Martin,11,14,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Franco Colapinto,COL,Alpine F1 Team,16,15,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Lance Stroll,STR,Aston Martin,14,16,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Yuki Tsunoda,TSU,Red Bull,17,17,0,Finished
+2025,21,São Paulo Grand Prix,2025-11-09,Lewis Hamilton,HAM,Ferrari,13,18,0,Retired
+2025,21,São Paulo Grand Prix,2025-11-09,Charles Leclerc,LEC,Ferrari,3,19,0,Retired
+2025,21,São Paulo Grand Prix,2025-11-09,Gabriel Bortoleto,BOR,Sauber,18,20,0,Retired
+2025,22,Las Vegas Grand Prix,2025-11-23,Max Verstappen,VER,Red Bull,2,1,25,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,George Russell,RUS,Mercedes,4,2,18,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Andrea Kimi Antonelli,ANT,Mercedes,17,3,15,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Charles Leclerc,LEC,Ferrari,9,4,12,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Carlos Sainz,SAI,Williams,3,5,10,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Isack Hadjar,HAD,RB F1 Team,8,6,8,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Nico Hülkenberg,HUL,Sauber,11,7,6,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Lewis Hamilton,HAM,Ferrari,19,8,4,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Esteban Ocon,OCO,Haas F1 Team,13,9,2,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Oliver Bearman,BEA,Haas F1 Team,14,10,1,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Fernando Alonso,ALO,Aston Martin,7,11,0,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Yuki Tsunoda,TSU,Red Bull,20,12,0,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Pierre Gasly,GAS,Alpine F1 Team,10,13,0,Finished
+2025,22,Las Vegas Grand Prix,2025-11-23,Liam Lawson,LAW,RB F1 Team,6,14,0,Lapped
+2025,22,Las Vegas Grand Prix,2025-11-23,Franco Colapinto,COL,Alpine F1 Team,15,15,0,Lapped
+2025,22,Las Vegas Grand Prix,2025-11-23,Alexander Albon,ALB,Williams,16,16,0,Retired
+2025,22,Las Vegas Grand Prix,2025-11-23,Gabriel Bortoleto,BOR,Sauber,18,17,0,Retired
+2025,22,Las Vegas Grand Prix,2025-11-23,Lance Stroll,STR,Aston Martin,12,18,0,Retired
+2025,22,Las Vegas Grand Prix,2025-11-23,Lando Norris,NOR,McLaren,1,19,0,Disqualified
+2025,22,Las Vegas Grand Prix,2025-11-23,Oscar Piastri,PIA,McLaren,5,20,0,Disqualified
+2025,23,Qatar Grand Prix,2025-11-30,Max Verstappen,VER,Red Bull,3,1,25,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Oscar Piastri,PIA,McLaren,1,2,18,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Carlos Sainz,SAI,Williams,7,3,15,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Lando Norris,NOR,McLaren,2,4,12,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Andrea Kimi Antonelli,ANT,Mercedes,5,5,10,Finished
+2025,23,Qatar Grand Prix,2025-11-30,George Russell,RUS,Mercedes,4,6,8,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Fernando Alonso,ALO,Aston Martin,8,7,6,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Charles Leclerc,LEC,Ferrari,10,8,4,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Liam Lawson,LAW,RB F1 Team,12,9,2,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Yuki Tsunoda,TSU,Red Bull,15,10,1,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Alexander Albon,ALB,Williams,14,11,0,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Lewis Hamilton,HAM,Ferrari,17,12,0,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Gabriel Bortoleto,BOR,Sauber,19,13,0,Finished
+2025,23,Qatar Grand Prix,2025-11-30,Franco Colapinto,COL,Alpine F1 Team,20,14,0,Lapped
+2025,23,Qatar Grand Prix,2025-11-30,Esteban Ocon,OCO,Haas F1 Team,16,15,0,Lapped
+2025,23,Qatar Grand Prix,2025-11-30,Pierre Gasly,GAS,Alpine F1 Team,9,16,0,Lapped
+2025,23,Qatar Grand Prix,2025-11-30,Lance Stroll,STR,Aston Martin,18,17,0,Retired
+2025,23,Qatar Grand Prix,2025-11-30,Isack Hadjar,HAD,RB F1 Team,6,18,0,Retired
+2025,23,Qatar Grand Prix,2025-11-30,Oliver Bearman,BEA,Haas F1 Team,13,19,0,Retired
+2025,23,Qatar Grand Prix,2025-11-30,Nico Hülkenberg,HUL,Sauber,11,20,0,Retired
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Oscar Piastri,PIA,McLaren,3,2,18,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Lando Norris,NOR,McLaren,2,3,15,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Charles Leclerc,LEC,Ferrari,5,4,12,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,George Russell,RUS,Mercedes,4,5,10,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Fernando Alonso,ALO,Aston Martin,6,6,8,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Esteban Ocon,OCO,Haas F1 Team,8,7,6,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Lewis Hamilton,HAM,Ferrari,16,8,4,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Nico Hülkenberg,HUL,Sauber,18,9,2,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Lance Stroll,STR,Aston Martin,15,10,1,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Gabriel Bortoleto,BOR,Sauber,7,11,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Oliver Bearman,BEA,Haas F1 Team,11,12,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Carlos Sainz,SAI,Williams,12,13,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Yuki Tsunoda,TSU,Red Bull,10,14,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Andrea Kimi Antonelli,ANT,Mercedes,14,15,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Alexander Albon,ALB,Williams,17,16,0,Finished
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Isack Hadjar,HAD,RB F1 Team,9,17,0,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Liam Lawson,LAW,RB F1 Team,13,18,0,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Pierre Gasly,GAS,Alpine F1 Team,19,19,0,Lapped
+2025,24,Abu Dhabi Grand Prix,2025-12-07,Franco Colapinto,COL,Alpine F1 Team,20,20,0,Lapped

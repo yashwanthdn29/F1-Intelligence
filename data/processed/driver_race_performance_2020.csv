@@ -1,0 +1,341 @@
+season,round,race_name,date,driver,driver_code,team,grid_position,finish_position,points,status,positions_gained
+2020,1,Austrian Grand Prix,2020-07-05,Valtteri Bottas,BOT,Mercedes,1,1,25,Finished,0
+2020,1,Austrian Grand Prix,2020-07-05,Charles Leclerc,LEC,Ferrari,7,2,18,Finished,5
+2020,1,Austrian Grand Prix,2020-07-05,Lando Norris,NOR,McLaren,3,3,16,Finished,0
+2020,1,Austrian Grand Prix,2020-07-05,Lewis Hamilton,HAM,Mercedes,5,4,12,Finished,1
+2020,1,Austrian Grand Prix,2020-07-05,Carlos Sainz,SAI,McLaren,8,5,10,Finished,3
+2020,1,Austrian Grand Prix,2020-07-05,Sergio Pérez,PER,Racing Point,6,6,8,Finished,0
+2020,1,Austrian Grand Prix,2020-07-05,Pierre Gasly,GAS,AlphaTauri,12,7,6,Finished,5
+2020,1,Austrian Grand Prix,2020-07-05,Esteban Ocon,OCO,Renault,14,8,4,Finished,6
+2020,1,Austrian Grand Prix,2020-07-05,Antonio Giovinazzi,GIO,Alfa Romeo,18,9,2,Finished,9
+2020,1,Austrian Grand Prix,2020-07-05,Sebastian Vettel,VET,Ferrari,11,10,1,Finished,1
+2020,1,Austrian Grand Prix,2020-07-05,Nicholas Latifi,LAT,Williams,20,11,0,Finished,9
+2020,1,Austrian Grand Prix,2020-07-05,Daniil Kvyat,KVY,AlphaTauri,13,12,0,Suspension,1
+2020,1,Austrian Grand Prix,2020-07-05,Alexander Albon,ALB,Red Bull,4,13,0,Electronics,-9
+2020,1,Austrian Grand Prix,2020-07-05,Kimi Räikkönen,RAI,Alfa Romeo,19,14,0,Wheel,5
+2020,1,Austrian Grand Prix,2020-07-05,George Russell,RUS,Williams,17,15,0,Fuel pressure,2
+2020,1,Austrian Grand Prix,2020-07-05,Romain Grosjean,GRO,Haas F1 Team,15,16,0,Brakes,-1
+2020,1,Austrian Grand Prix,2020-07-05,Kevin Magnussen,MAG,Haas F1 Team,16,17,0,Brakes,-1
+2020,1,Austrian Grand Prix,2020-07-05,Lance Stroll,STR,Racing Point,9,18,0,Engine,-9
+2020,1,Austrian Grand Prix,2020-07-05,Daniel Ricciardo,RIC,Renault,10,19,0,Overheating,-9
+2020,1,Austrian Grand Prix,2020-07-05,Max Verstappen,VER,Red Bull,2,20,0,Electronics,-18
+2020,2,Styrian Grand Prix,2020-07-12,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished,0
+2020,2,Styrian Grand Prix,2020-07-12,Valtteri Bottas,BOT,Mercedes,4,2,18,Finished,2
+2020,2,Styrian Grand Prix,2020-07-12,Max Verstappen,VER,Red Bull,2,3,15,Finished,-1
+2020,2,Styrian Grand Prix,2020-07-12,Alexander Albon,ALB,Red Bull,6,4,12,Finished,2
+2020,2,Styrian Grand Prix,2020-07-12,Lando Norris,NOR,McLaren,9,5,10,Finished,4
+2020,2,Styrian Grand Prix,2020-07-12,Sergio Pérez,PER,Racing Point,17,6,8,Finished,11
+2020,2,Styrian Grand Prix,2020-07-12,Lance Stroll,STR,Racing Point,12,7,6,Finished,5
+2020,2,Styrian Grand Prix,2020-07-12,Daniel Ricciardo,RIC,Renault,8,8,4,Finished,0
+2020,2,Styrian Grand Prix,2020-07-12,Carlos Sainz,SAI,McLaren,3,9,3,+1 Lap,-6
+2020,2,Styrian Grand Prix,2020-07-12,Daniil Kvyat,KVY,AlphaTauri,13,10,1,+1 Lap,3
+2020,2,Styrian Grand Prix,2020-07-12,Kimi Räikkönen,RAI,Alfa Romeo,16,11,0,+1 Lap,5
+2020,2,Styrian Grand Prix,2020-07-12,Kevin Magnussen,MAG,Haas F1 Team,15,12,0,+1 Lap,3
+2020,2,Styrian Grand Prix,2020-07-12,Romain Grosjean,GRO,Haas F1 Team,0,13,0,+1 Lap,-13
+2020,2,Styrian Grand Prix,2020-07-12,Antonio Giovinazzi,GIO,Alfa Romeo,19,14,0,+1 Lap,5
+2020,2,Styrian Grand Prix,2020-07-12,Pierre Gasly,GAS,AlphaTauri,7,15,0,+1 Lap,-8
+2020,2,Styrian Grand Prix,2020-07-12,George Russell,RUS,Williams,11,16,0,+2 Laps,-5
+2020,2,Styrian Grand Prix,2020-07-12,Nicholas Latifi,LAT,Williams,18,17,0,+2 Laps,1
+2020,2,Styrian Grand Prix,2020-07-12,Esteban Ocon,OCO,Renault,5,18,0,Overheating,-13
+2020,2,Styrian Grand Prix,2020-07-12,Charles Leclerc,LEC,Ferrari,14,19,0,Collision damage,-5
+2020,2,Styrian Grand Prix,2020-07-12,Sebastian Vettel,VET,Ferrari,10,20,0,Collision damage,-10
+2020,3,Hungarian Grand Prix,2020-07-19,Lewis Hamilton,HAM,Mercedes,1,1,26,Finished,0
+2020,3,Hungarian Grand Prix,2020-07-19,Max Verstappen,VER,Red Bull,7,2,18,Finished,5
+2020,3,Hungarian Grand Prix,2020-07-19,Valtteri Bottas,BOT,Mercedes,2,3,15,Finished,-1
+2020,3,Hungarian Grand Prix,2020-07-19,Lance Stroll,STR,Racing Point,3,4,12,Finished,-1
+2020,3,Hungarian Grand Prix,2020-07-19,Alexander Albon,ALB,Red Bull,13,5,10,Finished,8
+2020,3,Hungarian Grand Prix,2020-07-19,Sebastian Vettel,VET,Ferrari,5,6,8,+1 Lap,-1
+2020,3,Hungarian Grand Prix,2020-07-19,Sergio Pérez,PER,Racing Point,4,7,6,+1 Lap,-3
+2020,3,Hungarian Grand Prix,2020-07-19,Daniel Ricciardo,RIC,Renault,11,8,4,+1 Lap,3
+2020,3,Hungarian Grand Prix,2020-07-19,Carlos Sainz,SAI,McLaren,9,9,2,+1 Lap,0
+2020,3,Hungarian Grand Prix,2020-07-19,Kevin Magnussen,MAG,Haas F1 Team,0,10,1,+1 Lap,-10
+2020,3,Hungarian Grand Prix,2020-07-19,Charles Leclerc,LEC,Ferrari,6,11,0,+1 Lap,-5
+2020,3,Hungarian Grand Prix,2020-07-19,Daniil Kvyat,KVY,AlphaTauri,17,12,0,+1 Lap,5
+2020,3,Hungarian Grand Prix,2020-07-19,Lando Norris,NOR,McLaren,8,13,0,+1 Lap,-5
+2020,3,Hungarian Grand Prix,2020-07-19,Esteban Ocon,OCO,Renault,14,14,0,+1 Lap,0
+2020,3,Hungarian Grand Prix,2020-07-19,Kimi Räikkönen,RAI,Alfa Romeo,20,15,0,+1 Lap,5
+2020,3,Hungarian Grand Prix,2020-07-19,Romain Grosjean,GRO,Haas F1 Team,0,16,0,+1 Lap,-16
+2020,3,Hungarian Grand Prix,2020-07-19,Antonio Giovinazzi,GIO,Alfa Romeo,19,17,0,+1 Lap,2
+2020,3,Hungarian Grand Prix,2020-07-19,George Russell,RUS,Williams,12,18,0,+1 Lap,-6
+2020,3,Hungarian Grand Prix,2020-07-19,Nicholas Latifi,LAT,Williams,15,19,0,+5 Laps,-4
+2020,3,Hungarian Grand Prix,2020-07-19,Pierre Gasly,GAS,AlphaTauri,10,20,0,Engine,-10
+2020,4,British Grand Prix,2020-08-02,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished,0
+2020,4,British Grand Prix,2020-08-02,Max Verstappen,VER,Red Bull,3,2,19,Finished,1
+2020,4,British Grand Prix,2020-08-02,Charles Leclerc,LEC,Ferrari,4,3,15,Finished,1
+2020,4,British Grand Prix,2020-08-02,Daniel Ricciardo,RIC,Renault,8,4,12,Finished,4
+2020,4,British Grand Prix,2020-08-02,Lando Norris,NOR,McLaren,5,5,10,Finished,0
+2020,4,British Grand Prix,2020-08-02,Esteban Ocon,OCO,Renault,9,6,8,Finished,3
+2020,4,British Grand Prix,2020-08-02,Pierre Gasly,GAS,AlphaTauri,11,7,6,Finished,4
+2020,4,British Grand Prix,2020-08-02,Alexander Albon,ALB,Red Bull,12,8,4,Finished,4
+2020,4,British Grand Prix,2020-08-02,Lance Stroll,STR,Racing Point,6,9,2,Finished,-3
+2020,4,British Grand Prix,2020-08-02,Sebastian Vettel,VET,Ferrari,10,10,1,Finished,0
+2020,4,British Grand Prix,2020-08-02,Valtteri Bottas,BOT,Mercedes,2,11,0,Finished,-9
+2020,4,British Grand Prix,2020-08-02,George Russell,RUS,Williams,20,12,0,Finished,8
+2020,4,British Grand Prix,2020-08-02,Carlos Sainz,SAI,McLaren,7,13,0,Finished,-6
+2020,4,British Grand Prix,2020-08-02,Antonio Giovinazzi,GIO,Alfa Romeo,15,14,0,Finished,1
+2020,4,British Grand Prix,2020-08-02,Nicholas Latifi,LAT,Williams,18,15,0,Finished,3
+2020,4,British Grand Prix,2020-08-02,Romain Grosjean,GRO,Haas F1 Team,17,16,0,Finished,1
+2020,4,British Grand Prix,2020-08-02,Kimi Räikkönen,RAI,Alfa Romeo,16,17,0,+1 Lap,-1
+2020,4,British Grand Prix,2020-08-02,Daniil Kvyat,KVY,AlphaTauri,19,18,0,Accident,1
+2020,4,British Grand Prix,2020-08-02,Kevin Magnussen,MAG,Haas F1 Team,14,19,0,Collision,-5
+2020,4,British Grand Prix,2020-08-02,Nico Hülkenberg,HUL,Racing Point,13,20,0,Power Unit,-7
+2020,5,70th Anniversary Grand Prix,2020-08-09,Max Verstappen,VER,Red Bull,4,1,25,Finished,3
+2020,5,70th Anniversary Grand Prix,2020-08-09,Lewis Hamilton,HAM,Mercedes,2,2,19,Finished,0
+2020,5,70th Anniversary Grand Prix,2020-08-09,Valtteri Bottas,BOT,Mercedes,1,3,15,Finished,-2
+2020,5,70th Anniversary Grand Prix,2020-08-09,Charles Leclerc,LEC,Ferrari,8,4,12,Finished,4
+2020,5,70th Anniversary Grand Prix,2020-08-09,Alexander Albon,ALB,Red Bull,9,5,10,Finished,4
+2020,5,70th Anniversary Grand Prix,2020-08-09,Lance Stroll,STR,Racing Point,6,6,8,Finished,0
+2020,5,70th Anniversary Grand Prix,2020-08-09,Nico Hülkenberg,HUL,Racing Point,3,7,6,Finished,-4
+2020,5,70th Anniversary Grand Prix,2020-08-09,Esteban Ocon,OCO,Renault,14,8,4,Finished,6
+2020,5,70th Anniversary Grand Prix,2020-08-09,Lando Norris,NOR,McLaren,10,9,2,Finished,1
+2020,5,70th Anniversary Grand Prix,2020-08-09,Daniil Kvyat,KVY,AlphaTauri,16,10,1,Finished,6
+2020,5,70th Anniversary Grand Prix,2020-08-09,Pierre Gasly,GAS,AlphaTauri,7,11,0,Finished,-4
+2020,5,70th Anniversary Grand Prix,2020-08-09,Sebastian Vettel,VET,Ferrari,11,12,0,Finished,-1
+2020,5,70th Anniversary Grand Prix,2020-08-09,Carlos Sainz,SAI,McLaren,12,13,0,Finished,-1
+2020,5,70th Anniversary Grand Prix,2020-08-09,Daniel Ricciardo,RIC,Renault,5,14,0,+1 Lap,-9
+2020,5,70th Anniversary Grand Prix,2020-08-09,Kimi Räikkönen,RAI,Alfa Romeo,20,15,0,+1 Lap,5
+2020,5,70th Anniversary Grand Prix,2020-08-09,Romain Grosjean,GRO,Haas F1 Team,13,16,0,+1 Lap,-3
+2020,5,70th Anniversary Grand Prix,2020-08-09,Antonio Giovinazzi,GIO,Alfa Romeo,19,17,0,+1 Lap,2
+2020,5,70th Anniversary Grand Prix,2020-08-09,George Russell,RUS,Williams,15,18,0,+1 Lap,-3
+2020,5,70th Anniversary Grand Prix,2020-08-09,Nicholas Latifi,LAT,Williams,18,19,0,+1 Lap,-1
+2020,5,70th Anniversary Grand Prix,2020-08-09,Kevin Magnussen,MAG,Haas F1 Team,17,20,0,Retired,-3
+2020,6,Spanish Grand Prix,2020-08-16,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished,0
+2020,6,Spanish Grand Prix,2020-08-16,Max Verstappen,VER,Red Bull,3,2,18,Finished,1
+2020,6,Spanish Grand Prix,2020-08-16,Valtteri Bottas,BOT,Mercedes,2,3,16,Finished,-1
+2020,6,Spanish Grand Prix,2020-08-16,Lance Stroll,STR,Racing Point,5,4,12,+1 Lap,1
+2020,6,Spanish Grand Prix,2020-08-16,Sergio Pérez,PER,Racing Point,4,5,10,+1 Lap,-1
+2020,6,Spanish Grand Prix,2020-08-16,Carlos Sainz,SAI,McLaren,7,6,8,+1 Lap,1
+2020,6,Spanish Grand Prix,2020-08-16,Sebastian Vettel,VET,Ferrari,11,7,6,+1 Lap,4
+2020,6,Spanish Grand Prix,2020-08-16,Alexander Albon,ALB,Red Bull,6,8,4,+1 Lap,-2
+2020,6,Spanish Grand Prix,2020-08-16,Pierre Gasly,GAS,AlphaTauri,10,9,2,+1 Lap,1
+2020,6,Spanish Grand Prix,2020-08-16,Lando Norris,NOR,McLaren,8,10,1,+1 Lap,-2
+2020,6,Spanish Grand Prix,2020-08-16,Daniel Ricciardo,RIC,Renault,13,11,0,+1 Lap,2
+2020,6,Spanish Grand Prix,2020-08-16,Daniil Kvyat,KVY,AlphaTauri,12,12,0,+1 Lap,0
+2020,6,Spanish Grand Prix,2020-08-16,Esteban Ocon,OCO,Renault,15,13,0,+1 Lap,2
+2020,6,Spanish Grand Prix,2020-08-16,Kimi Räikkönen,RAI,Alfa Romeo,14,14,0,+1 Lap,0
+2020,6,Spanish Grand Prix,2020-08-16,Kevin Magnussen,MAG,Haas F1 Team,16,15,0,+1 Lap,1
+2020,6,Spanish Grand Prix,2020-08-16,Antonio Giovinazzi,GIO,Alfa Romeo,20,16,0,+1 Lap,4
+2020,6,Spanish Grand Prix,2020-08-16,George Russell,RUS,Williams,18,17,0,+1 Lap,1
+2020,6,Spanish Grand Prix,2020-08-16,Nicholas Latifi,LAT,Williams,19,18,0,+2 Laps,1
+2020,6,Spanish Grand Prix,2020-08-16,Romain Grosjean,GRO,Haas F1 Team,17,19,0,+2 Laps,-2
+2020,6,Spanish Grand Prix,2020-08-16,Charles Leclerc,LEC,Ferrari,9,20,0,Electronics,-11
+2020,7,Belgian Grand Prix,2020-08-30,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Valtteri Bottas,BOT,Mercedes,2,2,18,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Max Verstappen,VER,Red Bull,3,3,15,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Daniel Ricciardo,RIC,Renault,4,4,13,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Esteban Ocon,OCO,Renault,6,5,10,Finished,1
+2020,7,Belgian Grand Prix,2020-08-30,Alexander Albon,ALB,Red Bull,5,6,8,Finished,-1
+2020,7,Belgian Grand Prix,2020-08-30,Lando Norris,NOR,McLaren,10,7,6,Finished,3
+2020,7,Belgian Grand Prix,2020-08-30,Pierre Gasly,GAS,AlphaTauri,12,8,4,Finished,4
+2020,7,Belgian Grand Prix,2020-08-30,Lance Stroll,STR,Racing Point,9,9,2,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Sergio Pérez,PER,Racing Point,8,10,1,Finished,-2
+2020,7,Belgian Grand Prix,2020-08-30,Daniil Kvyat,KVY,AlphaTauri,11,11,0,Finished,0
+2020,7,Belgian Grand Prix,2020-08-30,Kimi Räikkönen,RAI,Alfa Romeo,16,12,0,Finished,4
+2020,7,Belgian Grand Prix,2020-08-30,Sebastian Vettel,VET,Ferrari,14,13,0,Finished,1
+2020,7,Belgian Grand Prix,2020-08-30,Charles Leclerc,LEC,Ferrari,13,14,0,Finished,-1
+2020,7,Belgian Grand Prix,2020-08-30,Romain Grosjean,GRO,Haas F1 Team,17,15,0,Finished,2
+2020,7,Belgian Grand Prix,2020-08-30,Nicholas Latifi,LAT,Williams,19,16,0,Finished,3
+2020,7,Belgian Grand Prix,2020-08-30,Kevin Magnussen,MAG,Haas F1 Team,20,17,0,Finished,3
+2020,7,Belgian Grand Prix,2020-08-30,Antonio Giovinazzi,GIO,Alfa Romeo,18,18,0,Accident,0
+2020,7,Belgian Grand Prix,2020-08-30,George Russell,RUS,Williams,15,19,0,Debris,-4
+2020,7,Belgian Grand Prix,2020-08-30,Carlos Sainz,SAI,McLaren,7,20,0,Exhaust,-13
+2020,8,Italian Grand Prix,2020-09-06,Pierre Gasly,GAS,AlphaTauri,10,1,25,Finished,9
+2020,8,Italian Grand Prix,2020-09-06,Carlos Sainz,SAI,McLaren,3,2,18,Finished,1
+2020,8,Italian Grand Prix,2020-09-06,Lance Stroll,STR,Racing Point,8,3,15,Finished,5
+2020,8,Italian Grand Prix,2020-09-06,Lando Norris,NOR,McLaren,6,4,12,Finished,2
+2020,8,Italian Grand Prix,2020-09-06,Valtteri Bottas,BOT,Mercedes,2,5,10,Finished,-3
+2020,8,Italian Grand Prix,2020-09-06,Daniel Ricciardo,RIC,Renault,7,6,8,Finished,1
+2020,8,Italian Grand Prix,2020-09-06,Lewis Hamilton,HAM,Mercedes,1,7,7,Finished,-6
+2020,8,Italian Grand Prix,2020-09-06,Esteban Ocon,OCO,Renault,12,8,4,Finished,4
+2020,8,Italian Grand Prix,2020-09-06,Daniil Kvyat,KVY,AlphaTauri,11,9,2,Finished,2
+2020,8,Italian Grand Prix,2020-09-06,Sergio Pérez,PER,Racing Point,4,10,1,Finished,-6
+2020,8,Italian Grand Prix,2020-09-06,Nicholas Latifi,LAT,Williams,20,11,0,Finished,9
+2020,8,Italian Grand Prix,2020-09-06,Romain Grosjean,GRO,Haas F1 Team,16,12,0,Finished,4
+2020,8,Italian Grand Prix,2020-09-06,Kimi Räikkönen,RAI,Alfa Romeo,14,13,0,Finished,1
+2020,8,Italian Grand Prix,2020-09-06,George Russell,RUS,Williams,19,14,0,Finished,5
+2020,8,Italian Grand Prix,2020-09-06,Alexander Albon,ALB,Red Bull,9,15,0,Finished,-6
+2020,8,Italian Grand Prix,2020-09-06,Antonio Giovinazzi,GIO,Alfa Romeo,18,16,0,Finished,2
+2020,8,Italian Grand Prix,2020-09-06,Max Verstappen,VER,Red Bull,5,17,0,Power Unit,-12
+2020,8,Italian Grand Prix,2020-09-06,Charles Leclerc,LEC,Ferrari,13,18,0,Accident,-5
+2020,8,Italian Grand Prix,2020-09-06,Kevin Magnussen,MAG,Haas F1 Team,15,19,0,Power Unit,-4
+2020,8,Italian Grand Prix,2020-09-06,Sebastian Vettel,VET,Ferrari,17,20,0,Brakes,-3
+2020,9,Tuscan Grand Prix,2020-09-13,Lewis Hamilton,HAM,Mercedes,1,1,26,Finished,0
+2020,9,Tuscan Grand Prix,2020-09-13,Valtteri Bottas,BOT,Mercedes,2,2,18,Finished,0
+2020,9,Tuscan Grand Prix,2020-09-13,Alexander Albon,ALB,Red Bull,4,3,15,Finished,1
+2020,9,Tuscan Grand Prix,2020-09-13,Daniel Ricciardo,RIC,Renault,8,4,12,Finished,4
+2020,9,Tuscan Grand Prix,2020-09-13,Sergio Pérez,PER,Racing Point,7,5,10,Finished,2
+2020,9,Tuscan Grand Prix,2020-09-13,Lando Norris,NOR,McLaren,11,6,8,Finished,5
+2020,9,Tuscan Grand Prix,2020-09-13,Daniil Kvyat,KVY,AlphaTauri,12,7,6,Finished,5
+2020,9,Tuscan Grand Prix,2020-09-13,Charles Leclerc,LEC,Ferrari,5,8,4,Finished,-3
+2020,9,Tuscan Grand Prix,2020-09-13,Kimi Räikkönen,RAI,Alfa Romeo,13,9,2,Finished,4
+2020,9,Tuscan Grand Prix,2020-09-13,Sebastian Vettel,VET,Ferrari,14,10,1,Finished,4
+2020,9,Tuscan Grand Prix,2020-09-13,George Russell,RUS,Williams,18,11,0,Finished,7
+2020,9,Tuscan Grand Prix,2020-09-13,Romain Grosjean,GRO,Haas F1 Team,15,12,0,Finished,3
+2020,9,Tuscan Grand Prix,2020-09-13,Lance Stroll,STR,Racing Point,6,13,0,Puncture,-7
+2020,9,Tuscan Grand Prix,2020-09-13,Esteban Ocon,OCO,Renault,10,14,0,Brakes,-4
+2020,9,Tuscan Grand Prix,2020-09-13,Nicholas Latifi,LAT,Williams,19,15,0,Collision,4
+2020,9,Tuscan Grand Prix,2020-09-13,Kevin Magnussen,MAG,Haas F1 Team,20,16,0,Collision,4
+2020,9,Tuscan Grand Prix,2020-09-13,Antonio Giovinazzi,GIO,Alfa Romeo,17,17,0,Collision,0
+2020,9,Tuscan Grand Prix,2020-09-13,Carlos Sainz,SAI,McLaren,9,18,0,Collision,-9
+2020,9,Tuscan Grand Prix,2020-09-13,Max Verstappen,VER,Red Bull,3,19,0,Collision,-16
+2020,9,Tuscan Grand Prix,2020-09-13,Pierre Gasly,GAS,AlphaTauri,16,20,0,Collision,-4
+2020,10,Russian Grand Prix,2020-09-27,Valtteri Bottas,BOT,Mercedes,3,1,26,Finished,2
+2020,10,Russian Grand Prix,2020-09-27,Max Verstappen,VER,Red Bull,2,2,18,Finished,0
+2020,10,Russian Grand Prix,2020-09-27,Lewis Hamilton,HAM,Mercedes,1,3,15,Finished,-2
+2020,10,Russian Grand Prix,2020-09-27,Sergio Pérez,PER,Racing Point,4,4,12,Finished,0
+2020,10,Russian Grand Prix,2020-09-27,Daniel Ricciardo,RIC,Renault,5,5,10,Finished,0
+2020,10,Russian Grand Prix,2020-09-27,Charles Leclerc,LEC,Ferrari,10,6,8,Finished,4
+2020,10,Russian Grand Prix,2020-09-27,Esteban Ocon,OCO,Renault,7,7,6,Finished,0
+2020,10,Russian Grand Prix,2020-09-27,Daniil Kvyat,KVY,AlphaTauri,11,8,4,Finished,3
+2020,10,Russian Grand Prix,2020-09-27,Pierre Gasly,GAS,AlphaTauri,9,9,2,Finished,0
+2020,10,Russian Grand Prix,2020-09-27,Alexander Albon,ALB,Red Bull,15,10,1,Finished,5
+2020,10,Russian Grand Prix,2020-09-27,Antonio Giovinazzi,GIO,Alfa Romeo,17,11,0,+1 Lap,6
+2020,10,Russian Grand Prix,2020-09-27,Kevin Magnussen,MAG,Haas F1 Team,18,12,0,+1 Lap,6
+2020,10,Russian Grand Prix,2020-09-27,Sebastian Vettel,VET,Ferrari,14,13,0,+1 Lap,1
+2020,10,Russian Grand Prix,2020-09-27,Kimi Räikkönen,RAI,Alfa Romeo,19,14,0,+1 Lap,5
+2020,10,Russian Grand Prix,2020-09-27,Lando Norris,NOR,McLaren,8,15,0,+1 Lap,-7
+2020,10,Russian Grand Prix,2020-09-27,Nicholas Latifi,LAT,Williams,20,16,0,+1 Lap,4
+2020,10,Russian Grand Prix,2020-09-27,Romain Grosjean,GRO,Haas F1 Team,16,17,0,+1 Lap,-1
+2020,10,Russian Grand Prix,2020-09-27,George Russell,RUS,Williams,13,18,0,+1 Lap,-5
+2020,10,Russian Grand Prix,2020-09-27,Carlos Sainz,SAI,McLaren,6,19,0,Accident,-13
+2020,10,Russian Grand Prix,2020-09-27,Lance Stroll,STR,Racing Point,12,20,0,Collision,-8
+2020,11,Eifel Grand Prix,2020-10-11,Lewis Hamilton,HAM,Mercedes,2,1,25,Finished,1
+2020,11,Eifel Grand Prix,2020-10-11,Max Verstappen,VER,Red Bull,3,2,19,Finished,1
+2020,11,Eifel Grand Prix,2020-10-11,Daniel Ricciardo,RIC,Renault,6,3,15,Finished,3
+2020,11,Eifel Grand Prix,2020-10-11,Sergio Pérez,PER,Racing Point,9,4,12,Finished,5
+2020,11,Eifel Grand Prix,2020-10-11,Carlos Sainz,SAI,McLaren,10,5,10,Finished,5
+2020,11,Eifel Grand Prix,2020-10-11,Pierre Gasly,GAS,AlphaTauri,12,6,8,Finished,6
+2020,11,Eifel Grand Prix,2020-10-11,Charles Leclerc,LEC,Ferrari,4,7,6,Finished,-3
+2020,11,Eifel Grand Prix,2020-10-11,Nico Hülkenberg,HUL,Racing Point,20,8,4,Finished,12
+2020,11,Eifel Grand Prix,2020-10-11,Romain Grosjean,GRO,Haas F1 Team,16,9,2,Finished,7
+2020,11,Eifel Grand Prix,2020-10-11,Antonio Giovinazzi,GIO,Alfa Romeo,14,10,1,Finished,4
+2020,11,Eifel Grand Prix,2020-10-11,Sebastian Vettel,VET,Ferrari,11,11,0,Finished,0
+2020,11,Eifel Grand Prix,2020-10-11,Kimi Räikkönen,RAI,Alfa Romeo,19,12,0,Finished,7
+2020,11,Eifel Grand Prix,2020-10-11,Kevin Magnussen,MAG,Haas F1 Team,15,13,0,Finished,2
+2020,11,Eifel Grand Prix,2020-10-11,Nicholas Latifi,LAT,Williams,18,14,0,Finished,4
+2020,11,Eifel Grand Prix,2020-10-11,Daniil Kvyat,KVY,AlphaTauri,13,15,0,Finished,-2
+2020,11,Eifel Grand Prix,2020-10-11,Lando Norris,NOR,McLaren,8,16,0,Power Unit,-8
+2020,11,Eifel Grand Prix,2020-10-11,Alexander Albon,ALB,Red Bull,5,17,0,Radiator,-12
+2020,11,Eifel Grand Prix,2020-10-11,Esteban Ocon,OCO,Renault,7,18,0,Gearbox,-11
+2020,11,Eifel Grand Prix,2020-10-11,Valtteri Bottas,BOT,Mercedes,1,19,0,Power Unit,-18
+2020,11,Eifel Grand Prix,2020-10-11,George Russell,RUS,Williams,17,20,0,Collision,-3
+2020,12,Portuguese Grand Prix,2020-10-25,Lewis Hamilton,HAM,Mercedes,1,1,26,Finished,0
+2020,12,Portuguese Grand Prix,2020-10-25,Valtteri Bottas,BOT,Mercedes,2,2,18,Finished,0
+2020,12,Portuguese Grand Prix,2020-10-25,Max Verstappen,VER,Red Bull,3,3,15,Finished,0
+2020,12,Portuguese Grand Prix,2020-10-25,Charles Leclerc,LEC,Ferrari,4,4,12,Finished,0
+2020,12,Portuguese Grand Prix,2020-10-25,Pierre Gasly,GAS,AlphaTauri,9,5,10,+1 Lap,4
+2020,12,Portuguese Grand Prix,2020-10-25,Carlos Sainz,SAI,McLaren,7,6,8,+1 Lap,1
+2020,12,Portuguese Grand Prix,2020-10-25,Sergio Pérez,PER,Racing Point,5,7,6,+1 Lap,-2
+2020,12,Portuguese Grand Prix,2020-10-25,Esteban Ocon,OCO,Renault,11,8,4,+1 Lap,3
+2020,12,Portuguese Grand Prix,2020-10-25,Daniel Ricciardo,RIC,Renault,10,9,2,+1 Lap,1
+2020,12,Portuguese Grand Prix,2020-10-25,Sebastian Vettel,VET,Ferrari,15,10,1,+1 Lap,5
+2020,12,Portuguese Grand Prix,2020-10-25,Kimi Räikkönen,RAI,Alfa Romeo,16,11,0,+1 Lap,5
+2020,12,Portuguese Grand Prix,2020-10-25,Alexander Albon,ALB,Red Bull,6,12,0,+1 Lap,-6
+2020,12,Portuguese Grand Prix,2020-10-25,Lando Norris,NOR,McLaren,8,13,0,+1 Lap,-5
+2020,12,Portuguese Grand Prix,2020-10-25,George Russell,RUS,Williams,14,14,0,+1 Lap,0
+2020,12,Portuguese Grand Prix,2020-10-25,Antonio Giovinazzi,GIO,Alfa Romeo,17,15,0,+1 Lap,2
+2020,12,Portuguese Grand Prix,2020-10-25,Kevin Magnussen,MAG,Haas F1 Team,19,16,0,+1 Lap,3
+2020,12,Portuguese Grand Prix,2020-10-25,Romain Grosjean,GRO,Haas F1 Team,18,17,0,+1 Lap,1
+2020,12,Portuguese Grand Prix,2020-10-25,Nicholas Latifi,LAT,Williams,20,18,0,+2 Laps,2
+2020,12,Portuguese Grand Prix,2020-10-25,Daniil Kvyat,KVY,AlphaTauri,13,19,0,+2 Laps,-6
+2020,12,Portuguese Grand Prix,2020-10-25,Lance Stroll,STR,Racing Point,12,20,0,Collision damage,-8
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Lewis Hamilton,HAM,Mercedes,2,1,26,Finished,1
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Valtteri Bottas,BOT,Mercedes,1,2,18,Finished,-1
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Daniel Ricciardo,RIC,Renault,5,3,15,Finished,2
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Daniil Kvyat,KVY,AlphaTauri,8,4,12,Finished,4
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Charles Leclerc,LEC,Ferrari,7,5,10,Finished,2
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Sergio Pérez,PER,Racing Point,11,6,8,Finished,5
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Carlos Sainz,SAI,McLaren,10,7,6,Finished,3
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Lando Norris,NOR,McLaren,9,8,4,Finished,1
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Kimi Räikkönen,RAI,Alfa Romeo,18,9,2,Finished,9
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Antonio Giovinazzi,GIO,Alfa Romeo,20,10,1,Finished,10
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Nicholas Latifi,LAT,Williams,19,11,0,Finished,8
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Sebastian Vettel,VET,Ferrari,14,12,0,Finished,2
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Lance Stroll,STR,Racing Point,15,13,0,Finished,2
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Romain Grosjean,GRO,Haas F1 Team,16,14,0,Finished,2
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Alexander Albon,ALB,Red Bull,6,15,0,Finished,-9
+2020,13,Emilia Romagna Grand Prix,2020-11-01,George Russell,RUS,Williams,13,16,0,Accident,-3
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Max Verstappen,VER,Red Bull,3,17,0,Puncture,-14
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Kevin Magnussen,MAG,Haas F1 Team,17,18,0,Illness,-1
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Esteban Ocon,OCO,Renault,12,19,0,Gearbox,-7
+2020,13,Emilia Romagna Grand Prix,2020-11-01,Pierre Gasly,GAS,AlphaTauri,4,20,0,Water pressure,-16
+2020,14,Turkish Grand Prix,2020-11-15,Lewis Hamilton,HAM,Mercedes,6,1,25,Finished,5
+2020,14,Turkish Grand Prix,2020-11-15,Sergio Pérez,PER,Racing Point,3,2,18,Finished,1
+2020,14,Turkish Grand Prix,2020-11-15,Sebastian Vettel,VET,Ferrari,11,3,15,Finished,8
+2020,14,Turkish Grand Prix,2020-11-15,Charles Leclerc,LEC,Ferrari,12,4,12,Finished,8
+2020,14,Turkish Grand Prix,2020-11-15,Carlos Sainz,SAI,McLaren,15,5,10,Finished,10
+2020,14,Turkish Grand Prix,2020-11-15,Max Verstappen,VER,Red Bull,2,6,8,Finished,-4
+2020,14,Turkish Grand Prix,2020-11-15,Alexander Albon,ALB,Red Bull,4,7,6,Finished,-3
+2020,14,Turkish Grand Prix,2020-11-15,Lando Norris,NOR,McLaren,14,8,5,Finished,6
+2020,14,Turkish Grand Prix,2020-11-15,Lance Stroll,STR,Racing Point,1,9,2,Finished,-8
+2020,14,Turkish Grand Prix,2020-11-15,Daniel Ricciardo,RIC,Renault,5,10,1,Finished,-5
+2020,14,Turkish Grand Prix,2020-11-15,Esteban Ocon,OCO,Renault,7,11,0,+1 Lap,-4
+2020,14,Turkish Grand Prix,2020-11-15,Daniil Kvyat,KVY,AlphaTauri,16,12,0,+1 Lap,4
+2020,14,Turkish Grand Prix,2020-11-15,Pierre Gasly,GAS,AlphaTauri,19,13,0,+1 Lap,6
+2020,14,Turkish Grand Prix,2020-11-15,Valtteri Bottas,BOT,Mercedes,9,14,0,+1 Lap,-5
+2020,14,Turkish Grand Prix,2020-11-15,Kimi Räikkönen,RAI,Alfa Romeo,8,15,0,+1 Lap,-7
+2020,14,Turkish Grand Prix,2020-11-15,George Russell,RUS,Williams,0,16,0,+1 Lap,-16
+2020,14,Turkish Grand Prix,2020-11-15,Kevin Magnussen,MAG,Haas F1 Team,13,17,0,Withdrew,-4
+2020,14,Turkish Grand Prix,2020-11-15,Romain Grosjean,GRO,Haas F1 Team,17,18,0,Collision damage,-1
+2020,14,Turkish Grand Prix,2020-11-15,Nicholas Latifi,LAT,Williams,0,19,0,Collision damage,-19
+2020,14,Turkish Grand Prix,2020-11-15,Antonio Giovinazzi,GIO,Alfa Romeo,10,20,0,Gearbox,-10
+2020,15,Bahrain Grand Prix,2020-11-29,Lewis Hamilton,HAM,Mercedes,1,1,25,Finished,0
+2020,15,Bahrain Grand Prix,2020-11-29,Max Verstappen,VER,Red Bull,3,2,19,Finished,1
+2020,15,Bahrain Grand Prix,2020-11-29,Alexander Albon,ALB,Red Bull,4,3,15,Finished,1
+2020,15,Bahrain Grand Prix,2020-11-29,Lando Norris,NOR,McLaren,9,4,12,Finished,5
+2020,15,Bahrain Grand Prix,2020-11-29,Carlos Sainz,SAI,McLaren,15,5,10,Finished,10
+2020,15,Bahrain Grand Prix,2020-11-29,Pierre Gasly,GAS,AlphaTauri,8,6,8,Finished,2
+2020,15,Bahrain Grand Prix,2020-11-29,Daniel Ricciardo,RIC,Renault,6,7,6,Finished,-1
+2020,15,Bahrain Grand Prix,2020-11-29,Valtteri Bottas,BOT,Mercedes,2,8,4,Finished,-6
+2020,15,Bahrain Grand Prix,2020-11-29,Esteban Ocon,OCO,Renault,7,9,2,Finished,-2
+2020,15,Bahrain Grand Prix,2020-11-29,Charles Leclerc,LEC,Ferrari,12,10,1,+1 Lap,2
+2020,15,Bahrain Grand Prix,2020-11-29,Daniil Kvyat,KVY,AlphaTauri,10,11,0,+1 Lap,-1
+2020,15,Bahrain Grand Prix,2020-11-29,George Russell,RUS,Williams,14,12,0,+1 Lap,2
+2020,15,Bahrain Grand Prix,2020-11-29,Sebastian Vettel,VET,Ferrari,11,13,0,+1 Lap,-2
+2020,15,Bahrain Grand Prix,2020-11-29,Nicholas Latifi,LAT,Williams,20,14,0,+1 Lap,6
+2020,15,Bahrain Grand Prix,2020-11-29,Kimi Räikkönen,RAI,Alfa Romeo,17,15,0,+1 Lap,2
+2020,15,Bahrain Grand Prix,2020-11-29,Antonio Giovinazzi,GIO,Alfa Romeo,16,16,0,+1 Lap,0
+2020,15,Bahrain Grand Prix,2020-11-29,Kevin Magnussen,MAG,Haas F1 Team,18,17,0,+1 Lap,1
+2020,15,Bahrain Grand Prix,2020-11-29,Sergio Pérez,PER,Racing Point,5,18,0,Engine,-13
+2020,15,Bahrain Grand Prix,2020-11-29,Lance Stroll,STR,Racing Point,13,19,0,Collision,-6
+2020,15,Bahrain Grand Prix,2020-11-29,Romain Grosjean,GRO,Haas F1 Team,19,20,0,Collision,-1
+2020,16,Sakhir Grand Prix,2020-12-06,Sergio Pérez,PER,Racing Point,5,1,25,Finished,4
+2020,16,Sakhir Grand Prix,2020-12-06,Esteban Ocon,OCO,Renault,11,2,18,Finished,9
+2020,16,Sakhir Grand Prix,2020-12-06,Lance Stroll,STR,Racing Point,10,3,15,Finished,7
+2020,16,Sakhir Grand Prix,2020-12-06,Carlos Sainz,SAI,McLaren,8,4,12,Finished,4
+2020,16,Sakhir Grand Prix,2020-12-06,Daniel Ricciardo,RIC,Renault,7,5,10,Finished,2
+2020,16,Sakhir Grand Prix,2020-12-06,Alexander Albon,ALB,Red Bull,12,6,8,Finished,6
+2020,16,Sakhir Grand Prix,2020-12-06,Daniil Kvyat,KVY,AlphaTauri,6,7,6,Finished,-1
+2020,16,Sakhir Grand Prix,2020-12-06,Valtteri Bottas,BOT,Mercedes,1,8,4,Finished,-7
+2020,16,Sakhir Grand Prix,2020-12-06,George Russell,RUS,Mercedes,2,9,3,Finished,-7
+2020,16,Sakhir Grand Prix,2020-12-06,Lando Norris,NOR,McLaren,19,10,1,Finished,9
+2020,16,Sakhir Grand Prix,2020-12-06,Pierre Gasly,GAS,AlphaTauri,9,11,0,Finished,-2
+2020,16,Sakhir Grand Prix,2020-12-06,Sebastian Vettel,VET,Ferrari,13,12,0,Finished,1
+2020,16,Sakhir Grand Prix,2020-12-06,Antonio Giovinazzi,GIO,Alfa Romeo,14,13,0,Finished,1
+2020,16,Sakhir Grand Prix,2020-12-06,Kimi Räikkönen,RAI,Alfa Romeo,18,14,0,Finished,4
+2020,16,Sakhir Grand Prix,2020-12-06,Kevin Magnussen,MAG,Haas F1 Team,15,15,0,Finished,0
+2020,16,Sakhir Grand Prix,2020-12-06,Jack Aitken,AIT,Williams,17,16,0,Finished,1
+2020,16,Sakhir Grand Prix,2020-12-06,Pietro Fittipaldi,FIT,Haas F1 Team,20,17,0,Finished,3
+2020,16,Sakhir Grand Prix,2020-12-06,Nicholas Latifi,LAT,Williams,16,18,0,Engine,-2
+2020,16,Sakhir Grand Prix,2020-12-06,Max Verstappen,VER,Red Bull,3,19,0,Accident,-16
+2020,16,Sakhir Grand Prix,2020-12-06,Charles Leclerc,LEC,Ferrari,4,20,0,Collision,-16
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Max Verstappen,VER,Red Bull,1,1,25,Finished,0
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Valtteri Bottas,BOT,Mercedes,2,2,18,Finished,0
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Lewis Hamilton,HAM,Mercedes,3,3,15,Finished,0
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Alexander Albon,ALB,Red Bull,5,4,12,Finished,1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Lando Norris,NOR,McLaren,4,5,10,Finished,-1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Carlos Sainz,SAI,McLaren,6,6,8,Finished,0
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Daniel Ricciardo,RIC,Renault,11,7,7,Finished,4
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Pierre Gasly,GAS,AlphaTauri,9,8,4,Finished,1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Esteban Ocon,OCO,Renault,10,9,2,Finished,1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Lance Stroll,STR,Racing Point,8,10,1,Finished,-2
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Daniil Kvyat,KVY,AlphaTauri,7,11,0,+1 Lap,-4
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Kimi Räikkönen,RAI,Alfa Romeo,15,12,0,+1 Lap,3
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Charles Leclerc,LEC,Ferrari,12,13,0,+1 Lap,-1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Sebastian Vettel,VET,Ferrari,13,14,0,+1 Lap,-1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,George Russell,RUS,Williams,16,15,0,+1 Lap,1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Antonio Giovinazzi,GIO,Alfa Romeo,14,16,0,+1 Lap,-2
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Nicholas Latifi,LAT,Williams,18,17,0,+1 Lap,1
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Kevin Magnussen,MAG,Haas F1 Team,20,18,0,+1 Lap,2
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Pietro Fittipaldi,FIT,Haas F1 Team,17,19,0,+2 Laps,-2
+2020,17,Abu Dhabi Grand Prix,2020-12-13,Sergio Pérez,PER,Racing Point,19,20,0,Transmission,-1

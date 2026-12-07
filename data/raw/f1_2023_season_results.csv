@@ -1,0 +1,441 @@
+season,round,race_name,date,driver,driver_code,team,grid_position,finish_position,points,status
+2023,1,Bahrain Grand Prix,2023-03-05,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Sergio Pérez,PER,Red Bull,2,2,18,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Fernando Alonso,ALO,Aston Martin,5,3,15,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Carlos Sainz,SAI,Ferrari,4,4,12,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Lewis Hamilton,HAM,Mercedes,7,5,10,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Lance Stroll,STR,Aston Martin,8,6,8,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,George Russell,RUS,Mercedes,6,7,6,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Valtteri Bottas,BOT,Alfa Romeo,12,8,4,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Pierre Gasly,GAS,Alpine F1 Team,20,9,2,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Alexander Albon,ALB,Williams,15,10,1,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Yuki Tsunoda,TSU,AlphaTauri,14,11,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-05,Logan Sargeant,SAR,Williams,16,12,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Kevin Magnussen,MAG,Haas F1 Team,17,13,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Nyck de Vries,DEV,AlphaTauri,19,14,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Nico Hülkenberg,HUL,Haas F1 Team,10,15,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Guanyu Zhou,ZHO,Alfa Romeo,13,16,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Lando Norris,NOR,McLaren,11,17,0,Lapped
+2023,1,Bahrain Grand Prix,2023-03-05,Esteban Ocon,OCO,Alpine F1 Team,9,18,0,Retired
+2023,1,Bahrain Grand Prix,2023-03-05,Charles Leclerc,LEC,Ferrari,3,19,0,Retired
+2023,1,Bahrain Grand Prix,2023-03-05,Oscar Piastri,PIA,McLaren,18,20,0,Retired
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Sergio Pérez,PER,Red Bull,1,1,25,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Max Verstappen,VER,Red Bull,15,2,19,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Fernando Alonso,ALO,Aston Martin,2,3,15,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,George Russell,RUS,Mercedes,3,4,12,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Lewis Hamilton,HAM,Mercedes,7,5,10,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Carlos Sainz,SAI,Ferrari,4,6,8,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Charles Leclerc,LEC,Ferrari,12,7,6,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Esteban Ocon,OCO,Alpine F1 Team,6,8,4,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Pierre Gasly,GAS,Alpine F1 Team,9,9,2,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Kevin Magnussen,MAG,Haas F1 Team,13,10,1,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Yuki Tsunoda,TSU,AlphaTauri,16,11,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Nico Hülkenberg,HUL,Haas F1 Team,10,12,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Guanyu Zhou,ZHO,Alfa Romeo,11,13,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Nyck de Vries,DEV,AlphaTauri,18,14,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Oscar Piastri,PIA,McLaren,8,15,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Logan Sargeant,SAR,Williams,20,16,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Lando Norris,NOR,McLaren,19,17,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Valtteri Bottas,BOT,Alfa Romeo,14,18,0,Lapped
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Alexander Albon,ALB,Williams,17,19,0,Retired
+2023,2,Saudi Arabian Grand Prix,2023-03-19,Lance Stroll,STR,Aston Martin,5,20,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,3,Australian Grand Prix,2023-04-02,Lewis Hamilton,HAM,Mercedes,3,2,18,Finished
+2023,3,Australian Grand Prix,2023-04-02,Fernando Alonso,ALO,Aston Martin,4,3,15,Finished
+2023,3,Australian Grand Prix,2023-04-02,Lance Stroll,STR,Aston Martin,6,4,12,Finished
+2023,3,Australian Grand Prix,2023-04-02,Sergio Pérez,PER,Red Bull,20,5,11,Finished
+2023,3,Australian Grand Prix,2023-04-02,Lando Norris,NOR,McLaren,13,6,8,Finished
+2023,3,Australian Grand Prix,2023-04-02,Nico Hülkenberg,HUL,Haas F1 Team,10,7,6,Finished
+2023,3,Australian Grand Prix,2023-04-02,Oscar Piastri,PIA,McLaren,16,8,4,Finished
+2023,3,Australian Grand Prix,2023-04-02,Guanyu Zhou,ZHO,Alfa Romeo,17,9,2,Finished
+2023,3,Australian Grand Prix,2023-04-02,Yuki Tsunoda,TSU,AlphaTauri,12,10,1,Finished
+2023,3,Australian Grand Prix,2023-04-02,Valtteri Bottas,BOT,Alfa Romeo,19,11,0,Finished
+2023,3,Australian Grand Prix,2023-04-02,Carlos Sainz,SAI,Ferrari,5,12,0,Finished
+2023,3,Australian Grand Prix,2023-04-02,Pierre Gasly,GAS,Alpine F1 Team,9,13,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Esteban Ocon,OCO,Alpine F1 Team,11,14,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Nyck de Vries,DEV,AlphaTauri,15,15,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Logan Sargeant,SAR,Williams,18,16,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Kevin Magnussen,MAG,Haas F1 Team,14,17,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,George Russell,RUS,Mercedes,2,18,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Alexander Albon,ALB,Williams,8,19,0,Retired
+2023,3,Australian Grand Prix,2023-04-02,Charles Leclerc,LEC,Ferrari,7,20,0,Retired
+2023,4,Azerbaijan Grand Prix,2023-04-30,Sergio Pérez,PER,Red Bull,3,1,25,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Max Verstappen,VER,Red Bull,2,2,18,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Charles Leclerc,LEC,Ferrari,1,3,15,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Fernando Alonso,ALO,Aston Martin,6,4,12,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Carlos Sainz,SAI,Ferrari,4,5,10,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Lewis Hamilton,HAM,Mercedes,5,6,8,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Lance Stroll,STR,Aston Martin,9,7,6,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,George Russell,RUS,Mercedes,11,8,5,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Lando Norris,NOR,McLaren,7,9,2,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Yuki Tsunoda,TSU,AlphaTauri,8,10,1,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Oscar Piastri,PIA,McLaren,10,11,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Alexander Albon,ALB,Williams,12,12,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Kevin Magnussen,MAG,Haas F1 Team,16,13,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Pierre Gasly,GAS,Alpine F1 Team,17,14,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Esteban Ocon,OCO,Alpine F1 Team,19,15,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Logan Sargeant,SAR,Williams,14,16,0,Finished
+2023,4,Azerbaijan Grand Prix,2023-04-30,Nico Hülkenberg,HUL,Haas F1 Team,20,17,0,Lapped
+2023,4,Azerbaijan Grand Prix,2023-04-30,Valtteri Bottas,BOT,Alfa Romeo,13,18,0,Lapped
+2023,4,Azerbaijan Grand Prix,2023-04-30,Guanyu Zhou,ZHO,Alfa Romeo,15,19,0,Retired
+2023,4,Azerbaijan Grand Prix,2023-04-30,Nyck de Vries,DEV,AlphaTauri,18,20,0,Retired
+2023,5,Miami Grand Prix,2023-05-07,Max Verstappen,VER,Red Bull,9,1,26,Finished
+2023,5,Miami Grand Prix,2023-05-07,Sergio Pérez,PER,Red Bull,1,2,18,Finished
+2023,5,Miami Grand Prix,2023-05-07,Fernando Alonso,ALO,Aston Martin,2,3,15,Finished
+2023,5,Miami Grand Prix,2023-05-07,George Russell,RUS,Mercedes,6,4,12,Finished
+2023,5,Miami Grand Prix,2023-05-07,Carlos Sainz,SAI,Ferrari,3,5,10,Finished
+2023,5,Miami Grand Prix,2023-05-07,Lewis Hamilton,HAM,Mercedes,13,6,8,Finished
+2023,5,Miami Grand Prix,2023-05-07,Charles Leclerc,LEC,Ferrari,7,7,6,Finished
+2023,5,Miami Grand Prix,2023-05-07,Pierre Gasly,GAS,Alpine F1 Team,5,8,4,Finished
+2023,5,Miami Grand Prix,2023-05-07,Esteban Ocon,OCO,Alpine F1 Team,8,9,2,Finished
+2023,5,Miami Grand Prix,2023-05-07,Kevin Magnussen,MAG,Haas F1 Team,4,10,1,Finished
+2023,5,Miami Grand Prix,2023-05-07,Yuki Tsunoda,TSU,AlphaTauri,17,11,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Lance Stroll,STR,Aston Martin,18,12,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Valtteri Bottas,BOT,Alfa Romeo,10,13,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Alexander Albon,ALB,Williams,11,14,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Nico Hülkenberg,HUL,Haas F1 Team,12,15,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Guanyu Zhou,ZHO,Alfa Romeo,14,16,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Lando Norris,NOR,McLaren,16,17,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Nyck de Vries,DEV,AlphaTauri,15,18,0,Finished
+2023,5,Miami Grand Prix,2023-05-07,Oscar Piastri,PIA,McLaren,19,19,0,Lapped
+2023,5,Miami Grand Prix,2023-05-07,Logan Sargeant,SAR,Williams,20,20,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Fernando Alonso,ALO,Aston Martin,2,2,18,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Esteban Ocon,OCO,Alpine F1 Team,3,3,15,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Lewis Hamilton,HAM,Mercedes,5,4,13,Finished
+2023,6,Monaco Grand Prix,2023-05-28,George Russell,RUS,Mercedes,8,5,10,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Charles Leclerc,LEC,Ferrari,6,6,8,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Pierre Gasly,GAS,Alpine F1 Team,7,7,6,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Carlos Sainz,SAI,Ferrari,4,8,4,Finished
+2023,6,Monaco Grand Prix,2023-05-28,Lando Norris,NOR,McLaren,10,9,2,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Oscar Piastri,PIA,McLaren,11,10,1,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Valtteri Bottas,BOT,Alfa Romeo,15,11,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Nyck de Vries,DEV,AlphaTauri,12,12,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Guanyu Zhou,ZHO,Alfa Romeo,19,13,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Alexander Albon,ALB,Williams,13,14,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Yuki Tsunoda,TSU,AlphaTauri,9,15,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Sergio Pérez,PER,Red Bull,20,16,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Nico Hülkenberg,HUL,Haas F1 Team,18,17,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Logan Sargeant,SAR,Williams,16,18,0,Lapped
+2023,6,Monaco Grand Prix,2023-05-28,Kevin Magnussen,MAG,Haas F1 Team,17,19,0,Retired
+2023,6,Monaco Grand Prix,2023-05-28,Lance Stroll,STR,Aston Martin,14,20,0,Retired
+2023,7,Spanish Grand Prix,2023-06-04,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Lewis Hamilton,HAM,Mercedes,4,2,18,Finished
+2023,7,Spanish Grand Prix,2023-06-04,George Russell,RUS,Mercedes,12,3,15,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Sergio Pérez,PER,Red Bull,11,4,12,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Carlos Sainz,SAI,Ferrari,2,5,10,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Lance Stroll,STR,Aston Martin,5,6,8,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Fernando Alonso,ALO,Aston Martin,8,7,6,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Esteban Ocon,OCO,Alpine F1 Team,6,8,4,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Guanyu Zhou,ZHO,Alfa Romeo,13,9,2,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Pierre Gasly,GAS,Alpine F1 Team,10,10,1,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Charles Leclerc,LEC,Ferrari,19,11,0,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Yuki Tsunoda,TSU,AlphaTauri,15,12,0,Finished
+2023,7,Spanish Grand Prix,2023-06-04,Oscar Piastri,PIA,McLaren,9,13,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Nyck de Vries,DEV,AlphaTauri,14,14,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Nico Hülkenberg,HUL,Haas F1 Team,7,15,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Alexander Albon,ALB,Williams,18,16,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Lando Norris,NOR,McLaren,3,17,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Kevin Magnussen,MAG,Haas F1 Team,17,18,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Valtteri Bottas,BOT,Alfa Romeo,16,19,0,Lapped
+2023,7,Spanish Grand Prix,2023-06-04,Logan Sargeant,SAR,Williams,20,20,0,Lapped
+2023,8,Canadian Grand Prix,2023-06-18,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Fernando Alonso,ALO,Aston Martin,2,2,18,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Lewis Hamilton,HAM,Mercedes,3,3,15,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Charles Leclerc,LEC,Ferrari,10,4,12,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Carlos Sainz,SAI,Ferrari,11,5,10,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Sergio Pérez,PER,Red Bull,12,6,9,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Alexander Albon,ALB,Williams,9,7,6,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Esteban Ocon,OCO,Alpine F1 Team,6,8,4,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Lance Stroll,STR,Aston Martin,16,9,2,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Valtteri Bottas,BOT,Alfa Romeo,14,10,1,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Oscar Piastri,PIA,McLaren,8,11,0,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Pierre Gasly,GAS,Alpine F1 Team,15,12,0,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Lando Norris,NOR,McLaren,7,13,0,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Yuki Tsunoda,TSU,AlphaTauri,19,14,0,Finished
+2023,8,Canadian Grand Prix,2023-06-18,Nico Hülkenberg,HUL,Haas F1 Team,5,15,0,Lapped
+2023,8,Canadian Grand Prix,2023-06-18,Guanyu Zhou,ZHO,Alfa Romeo,20,16,0,Lapped
+2023,8,Canadian Grand Prix,2023-06-18,Kevin Magnussen,MAG,Haas F1 Team,13,17,0,Lapped
+2023,8,Canadian Grand Prix,2023-06-18,Nyck de Vries,DEV,AlphaTauri,17,18,0,Lapped
+2023,8,Canadian Grand Prix,2023-06-18,George Russell,RUS,Mercedes,4,19,0,Retired
+2023,8,Canadian Grand Prix,2023-06-18,Logan Sargeant,SAR,Williams,18,20,0,Retired
+2023,9,Austrian Grand Prix,2023-07-02,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Charles Leclerc,LEC,Ferrari,2,2,18,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Sergio Pérez,PER,Red Bull,15,3,15,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Lando Norris,NOR,McLaren,4,4,12,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Fernando Alonso,ALO,Aston Martin,7,5,10,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Carlos Sainz,SAI,Ferrari,3,6,8,Finished
+2023,9,Austrian Grand Prix,2023-07-02,George Russell,RUS,Mercedes,11,7,6,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Lewis Hamilton,HAM,Mercedes,5,8,4,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Lance Stroll,STR,Aston Martin,6,9,2,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Pierre Gasly,GAS,Alpine F1 Team,9,10,1,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Alexander Albon,ALB,Williams,10,11,0,Finished
+2023,9,Austrian Grand Prix,2023-07-02,Guanyu Zhou,ZHO,Alfa Romeo,17,12,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Logan Sargeant,SAR,Williams,18,13,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Esteban Ocon,OCO,Alpine F1 Team,12,14,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Valtteri Bottas,BOT,Alfa Romeo,14,15,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Oscar Piastri,PIA,McLaren,13,16,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Nyck de Vries,DEV,AlphaTauri,20,17,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Kevin Magnussen,MAG,Haas F1 Team,19,18,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Yuki Tsunoda,TSU,AlphaTauri,16,19,0,Lapped
+2023,9,Austrian Grand Prix,2023-07-02,Nico Hülkenberg,HUL,Haas F1 Team,8,20,0,Retired
+2023,10,British Grand Prix,2023-07-09,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,10,British Grand Prix,2023-07-09,Lando Norris,NOR,McLaren,2,2,18,Finished
+2023,10,British Grand Prix,2023-07-09,Lewis Hamilton,HAM,Mercedes,7,3,15,Finished
+2023,10,British Grand Prix,2023-07-09,Oscar Piastri,PIA,McLaren,3,4,12,Finished
+2023,10,British Grand Prix,2023-07-09,George Russell,RUS,Mercedes,6,5,10,Finished
+2023,10,British Grand Prix,2023-07-09,Sergio Pérez,PER,Red Bull,15,6,8,Finished
+2023,10,British Grand Prix,2023-07-09,Fernando Alonso,ALO,Aston Martin,9,7,6,Finished
+2023,10,British Grand Prix,2023-07-09,Alexander Albon,ALB,Williams,8,8,4,Finished
+2023,10,British Grand Prix,2023-07-09,Charles Leclerc,LEC,Ferrari,4,9,2,Finished
+2023,10,British Grand Prix,2023-07-09,Carlos Sainz,SAI,Ferrari,5,10,1,Finished
+2023,10,British Grand Prix,2023-07-09,Logan Sargeant,SAR,Williams,14,11,0,Finished
+2023,10,British Grand Prix,2023-07-09,Valtteri Bottas,BOT,Alfa Romeo,20,12,0,Finished
+2023,10,British Grand Prix,2023-07-09,Nico Hülkenberg,HUL,Haas F1 Team,11,13,0,Finished
+2023,10,British Grand Prix,2023-07-09,Lance Stroll,STR,Aston Martin,12,14,0,Finished
+2023,10,British Grand Prix,2023-07-09,Guanyu Zhou,ZHO,Alfa Romeo,17,15,0,Finished
+2023,10,British Grand Prix,2023-07-09,Yuki Tsunoda,TSU,AlphaTauri,16,16,0,Finished
+2023,10,British Grand Prix,2023-07-09,Nyck de Vries,DEV,AlphaTauri,18,17,0,Finished
+2023,10,British Grand Prix,2023-07-09,Pierre Gasly,GAS,Alpine F1 Team,10,18,0,Retired
+2023,10,British Grand Prix,2023-07-09,Kevin Magnussen,MAG,Haas F1 Team,19,19,0,Retired
+2023,10,British Grand Prix,2023-07-09,Esteban Ocon,OCO,Alpine F1 Team,13,20,0,Retired
+2023,11,Hungarian Grand Prix,2023-07-23,Max Verstappen,VER,Red Bull,2,1,26,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Lando Norris,NOR,McLaren,3,2,18,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Sergio Pérez,PER,Red Bull,9,3,15,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Lewis Hamilton,HAM,Mercedes,1,4,12,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Oscar Piastri,PIA,McLaren,4,5,10,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,George Russell,RUS,Mercedes,18,6,8,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Charles Leclerc,LEC,Ferrari,6,7,6,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Carlos Sainz,SAI,Ferrari,11,8,4,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Fernando Alonso,ALO,Aston Martin,8,9,2,Finished
+2023,11,Hungarian Grand Prix,2023-07-23,Lance Stroll,STR,Aston Martin,14,10,1,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Alexander Albon,ALB,Williams,16,11,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Valtteri Bottas,BOT,Alfa Romeo,7,12,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Daniel Ricciardo,RIC,AlphaTauri,13,13,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Nico Hülkenberg,HUL,Haas F1 Team,10,14,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Yuki Tsunoda,TSU,AlphaTauri,17,15,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Guanyu Zhou,ZHO,Alfa Romeo,5,16,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Kevin Magnussen,MAG,Haas F1 Team,19,17,0,Lapped
+2023,11,Hungarian Grand Prix,2023-07-23,Logan Sargeant,SAR,Williams,20,18,0,Retired
+2023,11,Hungarian Grand Prix,2023-07-23,Esteban Ocon,OCO,Alpine F1 Team,12,19,0,Retired
+2023,11,Hungarian Grand Prix,2023-07-23,Pierre Gasly,GAS,Alpine F1 Team,15,20,0,Retired
+2023,12,Belgian Grand Prix,2023-07-30,Max Verstappen,VER,Red Bull,6,1,25,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Sergio Pérez,PER,Red Bull,2,2,18,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Charles Leclerc,LEC,Ferrari,1,3,15,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Lewis Hamilton,HAM,Mercedes,3,4,13,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Fernando Alonso,ALO,Aston Martin,9,5,10,Finished
+2023,12,Belgian Grand Prix,2023-07-30,George Russell,RUS,Mercedes,8,6,8,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Lando Norris,NOR,McLaren,7,7,6,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Esteban Ocon,OCO,Alpine F1 Team,14,8,4,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Lance Stroll,STR,Aston Martin,10,9,2,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Yuki Tsunoda,TSU,AlphaTauri,11,10,1,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Pierre Gasly,GAS,Alpine F1 Team,12,11,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Valtteri Bottas,BOT,Alfa Romeo,13,12,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Guanyu Zhou,ZHO,Alfa Romeo,17,13,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Alexander Albon,ALB,Williams,15,14,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Kevin Magnussen,MAG,Haas F1 Team,16,15,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Daniel Ricciardo,RIC,AlphaTauri,19,16,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Logan Sargeant,SAR,Williams,18,17,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Nico Hülkenberg,HUL,Haas F1 Team,20,18,0,Finished
+2023,12,Belgian Grand Prix,2023-07-30,Carlos Sainz,SAI,Ferrari,4,19,0,Retired
+2023,12,Belgian Grand Prix,2023-07-30,Oscar Piastri,PIA,McLaren,5,20,0,Retired
+2023,13,Dutch Grand Prix,2023-08-27,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Fernando Alonso,ALO,Aston Martin,5,2,19,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Pierre Gasly,GAS,Alpine F1 Team,12,3,15,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Sergio Pérez,PER,Red Bull,7,4,12,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Carlos Sainz,SAI,Ferrari,6,5,10,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Lewis Hamilton,HAM,Mercedes,13,6,8,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Lando Norris,NOR,McLaren,2,7,6,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Alexander Albon,ALB,Williams,4,8,4,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Oscar Piastri,PIA,McLaren,8,9,2,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Esteban Ocon,OCO,Alpine F1 Team,16,10,1,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Lance Stroll,STR,Aston Martin,11,11,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Nico Hülkenberg,HUL,Haas F1 Team,14,12,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Liam Lawson,LAW,AlphaTauri,19,13,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Valtteri Bottas,BOT,Alfa Romeo,18,14,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Yuki Tsunoda,TSU,AlphaTauri,17,15,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Kevin Magnussen,MAG,Haas F1 Team,0,16,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,George Russell,RUS,Mercedes,3,17,0,Finished
+2023,13,Dutch Grand Prix,2023-08-27,Guanyu Zhou,ZHO,Alfa Romeo,15,18,0,Accident
+2023,13,Dutch Grand Prix,2023-08-27,Charles Leclerc,LEC,Ferrari,9,19,0,Undertray
+2023,13,Dutch Grand Prix,2023-08-27,Logan Sargeant,SAR,Williams,10,20,0,Accident
+2023,14,Italian Grand Prix,2023-09-03,Max Verstappen,VER,Red Bull,2,1,25,Finished
+2023,14,Italian Grand Prix,2023-09-03,Sergio Pérez,PER,Red Bull,5,2,18,Finished
+2023,14,Italian Grand Prix,2023-09-03,Carlos Sainz,SAI,Ferrari,1,3,15,Finished
+2023,14,Italian Grand Prix,2023-09-03,Charles Leclerc,LEC,Ferrari,3,4,12,Finished
+2023,14,Italian Grand Prix,2023-09-03,George Russell,RUS,Mercedes,4,5,10,Finished
+2023,14,Italian Grand Prix,2023-09-03,Lewis Hamilton,HAM,Mercedes,8,6,8,Finished
+2023,14,Italian Grand Prix,2023-09-03,Alexander Albon,ALB,Williams,6,7,6,Finished
+2023,14,Italian Grand Prix,2023-09-03,Lando Norris,NOR,McLaren,9,8,4,Finished
+2023,14,Italian Grand Prix,2023-09-03,Fernando Alonso,ALO,Aston Martin,10,9,2,Finished
+2023,14,Italian Grand Prix,2023-09-03,Valtteri Bottas,BOT,Alfa Romeo,14,10,1,Finished
+2023,14,Italian Grand Prix,2023-09-03,Liam Lawson,LAW,AlphaTauri,12,11,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Oscar Piastri,PIA,McLaren,7,12,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Logan Sargeant,SAR,Williams,15,13,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Guanyu Zhou,ZHO,Alfa Romeo,16,14,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Pierre Gasly,GAS,Alpine F1 Team,17,15,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Lance Stroll,STR,Aston Martin,20,16,0,Finished
+2023,14,Italian Grand Prix,2023-09-03,Nico Hülkenberg,HUL,Haas F1 Team,13,17,0,Lapped
+2023,14,Italian Grand Prix,2023-09-03,Kevin Magnussen,MAG,Haas F1 Team,19,18,0,Lapped
+2023,14,Italian Grand Prix,2023-09-03,Esteban Ocon,OCO,Alpine F1 Team,18,19,0,Retired
+2023,14,Italian Grand Prix,2023-09-03,Yuki Tsunoda,TSU,AlphaTauri,11,20,0,Did not start
+2023,15,Singapore Grand Prix,2023-09-17,Carlos Sainz,SAI,Ferrari,1,1,25,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Lando Norris,NOR,McLaren,4,2,18,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Lewis Hamilton,HAM,Mercedes,5,3,16,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Charles Leclerc,LEC,Ferrari,3,4,12,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Max Verstappen,VER,Red Bull,11,5,10,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Pierre Gasly,GAS,Alpine F1 Team,12,6,8,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Oscar Piastri,PIA,McLaren,17,7,6,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Sergio Pérez,PER,Red Bull,13,8,4,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Liam Lawson,LAW,AlphaTauri,10,9,2,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Kevin Magnussen,MAG,Haas F1 Team,6,10,1,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Alexander Albon,ALB,Williams,14,11,0,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Guanyu Zhou,ZHO,Alfa Romeo,19,12,0,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Nico Hülkenberg,HUL,Haas F1 Team,9,13,0,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Logan Sargeant,SAR,Williams,18,14,0,Finished
+2023,15,Singapore Grand Prix,2023-09-17,Fernando Alonso,ALO,Aston Martin,7,15,0,Finished
+2023,15,Singapore Grand Prix,2023-09-17,George Russell,RUS,Mercedes,2,16,0,Retired
+2023,15,Singapore Grand Prix,2023-09-17,Valtteri Bottas,BOT,Alfa Romeo,16,17,0,Retired
+2023,15,Singapore Grand Prix,2023-09-17,Esteban Ocon,OCO,Alpine F1 Team,8,18,0,Retired
+2023,15,Singapore Grand Prix,2023-09-17,Yuki Tsunoda,TSU,AlphaTauri,15,19,0,Retired
+2023,15,Singapore Grand Prix,2023-09-17,Lance Stroll,STR,Aston Martin,0,20,0,Withdrew
+2023,16,Japanese Grand Prix,2023-09-24,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Lando Norris,NOR,McLaren,3,2,18,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Oscar Piastri,PIA,McLaren,2,3,15,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Charles Leclerc,LEC,Ferrari,4,4,12,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Lewis Hamilton,HAM,Mercedes,7,5,10,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Carlos Sainz,SAI,Ferrari,6,6,8,Finished
+2023,16,Japanese Grand Prix,2023-09-24,George Russell,RUS,Mercedes,8,7,6,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Fernando Alonso,ALO,Aston Martin,10,8,4,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Esteban Ocon,OCO,Alpine F1 Team,14,9,2,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Pierre Gasly,GAS,Alpine F1 Team,12,10,1,Finished
+2023,16,Japanese Grand Prix,2023-09-24,Liam Lawson,LAW,AlphaTauri,11,11,0,Lapped
+2023,16,Japanese Grand Prix,2023-09-24,Yuki Tsunoda,TSU,AlphaTauri,9,12,0,Lapped
+2023,16,Japanese Grand Prix,2023-09-24,Guanyu Zhou,ZHO,Alfa Romeo,19,13,0,Lapped
+2023,16,Japanese Grand Prix,2023-09-24,Nico Hülkenberg,HUL,Haas F1 Team,18,14,0,Lapped
+2023,16,Japanese Grand Prix,2023-09-24,Kevin Magnussen,MAG,Haas F1 Team,15,15,0,Lapped
+2023,16,Japanese Grand Prix,2023-09-24,Alexander Albon,ALB,Williams,13,16,0,Retired
+2023,16,Japanese Grand Prix,2023-09-24,Logan Sargeant,SAR,Williams,20,17,0,Retired
+2023,16,Japanese Grand Prix,2023-09-24,Lance Stroll,STR,Aston Martin,17,18,0,Retired
+2023,16,Japanese Grand Prix,2023-09-24,Sergio Pérez,PER,Red Bull,5,19,0,Retired
+2023,16,Japanese Grand Prix,2023-09-24,Valtteri Bottas,BOT,Alfa Romeo,16,20,0,Retired
+2023,17,Qatar Grand Prix,2023-10-08,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Oscar Piastri,PIA,McLaren,6,2,18,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Lando Norris,NOR,McLaren,10,3,15,Finished
+2023,17,Qatar Grand Prix,2023-10-08,George Russell,RUS,Mercedes,2,4,12,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Charles Leclerc,LEC,Ferrari,5,5,10,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Fernando Alonso,ALO,Aston Martin,4,6,8,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Esteban Ocon,OCO,Alpine F1 Team,8,7,6,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Valtteri Bottas,BOT,Alfa Romeo,9,8,4,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Guanyu Zhou,ZHO,Alfa Romeo,19,9,2,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Sergio Pérez,PER,Red Bull,20,10,1,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Lance Stroll,STR,Aston Martin,16,11,0,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Pierre Gasly,GAS,Alpine F1 Team,7,12,0,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Alexander Albon,ALB,Williams,13,13,0,Finished
+2023,17,Qatar Grand Prix,2023-10-08,Kevin Magnussen,MAG,Haas F1 Team,18,14,0,Lapped
+2023,17,Qatar Grand Prix,2023-10-08,Yuki Tsunoda,TSU,AlphaTauri,11,15,0,Lapped
+2023,17,Qatar Grand Prix,2023-10-08,Nico Hülkenberg,HUL,Haas F1 Team,14,16,0,Lapped
+2023,17,Qatar Grand Prix,2023-10-08,Liam Lawson,LAW,AlphaTauri,17,17,0,Lapped
+2023,17,Qatar Grand Prix,2023-10-08,Logan Sargeant,SAR,Williams,15,18,0,Retired
+2023,17,Qatar Grand Prix,2023-10-08,Lewis Hamilton,HAM,Mercedes,3,19,0,Retired
+2023,17,Qatar Grand Prix,2023-10-08,Carlos Sainz,SAI,Ferrari,12,20,0,Did not start
+2023,18,United States Grand Prix,2023-10-22,Max Verstappen,VER,Red Bull,6,1,25,Finished
+2023,18,United States Grand Prix,2023-10-22,Lando Norris,NOR,McLaren,2,2,18,Finished
+2023,18,United States Grand Prix,2023-10-22,Carlos Sainz,SAI,Ferrari,4,3,15,Finished
+2023,18,United States Grand Prix,2023-10-22,Sergio Pérez,PER,Red Bull,9,4,12,Finished
+2023,18,United States Grand Prix,2023-10-22,George Russell,RUS,Mercedes,5,5,10,Finished
+2023,18,United States Grand Prix,2023-10-22,Pierre Gasly,GAS,Alpine F1 Team,7,6,8,Finished
+2023,18,United States Grand Prix,2023-10-22,Lance Stroll,STR,Aston Martin,20,7,6,Finished
+2023,18,United States Grand Prix,2023-10-22,Yuki Tsunoda,TSU,AlphaTauri,11,8,5,Finished
+2023,18,United States Grand Prix,2023-10-22,Alexander Albon,ALB,Williams,15,9,2,Finished
+2023,18,United States Grand Prix,2023-10-22,Logan Sargeant,SAR,Williams,16,10,1,Finished
+2023,18,United States Grand Prix,2023-10-22,Nico Hülkenberg,HUL,Haas F1 Team,18,11,0,Finished
+2023,18,United States Grand Prix,2023-10-22,Valtteri Bottas,BOT,Alfa Romeo,13,12,0,Finished
+2023,18,United States Grand Prix,2023-10-22,Guanyu Zhou,ZHO,Alfa Romeo,12,13,0,Lapped
+2023,18,United States Grand Prix,2023-10-22,Kevin Magnussen,MAG,Haas F1 Team,17,14,0,Lapped
+2023,18,United States Grand Prix,2023-10-22,Daniel Ricciardo,RIC,AlphaTauri,14,15,0,Lapped
+2023,18,United States Grand Prix,2023-10-22,Fernando Alonso,ALO,Aston Martin,19,16,0,Retired
+2023,18,United States Grand Prix,2023-10-22,Oscar Piastri,PIA,McLaren,10,17,0,Retired
+2023,18,United States Grand Prix,2023-10-22,Esteban Ocon,OCO,Alpine F1 Team,8,18,0,Retired
+2023,18,United States Grand Prix,2023-10-22,Lewis Hamilton,HAM,Mercedes,3,19,0,Disqualified
+2023,18,United States Grand Prix,2023-10-22,Charles Leclerc,LEC,Ferrari,1,20,0,Disqualified
+2023,19,Mexico City Grand Prix,2023-10-29,Max Verstappen,VER,Red Bull,3,1,25,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Lewis Hamilton,HAM,Mercedes,6,2,19,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Charles Leclerc,LEC,Ferrari,1,3,15,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Carlos Sainz,SAI,Ferrari,2,4,12,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Lando Norris,NOR,McLaren,17,5,10,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,George Russell,RUS,Mercedes,8,6,8,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Daniel Ricciardo,RIC,AlphaTauri,4,7,6,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Oscar Piastri,PIA,McLaren,7,8,4,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Alexander Albon,ALB,Williams,14,9,2,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Esteban Ocon,OCO,Alpine F1 Team,15,10,1,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Pierre Gasly,GAS,Alpine F1 Team,11,11,0,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Yuki Tsunoda,TSU,AlphaTauri,18,12,0,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Nico Hülkenberg,HUL,Haas F1 Team,12,13,0,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Guanyu Zhou,ZHO,Alfa Romeo,10,14,0,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Valtteri Bottas,BOT,Alfa Romeo,9,15,0,Finished
+2023,19,Mexico City Grand Prix,2023-10-29,Logan Sargeant,SAR,Williams,19,16,0,Retired
+2023,19,Mexico City Grand Prix,2023-10-29,Lance Stroll,STR,Aston Martin,0,17,0,Collision damage
+2023,19,Mexico City Grand Prix,2023-10-29,Fernando Alonso,ALO,Aston Martin,13,18,0,Withdrew
+2023,19,Mexico City Grand Prix,2023-10-29,Kevin Magnussen,MAG,Haas F1 Team,16,19,0,Accident
+2023,19,Mexico City Grand Prix,2023-10-29,Sergio Pérez,PER,Red Bull,5,20,0,Collision damage
+2023,20,São Paulo Grand Prix,2023-11-05,Max Verstappen,VER,Red Bull,1,1,25,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Lando Norris,NOR,McLaren,6,2,19,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Fernando Alonso,ALO,Aston Martin,4,3,15,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Sergio Pérez,PER,Red Bull,9,4,12,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Lance Stroll,STR,Aston Martin,3,5,10,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Carlos Sainz,SAI,Ferrari,7,6,8,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Pierre Gasly,GAS,Alpine F1 Team,15,7,6,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Lewis Hamilton,HAM,Mercedes,5,8,4,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Yuki Tsunoda,TSU,AlphaTauri,16,9,2,Finished
+2023,20,São Paulo Grand Prix,2023-11-05,Esteban Ocon,OCO,Alpine F1 Team,14,10,1,Lapped
+2023,20,São Paulo Grand Prix,2023-11-05,Logan Sargeant,SAR,Williams,19,11,0,Lapped
+2023,20,São Paulo Grand Prix,2023-11-05,Nico Hülkenberg,HUL,Haas F1 Team,11,12,0,Lapped
+2023,20,São Paulo Grand Prix,2023-11-05,Daniel Ricciardo,RIC,AlphaTauri,17,13,0,Lapped
+2023,20,São Paulo Grand Prix,2023-11-05,Oscar Piastri,PIA,McLaren,10,14,0,Lapped
+2023,20,São Paulo Grand Prix,2023-11-05,George Russell,RUS,Mercedes,8,15,0,Retired
+2023,20,São Paulo Grand Prix,2023-11-05,Valtteri Bottas,BOT,Alfa Romeo,18,16,0,Retired
+2023,20,São Paulo Grand Prix,2023-11-05,Guanyu Zhou,ZHO,Alfa Romeo,20,17,0,Retired
+2023,20,São Paulo Grand Prix,2023-11-05,Kevin Magnussen,MAG,Haas F1 Team,12,18,0,Retired
+2023,20,São Paulo Grand Prix,2023-11-05,Alexander Albon,ALB,Williams,13,19,0,Retired
+2023,20,São Paulo Grand Prix,2023-11-05,Charles Leclerc,LEC,Ferrari,2,20,0,Did not start
+2023,21,Las Vegas Grand Prix,2023-11-19,Max Verstappen,VER,Red Bull,2,1,25,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Charles Leclerc,LEC,Ferrari,1,2,18,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Sergio Pérez,PER,Red Bull,11,3,15,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Esteban Ocon,OCO,Alpine F1 Team,16,4,12,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Lance Stroll,STR,Aston Martin,19,5,10,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Carlos Sainz,SAI,Ferrari,12,6,8,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Lewis Hamilton,HAM,Mercedes,10,7,6,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,George Russell,RUS,Mercedes,3,8,4,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Fernando Alonso,ALO,Aston Martin,9,9,2,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Oscar Piastri,PIA,McLaren,18,10,2,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Pierre Gasly,GAS,Alpine F1 Team,4,11,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Alexander Albon,ALB,Williams,5,12,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Kevin Magnussen,MAG,Haas F1 Team,8,13,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Daniel Ricciardo,RIC,AlphaTauri,14,14,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Guanyu Zhou,ZHO,Alfa Romeo,17,15,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Logan Sargeant,SAR,Williams,6,16,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Valtteri Bottas,BOT,Alfa Romeo,7,17,0,Finished
+2023,21,Las Vegas Grand Prix,2023-11-19,Yuki Tsunoda,TSU,AlphaTauri,20,18,0,Retired
+2023,21,Las Vegas Grand Prix,2023-11-19,Nico Hülkenberg,HUL,Haas F1 Team,13,19,0,Retired
+2023,21,Las Vegas Grand Prix,2023-11-19,Lando Norris,NOR,McLaren,15,20,0,Retired
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Max Verstappen,VER,Red Bull,1,1,26,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Charles Leclerc,LEC,Ferrari,2,2,18,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,George Russell,RUS,Mercedes,4,3,15,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Sergio Pérez,PER,Red Bull,9,4,12,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Lando Norris,NOR,McLaren,5,5,10,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Oscar Piastri,PIA,McLaren,3,6,8,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Fernando Alonso,ALO,Aston Martin,7,7,6,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Yuki Tsunoda,TSU,AlphaTauri,6,8,4,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Lewis Hamilton,HAM,Mercedes,11,9,2,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Lance Stroll,STR,Aston Martin,13,10,1,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Daniel Ricciardo,RIC,AlphaTauri,15,11,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Esteban Ocon,OCO,Alpine F1 Team,12,12,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Pierre Gasly,GAS,Alpine F1 Team,10,13,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Alexander Albon,ALB,Williams,14,14,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Nico Hülkenberg,HUL,Haas F1 Team,8,15,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Logan Sargeant,SAR,Williams,20,16,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Guanyu Zhou,ZHO,Alfa Romeo,19,17,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Carlos Sainz,SAI,Ferrari,16,18,0,Retired
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Valtteri Bottas,BOT,Alfa Romeo,18,19,0,Lapped
+2023,22,Abu Dhabi Grand Prix,2023-11-26,Kevin Magnussen,MAG,Haas F1 Team,17,20,0,Lapped
