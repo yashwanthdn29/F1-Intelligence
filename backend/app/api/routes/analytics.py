@@ -1,13 +1,18 @@
 
-from dataclasses import dataclass
-from math import ceil
-from pathlib import Path
+from __future__ import annotations
 
-import pandas as pd
+import csv
+from dataclasses import dataclass
+from math import ceil, isnan
+from pathlib import Path
+from typing import TYPE_CHECKING
+
 from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field
-from sklearn.ensemble import RandomForestRegressor
-from sklearn.metrics import mean_absolute_error, r2_score
+
+if TYPE_CHECKING:
+    import pandas as pd
+    from sklearn.ensemble import RandomForestRegressor
 
 router = APIRouter()
 
@@ -57,6 +62,40 @@ class ModelEvaluation:
 _model_cache: dict[tuple[int, int], PredictionModelBundle] = {}
 _evaluation_cache: tuple[int, ModelEvaluation] | None = None
 
+
+def load_model_dependencies():
+    try:
+        import pandas as pd
+        from sklearn.ensemble import RandomForestRegressor
+        from sklearn.metrics import mean_absolute_error, r2_score
+    except (ImportError, OSError, AttributeError) as error:
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "Prediction features are unavailable because pandas and "
+                "scikit-learn could not be loaded."
+            ),
+        ) from error
+
+    return pd, RandomForestRegressor, mean_absolute_error, r2_score
+
+
+def parse_csv_value(value: str | None):
+    if value is None or not value.strip():
+        return None
+
+    try:
+        number = float(value)
+    except ValueError:
+        return value
+
+    if isnan(number):
+        return None
+    if number.is_integer():
+        return int(number)
+    return number
+
+
 def load_csv(filename: str):
     file_path = DATA_DIR / filename
 
@@ -66,10 +105,16 @@ def load_csv(filename: str):
             detail=f"Dataset not found: {filename}"
         )
 
-    df = pd.read_csv(file_path)
-    df = df.astype(object).where(pd.notna(df), None)
-
-    return df.to_dict(orient="records")
+    with file_path.open("r", encoding="utf-8-sig", newline="") as csv_file:
+        reader = csv.DictReader(csv_file)
+        return [
+            {
+                key: parse_csv_value(value)
+                for key, value in row.items()
+                if key is not None
+            }
+            for row in reader
+        ]
 
 @router.get("/drivers")
 def get_driver_standings(
@@ -116,6 +161,7 @@ def get_race_results(
     }
 
 def prepare_prediction_data(df: pd.DataFrame) -> pd.DataFrame:
+    pd, _, _, _ = load_model_dependencies()
     missing = [
         column for column in REQUIRED_MODEL_COLUMNS
         if column not in df.columns
@@ -169,6 +215,7 @@ def prepare_prediction_data(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def load_prediction_data() -> pd.DataFrame:
+    pd, _, _, _ = load_model_dependencies()
     file_path = DATA_DIR / "driver_race_performance_2024.csv"
     if not file_path.exists():
         raise HTTPException(
@@ -179,6 +226,7 @@ def load_prediction_data() -> pd.DataFrame:
 
 
 def load_multi_season_prediction_data() -> pd.DataFrame:
+    pd, _, _, _ = load_model_dependencies()
     frames = []
     missing_seasons = []
     for season in range(
@@ -208,6 +256,7 @@ def build_feature_matrix(
     rows: pd.DataFrame,
     feature_columns: list[str] | None = None,
 ) -> pd.DataFrame:
+    pd, _, _, _ = load_model_dependencies()
     numeric = rows[NUMERIC_FEATURES].reset_index(drop=True)
     categorical_features = pd.get_dummies(
         rows[["driver", "team"]].reset_index(drop=True),
@@ -223,6 +272,7 @@ def build_feature_matrix(
 def fit_prediction_model(
     training_data: pd.DataFrame,
 ) -> tuple[RandomForestRegressor, list[str]]:
+    _, RandomForestRegressor, _, _ = load_model_dependencies()
     features = build_feature_matrix(training_data)
     model = RandomForestRegressor(
         n_estimators=200,
@@ -278,6 +328,7 @@ def train_prediction_model(before_round: int) -> PredictionModelBundle:
 
 def evaluate_prediction_model() -> ModelEvaluation:
     global _evaluation_cache
+    _, _, mean_absolute_error, r2_score = load_model_dependencies()
 
     file_path = DATA_DIR / "driver_race_performance_2024.csv"
     if not file_path.exists():
@@ -339,6 +390,7 @@ def evaluate_prediction_model() -> ModelEvaluation:
 
 
 def evaluate_multi_season_backtest() -> dict[str, object]:
+    _, _, mean_absolute_error, r2_score = load_model_dependencies()
     historical_data = load_multi_season_prediction_data()
     seasons = sorted(
         int(season) for season in historical_data["season"].unique()
@@ -491,6 +543,7 @@ def get_prediction_model_info():
 
 @router.post("/prediction/predict")
 def predict_race_position(request: PredictionRequest):
+    pd, _, _, _ = load_model_dependencies()
     bundle = train_prediction_model(request.round)
     df = bundle.historical_data
 

@@ -5,12 +5,13 @@ import {
   Activity, Flag, Gauge, RefreshCw, Trophy, Users,
   TrendingUp, TrendingDown, Medal, CalendarDays,
   BrainCircuit, ChartNoAxesCombined, Timer, Zap,
-  ChevronRight, Radio, Wrench, Layers, ArrowUpRight
+  ChevronRight, Radio, Wrench, Layers, ArrowUpRight, CarFront
 } from "lucide-react";
 import {
   Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer,
   Tooltip, XAxis, YAxis
 } from "recharts";
+import { Formula1CarExplorer } from "./Formula1CarExplorer";
 
 const API = (
   import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/analytics"
@@ -135,6 +136,7 @@ function App() {
     useState<PredictionResult | null>(null);
   const [modelInfo, setModelInfo] =
     useState<PredictionModelInfo | null>(null);
+  const [modelInfoError, setModelInfoError] = useState("");
   const [predictionLoading, setPredictionLoading] = useState(false);
   const [predictionError, setPredictionError] = useState("");
 
@@ -213,11 +215,18 @@ function App() {
       );
 
       setModelInfo(response.data);
+      setModelInfoError("");
       setPredictionRound(response.data.validation_start_round);
     } catch (err) {
       console.error(
         "Model information could not be loaded:",
         err
+      );
+      const detail = axios.isAxiosError<{ detail?: string }>(err)
+        ? err.response?.data?.detail
+        : undefined;
+      setModelInfoError(
+        detail || "Model validation information is unavailable."
       );
     }
   };
@@ -225,6 +234,7 @@ function App() {
   const refreshData = () => {
     setLoading(true);
     setError("");
+    setModelInfoError("");
     void loadData();
     void loadModelInfo();
   };
@@ -285,10 +295,19 @@ function App() {
         );
         if (active) {
           setModelInfo(response.data);
+          setModelInfoError("");
           setPredictionRound(response.data.validation_start_round);
         }
       } catch (err) {
         console.error("Model information could not be loaded:", err);
+        const detail = axios.isAxiosError<{ detail?: string }>(err)
+          ? err.response?.data?.detail
+          : undefined;
+        if (active) {
+          setModelInfoError(
+            detail || "Model validation information is unavailable."
+          );
+        }
       }
     };
 
@@ -530,6 +549,11 @@ function App() {
             Race analysis
           </a>
 
+          <a className="nav-link" href="#formula-1-cars">
+            <CarFront size={17} />
+            Formula 1 cars
+          </a>
+
           <p className="sidebar-label nav-spacer">
             PERFORMANCE LAB
           </p>
@@ -672,6 +696,8 @@ function App() {
               index="04"
             />
           </section>
+
+          <Formula1CarExplorer />
 
           {/* CHAMPION SPOTLIGHT */}
           <section className="leaders-grid">
@@ -1327,7 +1353,8 @@ function App() {
                 <span>
                   {modelInfo
                     ? `${modelInfo.validation_method}: rounds ${modelInfo.validation_rounds[0]}–${modelInfo.validation_rounds[modelInfo.validation_rounds.length - 1]}. Model MAE ${modelInfo.mae} vs grid-position baseline ${modelInfo.baseline_mae}.`
-                    : "Loading chronological model validation metrics…"}
+                    : modelInfoError ||
+                      "Loading chronological model validation metrics…"}
                 </span>
                 {modelInfo && (
                   <>
@@ -1640,7 +1667,7 @@ function App() {
               <strong>ABOUT THIS DATASET</strong>
 
               <p>
-                This dashboard analyses historical {DASHBOARD_SEASON}
+                This dashboard analyses historical {DASHBOARD_SEASON}{" "}
                 Formula 1 race-result data collected from
                 the Jolpica API. It includes driver and
                 constructor standings, race classifications,

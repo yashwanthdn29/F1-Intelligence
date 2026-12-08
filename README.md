@@ -12,6 +12,11 @@ and an experimental finishing-position model.
 - Data ingestion from the [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/).
 - CSV-based processed data for the 2019–2026 seasons, with the dashboard
   defaulting to 2026.
+- An interactive all-time Formula 1 car archive covering 1950–2026, including
+  season entrants, chassis, engines, tyres, drivers, champions, and race
+  calendars. The explorer searches Wikimedia Commons for matching chassis
+  photos with reuse-compatible licenses and displays attribution; when none
+  are found, it uses a clearly labeled team-livery illustration.
 - A Random Forest model using starting grid and only prior driver results.
 - Chronological evaluation on the last 20% of race rounds, compared with a
   starting-grid-position baseline.
@@ -45,6 +50,20 @@ Jolpica API:
 ```powershell
 python data-science\ingestion\download_season_data.py --start-year 2019 --end-year 2026
 python data-science\analysis\build_season_analysis.py --start-year 2019 --end-year 2026
+```
+
+The car archive is adapted from [F1DB](https://github.com/f1db/f1db), release
+`v2026.23.0`, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Car photos are searched from Wikimedia Commons at runtime and loaded only when
+the image metadata provides a reusable license and attribution. They require an
+internet connection; the Commons source page and license are linked beside each
+photo. The explorer falls back to an illustration when no matching image is
+available.
+To rebuild it from that release:
+
+```powershell
+curl.exe -fL https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip -o data\raw\f1db-csv-v2026.23.0.zip
+py data-science\ingestion\build_f1_car_archive.py --input data\raw\f1db-csv-v2026.23.0.zip
 ```
 
 Start the API in one terminal:
