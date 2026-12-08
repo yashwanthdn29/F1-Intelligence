@@ -10,38 +10,44 @@ from fastapi.testclient import TestClient
 from app.api.routes import analytics
 
 
+def write_prediction_fixtures(data_dir: Path, seasons: range) -> None:
+    for season in seasons:
+        records = []
+        for round_number in range(1, 11):
+            for driver_index in range(12):
+                finish_position = (
+                    (
+                        driver_index
+                        + round_number
+                        + season
+                        - 2021
+                    )
+                    % 12
+                ) + 1
+                records.append({
+                    "season": season,
+                    "round": round_number,
+                    "race_name": f"Race {round_number}",
+                    "date": f"{season}-03-{round_number:02d}",
+                    "driver": f"Driver {driver_index:02d}",
+                    "driver_code": f"D{driver_index:02d}",
+                    "team": f"Team {driver_index % 3}",
+                    "grid_position": driver_index + 1,
+                    "finish_position": finish_position,
+                    "points": max(0, 13 - finish_position),
+                    "status": "Finished",
+                })
+        pd.DataFrame(records).to_csv(
+            data_dir / f"driver_race_performance_{season}.csv",
+            index=False,
+        )
+
+
 class PredictionModelTests(unittest.TestCase):
     def setUp(self):
         self.temp_dir = tempfile.TemporaryDirectory()
         self.data_dir = Path(self.temp_dir.name)
-        for season in range(2019, 2027):
-            records = []
-            for round_number in range(1, 11):
-                for driver_index in range(12):
-                    finish_position = (
-                        (
-                            driver_index
-                            + round_number
-                            + season
-                            - 2021
-                        )
-                        % 12
-                    ) + 1
-                    records.append({
-                        "season": season,
-                        "round": round_number,
-                        "driver": f"Driver {driver_index:02d}",
-                        "driver_code": f"D{driver_index:02d}",
-                        "team": f"Team {driver_index % 3}",
-                        "grid_position": driver_index + 1,
-                        "finish_position": finish_position,
-                        "points": max(0, 13 - finish_position),
-                    })
-            pd.DataFrame(records).to_csv(
-                self.data_dir
-                / f"driver_race_performance_{season}.csv",
-                index=False,
-            )
+        write_prediction_fixtures(self.data_dir, range(2019, 2027))
         self.data_dir_patch = patch.object(
             analytics,
             "DATA_DIR",
@@ -269,6 +275,82 @@ class DashboardSeasonEndpointTests(unittest.TestCase):
             response.json()["detail"],
             "Dataset not found: driver_standings_2025.csv",
         )
+
+
+class PredictionApiTests(unittest.TestCase):
+    def setUp(self):
+        self.temp_dir = tempfile.TemporaryDirectory()
+        self.data_dir = Path(self.temp_dir.name)
+        write_prediction_fixtures(self.data_dir, range(2024, 2025))
+        self.data_dir_patch = patch.object(
+            analytics,
+            "DATA_DIR",
+            self.data_dir,
+        )
+        self.data_dir_patch.start()
+        analytics._model_cache.clear()
+        analytics._evaluation_cache = None
+
+        app = FastAPI()
+        app.include_router(
+            analytics.router,
+            prefix="/api/analytics",
+        )
+        self.client = TestClient(app)
+
+    def tearDown(self):
+        self.client.close()
+        analytics._model_cache.clear()
+        analytics._evaluation_cache = None
+        self.data_dir_patch.stop()
+        self.temp_dir.cleanup()
+
+    def test_prediction_endpoint_returns_estimate_and_training_cutoff(self):
+        response = self.client.post(
+            "/api/analytics/prediction/predict",
+            json={
+                "driver": "Driver 00",
+                "grid_position": 2,
+                "round": 9,
+            },
+        )
+
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertEqual(payload["season"], 2024)
+        self.assertEqual(payload["round"], 9)
+        self.assertEqual(payload["trained_through_round"], 8)
+        self.assertGreaterEqual(payload["training_records"], 30)
+        self.assertIn("model_mae", payload)
+        self.assertIn("baseline_mae", payload)
+
+    def test_prediction_endpoint_rejects_invalid_inputs(self):
+        invalid_payloads = (
+            {"driver": "", "grid_position": 1, "round": 5},
+            {"driver": "Driver One", "grid_position": 0, "round": 5},
+            {"driver": "Driver One", "grid_position": 21, "round": 5},
+            {"driver": "Driver One", "grid_position": 1, "round": 25},
+        )
+        for payload in invalid_payloads:
+            with self.subTest(payload=payload):
+                response = self.client.post(
+                    "/api/analytics/prediction/predict",
+                    json=payload,
+                )
+
+                self.assertEqual(response.status_code, 422)
+
+    def test_prediction_endpoint_rejects_round_without_prior_data(self):
+        response = self.client.post(
+            "/api/analytics/prediction/predict",
+            json={
+                "driver": "Driver 00",
+                "grid_position": 1,
+                "round": 2,
+            },
+        )
+
+        self.assertEqual(response.status_code, 422)
 
 
 if __name__ == "__main__":

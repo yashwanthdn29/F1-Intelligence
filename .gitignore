@@ -1,8 +1,13 @@
 # Python
 .venv/
+.venv*/
 venv/
+venv*/
 __pycache__/
 *.pyc
+*.tmp
+*.temp
+*.log
 
 # Environment variables
 .env
@@ -18,3 +23,8 @@ dist/
 Thumbs.db
 # FastF1 cache
 data/cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3

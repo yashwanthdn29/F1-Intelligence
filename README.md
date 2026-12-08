@@ -1,42 +1,186 @@
-HEAD
 # F1 Intelligence
 
-F1 Intelligence is an educational motorsport analytics project. It combines a
-React dashboard, a FastAPI service, a reproducible 2019–2026 results pipeline,
-and an experimental finishing-position model.
+F1 Intelligence is an educational Formula 1 analytics application built with
+React, TypeScript, FastAPI, and Python. It combines historical race analysis,
+an experimental finishing-position model, a transparent pit-strategy simulator,
+and an interactive archive of Formula 1 cars.
 
-## What it includes
+The application is intended for data exploration and portfolio demonstration.
+It is not a live timing product, official championship service, or source of
+race strategy recommendations.
 
-- Driver and constructor standings, race summaries, and race-by-race analysis.
-- Driver comparisons, a pit-stop strategy simulator, and a race-position model.
-- Data ingestion from the [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/).
-- CSV-based processed data for the 2019–2026 seasons, with the dashboard
-  defaulting to 2026.
-- An interactive all-time Formula 1 car archive covering 1950–2026, including
-  season entrants, chassis, engines, tyres, drivers, champions, and race
-  calendars. The explorer searches Wikimedia Commons for matching chassis
-  photos with reuse-compatible licenses and displays attribution; when none
-  are found, it uses a clearly labeled team-livery illustration.
-- A Random Forest model using starting grid and only prior driver results.
-- Chronological evaluation on the last 20% of race rounds, compared with a
-  starting-grid-position baseline.
-- A season-rolling backtest trained on earlier seasons and evaluated separately
-  on 2022–2026, with each fold compared against the same baseline.
+## Screenshots
 
-The model is a learning and demonstration feature, not a reliable future-season
-forecast. The live predictor uses 2024 data; the separate season-rolling
-backtest measures whether the same approach generalizes to later seasons.
+### Dashboard hero
 
-## Requirements
+![F1 Intelligence dashboard hero](./f1-intelligence-dashboard.png)
 
-- Python 3.10 or later
-- Node.js 20 or later
-- Internet access when downloading or refreshing source data
+The application dashboard also includes a 2019–2026 season selector for
+standings, race summaries, and race results.
 
-## Setup on Windows
+## Features
 
-From the project root, create a Python environment and install backend
-dependencies:
+- Season-aware driver and constructor standings, race summaries, classifications,
+  position-change charts, and driver comparisons for 2019–2026.
+- Explicit loading, connection-error, and empty-data states.
+- A Random Forest finishing-position predictor with chronological evaluation
+  and a starting-grid baseline.
+- A pit-strategy simulator with Soft, Medium, and Hard compound labels,
+  editable pace/degradation assumptions, stop-count comparisons, and time
+  deltas against the selected plan.
+- An all-time Formula 1 car archive covering 1950–2026. Its data is adapted
+  from F1DB; car photos are requested from Wikimedia Commons only when reusable
+  licensing and attribution are available, otherwise the explorer shows a
+  labeled illustration.
+- Reproducible scripts for downloading race results and building processed
+  season CSVs.
+
+## Technology and architecture
+
+| Layer | Technologies |
+| --- | --- |
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Axios, Lucide |
+| API | FastAPI, Pydantic, Python |
+| Data and model | Pandas, scikit-learn, CSV |
+| Source data | Jolpica F1 API, F1DB car archive |
+
+```text
+Jolpica API
+    └── data-science/ingestion/download_season_data.py
+          └── data/raw/f1_{season}_season_results.csv
+                └── data-science/analysis/build_season_analysis.py
+                      └── data/processed/*_{season}.csv
+                            └── FastAPI analytics routes
+                                  └── React dashboard
+```
+
+The car explorer consumes the generated `frontend/public/f1-car-history.json`
+archive and queries Wikimedia Commons at runtime for licensed, chassis-matched
+photos. Image lookup requires an internet connection.
+
+## Data sources and coverage
+
+- **Race results:** [Jolpica F1 API](https://api.jolpi.ca/ergast/f1/), an
+  Ergast-compatible API. The ingestion script stores raw driver-race results;
+  the analysis script derives the standings, race summaries, and position
+  changes.
+- **Car archive:** [F1DB](https://github.com/f1db/f1db), release
+  `v2026.23.0`, adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Car photographs:** Wikimedia Commons. The explorer shows the source,
+  license, and attribution when it finds a compatible image; it does not
+  present the fallback illustration as a photograph.
+
+Included processed race-result snapshots:
+
+| Season | Rounds in snapshot | Driver-race records |
+| ---: | ---: | ---: |
+| 2019 | 21 | 420 |
+| 2020 | 17 | 340 |
+| 2021 | 22 | 440 |
+| 2022 | 22 | 440 |
+| 2023 | 22 | 440 |
+| 2024 | 24 | 479 |
+| 2025 | 24 | 479 |
+| 2026 | 23 | 506 |
+
+These are counts in the checked-in snapshots, not a promise that a season is
+complete. The dashboard describes standings as points from the loaded records
+through the latest included round. It does not label a points leader as a
+confirmed season champion.
+
+### Processed CSV columns
+
+| File | Important columns |
+| --- | --- |
+| `driver_standings_{season}.csv` | `position`, `driver`, `driver_code`, `points`, `race_entries`, `wins`, `podiums` |
+| `team_standings_{season}.csv` | `position`, `team`, `points`, `race_entries`, `wins`, `podiums` |
+| `race_summary_{season}.csv` | `round`, `race_name`, `date`, `drivers`, `total_points`, `classified_finishers` |
+| `driver_race_performance_{season}.csv` | `season`, `round`, `race_name`, `date`, `driver`, `driver_code`, `team`, `grid_position`, `finish_position`, `points`, `status`, `positions_gained` |
+
+`positions_gained` is calculated as grid position minus classified finish
+position. Missing or non-numeric grid and finish positions are excluded from
+the finishing-position model; retirements are not modeled as a separate
+prediction class.
+
+## Machine-learning methodology and measured results
+
+The model predicts a driver's **classified finishing position** with a
+RandomForestRegressor. Its features are:
+
+- Starting grid position, which is known after qualifying and before the race.
+- Race round.
+- The driver's average finishing position and points from prior races only.
+- Driver and constructor identity, one-hot encoded.
+
+Historical features are shifted so a race result never contributes to its own
+prediction. The live predictor uses 2024 data only and fits using races before
+the requested round. For evaluation, the 2024 holdout uses the final 20% of
+available rounds (rounds 20–24). The rolling backtest tests 2022–2026, training
+each fold only on seasons before the test season. Within a test season, earlier
+race results may contribute to later races' driver-history features; the model
+is not refit during that test season.
+
+The pipeline downloads race classifications from Jolpica, coerces numeric
+result columns, and builds the processed CSVs. Model preprocessing drops rows
+missing required values and excludes non-positive grid/finish positions. It
+then sorts results chronologically, creates shifted expanding driver averages,
+and one-hot encodes driver and constructor names. A
+`RandomForestRegressor` (200 trees, maximum depth 8, minimum leaf size 2,
+random seed 42) is fitted on the training partition. A prediction request
+supplies the driver, grid position, and round; only records before that round
+are used for its training history.
+
+The comparison baseline predicts finishing position using grid position
+directly. MAE is the mean absolute finishing-position error; lower is better.
+R² is reported for the Random Forest only.
+
+| Evaluation | Test records | Random Forest MAE | Grid baseline MAE | Random Forest R² |
+| --- | ---: | ---: | ---: | ---: |
+| 2024 chronological holdout, rounds 20–24 | 98 | 3.488 | 3.541 | 0.411 |
+| 2019–2026 rolling backtest, test seasons 2022–2026 | 2,315 | 3.497 | 3.460 | 0.418 |
+
+The 2024 holdout is trained on 356 earlier driver-race records. Rolling-backtest
+training data expands season by season and contains only seasons before each
+fold.
+
+The 2024 holdout is slightly better than the grid baseline, but the aggregate
+multi-season backtest is worse. Results are mixed, so the project does **not**
+claim that the model consistently outperforms starting grid. The model remains
+an experiment, not a dependable forecast.
+
+| Test season | Random Forest MAE | Grid baseline MAE |
+| ---: | ---: | ---: |
+| 2022 | 3.761 | 3.892 |
+| 2023 | 3.339 | 3.763 |
+| 2024 | 3.314 | 2.878 |
+| 2025 | 3.230 | 3.319 |
+| 2026 | 3.837 | 3.515 |
+
+## Pit-stop simulator assumptions
+
+The simulator compares zero through four stops and reports estimated total
+minutes plus each plan's difference in seconds against the selected stop
+count. Users can select a Soft, Medium, or Hard compound label and enter an
+estimated pace offset and wear multiplier for the selected compound. Both
+controls start at a neutral value (zero pace offset, one-times base wear);
+selecting a different compound resets them to neutral. Users can also change
+the base lap time, pit loss, race distance, and base degradation rate.
+
+The compound name is a scenario label; the application does not assign a
+compound-specific pace or wear advantage automatically. The project datasets
+do not contain tyre compounds or stint telemetry, so compound effects must be
+entered as user assumptions rather than fabricated data. The simulator also
+omits fuel load, traffic, weather, safety cars, temperature, driver pace, and
+team tactics. Its output is simulated time, not actual race data.
+
+## Installation and running
+
+Requirements: Python 3.10+, Node.js 20+, and npm. The current backend tests
+were run with Python 3.13.
+
+### 1. Install backend dependencies
+
+Run from the repository root in PowerShell:
 
 ```powershell
 py -3.13 -m venv .venv
@@ -44,35 +188,20 @@ py -3.13 -m venv .venv
 python -m pip install -r backend\requirements.txt
 ```
 
-The processed 2019–2026 CSV files are included. To refresh them from the
-Jolpica API:
+### 2. Start the API
 
-```powershell
-python data-science\ingestion\download_season_data.py --start-year 2019 --end-year 2026
-python data-science\analysis\build_season_analysis.py --start-year 2019 --end-year 2026
-```
-
-The car archive is adapted from [F1DB](https://github.com/f1db/f1db), release
-`v2026.23.0`, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Car photos are searched from Wikimedia Commons at runtime and loaded only when
-the image metadata provides a reusable license and attribution. They require an
-internet connection; the Commons source page and license are linked beside each
-photo. The explorer falls back to an illustration when no matching image is
-available.
-To rebuild it from that release:
-
-```powershell
-curl.exe -fL https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip -o data\raw\f1db-csv-v2026.23.0.zip
-py data-science\ingestion\build_f1_car_archive.py --input data\raw\f1db-csv-v2026.23.0.zip
-```
-
-Start the API in one terminal:
+In the first terminal, from the repository root:
 
 ```powershell
 python -m uvicorn app.main:app --app-dir backend --reload
 ```
 
-Install and start the frontend in another terminal:
+The API listens at `http://127.0.0.1:8000`. Interactive OpenAPI documentation
+is available at `http://127.0.0.1:8000/docs`.
+
+### 3. Start the frontend
+
+In a second terminal:
 
 ```powershell
 Set-Location frontend
@@ -80,42 +209,81 @@ npm install
 npm run dev
 ```
 
-Open the Vite URL shown in the terminal (normally `http://localhost:5173`).
-The frontend defaults to `http://127.0.0.1:8000/api/analytics`; override it in
-`frontend/.env.local` using the key in [frontend/.env.example](frontend/.env.example).
-For another frontend origin, set `FRONTEND_ORIGINS` to a comma-separated list
-of allowed origins before starting the API.
+Open the Vite URL (normally `http://localhost:5173`). The default API URL is
+`http://127.0.0.1:8000/api/analytics`; configure another URL with
+`frontend/.env.local`, based on `frontend/.env.example`. For a different
+frontend origin, set `FRONTEND_ORIGINS` to a comma-separated list of allowed
+origins before starting the API.
 
-## API
+The API creates `data/processed/f1_intelligence.db` for a minimal metadata
+table on startup. Analytics currently read the processed CSV files; this local
+SQLite database is not a required source dataset and is ignored by Git.
 
-- `GET /api/health` — service health
-- `GET /api/analytics/drivers` — driver standings
-- `GET /api/analytics/teams` — constructor standings
-- `GET /api/analytics/races` — race summaries
-- `GET /api/analytics/results` — race results
-- `GET /api/analytics/prediction/model-info` — 2024 chronological holdout and
-  2019–2026 season-rolling backtest metrics
-- `POST /api/analytics/prediction/predict` — estimate for a driver, grid
-  position, and 2024 round
+## Refreshing the race data
 
-The `drivers`, `teams`, `races`, and `results` endpoints accept an optional
-`season` query parameter from 2019 to 2026; it defaults to 2026 (for example,
-`GET /api/analytics/drivers?season=2026`).
+The processed 2019–2026 CSVs are included. To download and rebuild a season
+range, run these commands from the repository root:
 
-Predictions are rejected when there are not enough earlier classified results.
-The response identifies the latest training round and reports both model and
-grid-baseline MAE so the estimate has context.
+```powershell
+python data-science\ingestion\download_season_data.py --start-year 2019 --end-year 2026
+python data-science\analysis\build_season_analysis.py --start-year 2019 --end-year 2026
+```
+
+Downloading requires internet access. Review the resulting files and source
+coverage before treating an in-progress season's standings as final.
+
+To rebuild the car archive from its documented F1DB release:
+
+```powershell
+curl.exe -fL https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip -o data\raw\f1db-csv-v2026.23.0.zip
+python data-science\ingestion\build_f1_car_archive.py --input data\raw\f1db-csv-v2026.23.0.zip
+```
+
+## API reference
+
+Base URL: `http://127.0.0.1:8000`
+
+| Method and path | Description |
+| --- | --- |
+| `GET /api/health` | Service health |
+| `GET /api/analytics/drivers?season=2024` | Driver standings |
+| `GET /api/analytics/teams?season=2024` | Constructor standings |
+| `GET /api/analytics/races?season=2024` | Race summaries |
+| `GET /api/analytics/results?season=2024` | Driver-race classifications |
+| `GET /api/analytics/prediction/model-info` | Chronological holdout and rolling-backtest metrics |
+| `POST /api/analytics/prediction/predict` | Experimental 2024 finishing-position estimate |
+
+The four dashboard endpoints accept an integer `season` from 2019 through
+2026. It defaults to 2026. Successful CSV responses include the selected
+`season`, `count`, and `data` array; a missing CSV returns HTTP 503. Invalid
+season values return HTTP 422.
+
+Example prediction request:
+
+```json
+{
+  "driver": "Max Verstappen",
+  "grid_position": 1,
+  "round": 20
+}
+```
+
+The prediction endpoint accepts grid positions 1–20 and rounds 1–24, and
+requires enough earlier classified results. It returns the estimated position,
+training cutoff, training-record count, holdout metrics, and a cautionary note.
+Predictions are tied to the 2024 dataset and are not forecasts for the selected
+dashboard season.
 
 ## Tests and checks
 
-Run backend tests from the project root:
+From the repository root:
 
 ```powershell
 $env:PYTHONPATH = "backend"
 python -m unittest discover -s backend\tests -v
 ```
 
-Run frontend checks:
+Frontend lint and production build:
 
 ```powershell
 Set-Location frontend
@@ -123,19 +291,19 @@ npm run lint
 npm run build
 ```
 
-## Data notes
+## Known limitations and next steps
 
-The model predicts classified finishing positions and excludes records without
-a numeric grid or finish position. In particular, unclassified/DNF results are
-not currently modeled as a separate outcome.
+- The Random Forest does not beat the grid baseline consistently across
+  chronological validation.
+- The predictor only uses 2024 training data and only predicts classified
+  finishing positions.
+- The simulator uses configurable, illustrative assumptions rather than tyre
+  telemetry or strategy data.
+- Race data is a checked-in snapshot, not live timing; season completeness must
+  be assessed from the included rounds.
+- Wikimedia photo search requires an internet connection and may fall back to
+  an illustration when no reusable chassis-matched photo is found.
 
-The multi-season evaluation trains each fold using only seasons before its test
-season. Driver-form features for a race use only earlier race results, including
-earlier rounds in that test season; the model itself is not refit during that
-season. The 2024 live predictor still uses only 2024 data. The raw and processed
-CSV files are kept under `data`; runtime caches and the SQLite metadata
-database are ignored by Git.
-
-# F1-Intelligence
-AI-powered Formula 1 analytics, race prediction and strategy optimization platform.
-1127cabfa508a2e7ac08c410b38b6b4b4f646e97
+Potential improvements include adding sourced tyre-stint data, extending the
+prediction target to model retirements, validating on future seasons as they
+become available, and adding frontend automated interaction tests.

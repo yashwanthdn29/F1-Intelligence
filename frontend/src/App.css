@@ -52,6 +52,8 @@ button { cursor: pointer; }
 .brand strong b { color: var(--red-bright); }
 .brand small { color: #87909e; font-size: 8px; letter-spacing: .17em; font-weight: 800; }
 .topbar-right { display: flex; align-items: center; gap: 14px; }
+.season-select-label { display: inline-flex; align-items: center; gap: 8px; color: #aeb6c2; font-size: 9px; font-weight: 800; letter-spacing: .13em; }
+.season-select-label select { width: auto; min-width: 88px; padding: 8px 10px; font-size: 11px; }
 .season-pill, .sidebar-status {
   display: inline-flex; align-items: center; gap: 9px; color: #aeb6c2;
   font-size: 9px; letter-spacing: .13em; font-weight: 800;
@@ -203,12 +205,14 @@ select option { background: #111720; }
 .subheading-row h3 { margin: 0; color: #dbe0e7; font: 800 15px 'Barlow Condensed',sans-serif; letter-spacing: .08em; }
 .subheading-row span { color: #707b89; font-size: 8px; font-weight: 800; letter-spacing: .1em; }
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+.empty-state { margin: 14px 0; padding: 14px 16px; border: 1px dashed rgba(255,255,255,.16); border-radius: 8px; color: #aab3bf; background: rgba(255,255,255,.025); font-size: 11px; line-height: 1.5; }
 .data-table { width: 100%; border-collapse: collapse; min-width: 620px; text-align: left; }
 .data-table th { padding: 12px 13px; background: #171e29; color: #8d98a7; font-size: 8px; letter-spacing: .12em; font-weight: 900; white-space: nowrap; }
 .data-table td { padding: 12px 13px; border-top: 1px solid var(--line); color: #c1c8d1; font-size: 10px; white-space: nowrap; }
 .data-table tbody tr:hover { background: rgba(255,255,255,.025); }
 .data-table td strong { color: #f1f3f5; }
 .data-table td small { display: block; margin-top: 3px; color: #778392; font-size: 8px; }
+.data-table td.empty-table { padding: 22px; color: #8994a3; text-align: center; white-space: normal; }
 .position-cell, .rank-number { color: var(--red-bright) !important; font: 800 17px 'Barlow Condensed',sans-serif; }
 .points-cell { color: #f0cf83 !important; font-weight: 800 !important; }
 .status-tag { padding: 4px 7px; border-radius: 4px; background: rgba(85,214,160,.09); color: #78d9ad; font-size: 8px; }
@@ -246,10 +250,14 @@ select option { background: #111720; }
 .model-footnote { display: flex; gap: 9px; align-items: flex-start; margin-top: 15px; color: #8d97a5; font-size: 9px; line-height: 1.5; }
 .model-footnote svg { flex: 0 0 auto; color: #b99aff; }
 .backtest-summary { display: grid; gap: 5px; }
+.model-verdict { font-weight: 800; }
+.model-verdict-positive { color: #78d9ad; }
+.model-verdict-warning { color: #ff9a87; }
 .inline-error { color: #ff8b94; font-size: 10px; }
 .simulator-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .simulator-controls, .simulator-output { padding: 17px; border: 1px solid var(--line); border-radius: 9px; background: rgba(0,0,0,.16); }
 .simulator-controls { display: grid; gap: 17px; }
+.simulator-assumption { margin: 0; color: #8792a0; font-size: 9px; line-height: 1.55; }
 .range-control { display: grid; gap: 8px; }
 .range-heading { display: flex; justify-content: space-between; gap: 10px; color: #9ba5b2; font-size: 8px; font-weight: 900; letter-spacing: .1em; }
 .range-heading strong { color: #f0f2f5; font-size: 10px; letter-spacing: 0; }
@@ -264,6 +272,12 @@ select option { background: #111720; }
 .stint-indicator { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 17px; }
 .stint-indicator > span:first-child { margin-right: 5px; color: #8792a0; font-size: 8px; font-weight: 900; letter-spacing: .12em; }
 .stint-block { display: grid; place-items: center; width: 29px; height: 26px; border-radius: 4px; color: #ff8991; background: rgba(237,41,57,.13); border: 1px solid rgba(237,41,57,.2); font: 800 10px 'Barlow Condensed',sans-serif; }
+.strategy-delta-list { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 8px; margin-top: 12px; }
+.strategy-delta-row { display: grid; gap: 5px; padding: 11px; border: 1px solid var(--line); border-radius: 7px; background: rgba(255,255,255,.025); }
+.strategy-delta-row.selected { border-color: rgba(237,41,57,.48); background: rgba(237,41,57,.07); }
+.strategy-delta-row span { color: #aab3bf; font-size: 9px; font-weight: 800; }
+.strategy-delta-row strong { color: #f1f3f5; font: 800 16px 'Barlow Condensed',sans-serif; }
+.strategy-delta-row small { color: #8994a3; font-size: 8px; line-height: 1.4; }
 .data-source-panel { display: flex; align-items: center; gap: 13px; margin: 17px 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 10px; background: #10151d; }
 .source-icon { flex: 0 0 34px; width: 34px; height: 34px; display: grid; place-items: center; color: var(--red-bright); border-radius: 8px; background: rgba(237,41,57,.12); }
 .data-source-panel strong { color: #cbd2dc; font-size: 8px; letter-spacing: .13em; }
@@ -292,6 +306,7 @@ select option { background: #111720; }
   .sidebar { width: 190px; }
   .hero-panel { grid-template-columns: 1fr 1fr; padding: 25px; }
   .stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .strategy-delta-list { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 @media (max-width: 760px) {
   .topbar { height: 66px; padding: 0 15px; }
@@ -299,6 +314,9 @@ select option { background: #111720; }
   .brand strong { font-size: 20px; }
   .brand small { font-size: 7px; }
   .season-pill { display: none; }
+  .season-select-label { gap: 0; }
+  .season-select-label > span { display: none; }
+  .season-select-label select { min-width: 78px; }
   .dashboard-layout { display: block; }
   .sidebar { position: static; width: 100%; height: auto; min-height: 0; padding: 9px 12px; border-right: 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: row; align-items: center; gap: 5px; overflow-x: auto; }
   .sidebar-label, .sidebar-bottom { display: none; }
@@ -327,6 +345,7 @@ select option { background: #111720; }
   .race-toolbar select { order: 3; max-width: none; flex-basis: 100%; }
   .race-date { margin-left: auto; }
   .simulator-layout { grid-template-columns: 1fr; }
+  .strategy-delta-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .prediction-form { grid-template-columns: 1fr 1fr; }
   .prediction-form label:first-child { grid-column: 1 / -1; }
   .prediction-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }

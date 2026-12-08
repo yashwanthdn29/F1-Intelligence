@@ -16,8 +16,13 @@ import { Formula1CarExplorer } from "./Formula1CarExplorer";
 const API = (
   import.meta.env.VITE_API_URL || "http://127.0.0.1:8000/api/analytics"
 ).replace(/\/+$/, "");
-const DASHBOARD_SEASON = 2026;
+const DEFAULT_DASHBOARD_SEASON = 2026;
+const DASHBOARD_SEASONS = Array.from(
+  { length: 8 },
+  (_, index) => 2019 + index
+);
 const PREDICTION_SEASON = 2024;
+type TyreCompound = "Soft" | "Medium" | "Hard";
 
 interface Driver {
   driver: string;
@@ -109,7 +114,63 @@ interface PredictionResult {
   note: string;
 }
 
+interface StrategyEstimate {
+  stops: number;
+  totalSeconds: number;
+  totalMinutes: number;
+  pitTime: number;
+  tyrePenalty: number;
+  compoundPaceTime: number;
+  stints: number;
+}
+
+function estimateStrategy(
+  laps: number,
+  stops: number,
+  baseLapTime: number,
+  pitLoss: number,
+  wearRate: number,
+  compoundPaceOffset: number,
+  compoundWearMultiplier: number
+): StrategyEstimate {
+  const lapCount = Math.max(1, Math.min(200, laps));
+  const stopCount = Math.max(0, Math.min(10, stops));
+  const stintCount = stopCount + 1;
+  const shortStint = Math.floor(lapCount / stintCount);
+  const longerStints = lapCount % stintCount;
+  let tyrePenalty = 0;
+
+  for (let index = 0; index < stintCount; index++) {
+    const stintLength = shortStint + (index < longerStints ? 1 : 0);
+    tyrePenalty +=
+      wearRate *
+      compoundWearMultiplier *
+      (stintLength * (stintLength - 1)) / 2;
+  }
+
+  const pitTime = stopCount * pitLoss;
+  const compoundPaceTime = lapCount * compoundPaceOffset;
+  const totalSeconds =
+    lapCount * baseLapTime +
+    pitTime +
+    tyrePenalty +
+    compoundPaceTime;
+
+  return {
+    stops: stopCount,
+    totalSeconds,
+    totalMinutes: totalSeconds / 60,
+    pitTime,
+    tyrePenalty,
+    compoundPaceTime,
+    stints: stintCount
+  };
+}
+
 function App() {
+  const [dashboardSeason, setDashboardSeason] = useState(
+    DEFAULT_DASHBOARD_SEASON
+  );
   const [drivers, setDrivers] = useState<Driver[]>([]);
   const [predictionDrivers, setPredictionDrivers] = useState<Driver[]>([]);
   const [teams, setTeams] = useState<Team[]>([]);
@@ -117,6 +178,7 @@ function App() {
   const [results, setResults] = useState<RaceResult[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [refreshVersion, setRefreshVersion] = useState(0);
   const [driverOne, setDriverOne] = useState("");
   const [driverTwo, setDriverTwo] = useState("");
   const [selectedRound, setSelectedRound] = useState("1");
@@ -127,6 +189,10 @@ function App() {
   const [baseLapTime, setBaseLapTime] = useState(90);
   const [pitLoss, setPitLoss] = useState(22);
   const [wearRate, setWearRate] = useState(0.06);
+  const [tyreCompound, setTyreCompound] =
+    useState<TyreCompound>("Medium");
+  const [compoundPaceOffset, setCompoundPaceOffset] = useState(0);
+  const [compoundWearMultiplier, setCompoundWearMultiplier] = useState(1);
 
   // Prediction state
   const [predictionDriver, setPredictionDriver] = useState("");
@@ -141,18 +207,18 @@ function App() {
   const [predictionError, setPredictionError] = useState("");
 
   const fetchDashboardData = useCallback(
-    () => Promise.all([
+    (season: number) => Promise.all([
       axios.get<{ data: Driver[] }>(`${API}/drivers`, {
-        params: { season: DASHBOARD_SEASON }
+        params: { season }
       }),
       axios.get<{ data: Team[] }>(`${API}/teams`, {
-        params: { season: DASHBOARD_SEASON }
+        params: { season }
       }),
       axios.get<{ data: Race[] }>(`${API}/races`, {
-        params: { season: DASHBOARD_SEASON }
+        params: { season }
       }),
       axios.get<{ data: RaceResult[] }>(`${API}/results`, {
-        params: { season: DASHBOARD_SEASON }
+        params: { season }
       }),
       axios.get<{ data: Driver[] }>(`${API}/drivers`, {
         params: { season: PREDICTION_SEASON }
@@ -176,10 +242,8 @@ function App() {
       setRaces(loadedRaces);
       setResults(resultResponse.data.data);
 
-      if (loadedDrivers.length > 1) {
-        setDriverOne(loadedDrivers[0].driver);
-        setDriverTwo(loadedDrivers[1].driver);
-      }
+      setDriverOne(loadedDrivers[0]?.driver ?? "");
+      setDriverTwo(loadedDrivers[1]?.driver ?? "");
 
       if (loadedPredictionDrivers.length > 0) {
         setPredictionDriver(
@@ -187,26 +251,12 @@ function App() {
         );
       }
 
-      if (loadedRaces.length > 0) {
-        setSelectedRound(String(loadedRaces[0].round));
-      }
+      setSelectedRound(
+        loadedRaces[0] ? String(loadedRaces[0].round) : ""
+      );
     },
     []
   );
-
-  const loadData = async () => {
-    try {
-      const responses = await fetchDashboardData();
-      applyDashboardData(responses);
-    } catch (err) {
-      console.error(err);
-      setError(
-        "Unable to load F1 data. Check that your backend is running."
-      );
-    } finally {
-      setLoading(false);
-    }
-  };
 
   const loadModelInfo = async () => {
     try {
@@ -235,8 +285,24 @@ function App() {
     setLoading(true);
     setError("");
     setModelInfoError("");
-    void loadData();
+    setRefreshVersion(version => version + 1);
     void loadModelInfo();
+  };
+
+  const handleDashboardSeasonChange = (season: number) => {
+    setLoading(true);
+    setError("");
+    setDashboardSeason(season);
+  };
+
+  const handleTyreCompoundChange = (compound: string) => {
+    if (compound !== "Soft" && compound !== "Medium" && compound !== "Hard") {
+      return;
+    }
+
+    setTyreCompound(compound);
+    setCompoundPaceOffset(0);
+    setCompoundWearMultiplier(1);
   };
 
   const handlePrediction = async () => {
@@ -274,7 +340,7 @@ function App() {
     let active = true;
     const initializeDashboard = async () => {
       try {
-        const responses = await fetchDashboardData();
+        const responses = await fetchDashboardData(dashboardSeason);
         if (active) applyDashboardData(responses);
       } catch (err) {
         console.error(err);
@@ -316,7 +382,12 @@ function App() {
     return () => {
       active = false;
     };
-  }, [applyDashboardData, fetchDashboardData]);
+  }, [
+    applyDashboardData,
+    dashboardSeason,
+    fetchDashboardData,
+    refreshVersion
+  ]);
 
   const totalPoints = drivers.reduce(
     (sum, driver) => sum + Number(driver.points || 0),
@@ -325,6 +396,11 @@ function App() {
 
   const champion = drivers[0];
   const constructorChampion = teams[0];
+  const latestAvailableRound = races.reduce(
+    (latest, race) => Math.max(latest, race.round),
+    0
+  );
+  const backtestAggregate = modelInfo?.multi_season_backtest.aggregate;
 
   const selectedRace = races.find(
     race => String(race.round) === selectedRound
@@ -368,76 +444,52 @@ function App() {
     )
   }));
 
-  // Pit-stop strategy calculation
   const strategy = useMemo(() => {
-    const laps = Math.max(1, Math.min(200, raceLaps));
-    const stops = Math.max(0, Math.min(10, pitStops));
-    const stints = stops + 1;
-
-    const totalBaseTime = laps * baseLapTime;
-    const totalPitTime = stops * pitLoss;
-
-    const shortStint = Math.floor(laps / stints);
-    const longerStints = laps % stints;
-
-    let tyrePenalty = 0;
-
-    for (let i = 0; i < stints; i++) {
-      const stintLength =
-        shortStint + (i < longerStints ? 1 : 0);
-
-      tyrePenalty +=
-        wearRate *
-        (stintLength * (stintLength - 1)) / 2;
-    }
-
-    const totalSeconds =
-      totalBaseTime + totalPitTime + tyrePenalty;
-
-    return {
-      totalSeconds,
-      totalMinutes: totalSeconds / 60,
-      pitTime: totalPitTime,
-      tyrePenalty,
-      stints
-    };
+    return estimateStrategy(
+      raceLaps,
+      pitStops,
+      baseLapTime,
+      pitLoss,
+      wearRate,
+      compoundPaceOffset,
+      compoundWearMultiplier
+    );
   }, [
     raceLaps,
     pitStops,
     baseLapTime,
     pitLoss,
-    wearRate
+    wearRate,
+    compoundPaceOffset,
+    compoundWearMultiplier
   ]);
 
-  const strategyComparisons = [0, 1, 2, 3, 4].map(
-    stops => {
-      const stintCount = stops + 1;
-      const shortStint = Math.floor(
-        raceLaps / stintCount
-      );
-      const longerStints = raceLaps % stintCount;
-
-      let penalty = 0;
-
-      for (let i = 0; i < stintCount; i++) {
-        const length =
-          shortStint + (i < longerStints ? 1 : 0);
-
-        penalty +=
-          wearRate * (length * (length - 1)) / 2;
-      }
-
-      const time =
-        raceLaps * baseLapTime +
-        stops * pitLoss +
-        penalty;
-
-      return {
-        strategy: `${stops} stops`,
+  const strategyComparisons = useMemo(
+    () => [0, 1, 2, 3, 4].map(stops => {
+      const estimate = estimateStrategy(
+        raceLaps,
         stops,
-        totalMinutes: time / 60
+        baseLapTime,
+        pitLoss,
+        wearRate,
+        compoundPaceOffset,
+        compoundWearMultiplier
+      );
+      return {
+        ...estimate,
+        strategy: `${stops} stops`,
+        deltaSeconds: estimate.totalSeconds - strategy.totalSeconds
       };
-    }
+    }),
+    [
+      raceLaps,
+      baseLapTime,
+      pitLoss,
+      wearRate,
+      compoundPaceOffset,
+      compoundWearMultiplier,
+      strategy.totalSeconds
+    ]
   );
 
   if (loading) {
@@ -451,7 +503,7 @@ function App() {
         <h2>Preparing the race data</h2>
 
         <p className="muted">
-          Connecting to the {DASHBOARD_SEASON} season dataset...
+          Connecting to the {dashboardSeason} season dataset...
         </p>
 
         <div className="loading-line">
@@ -508,9 +560,26 @@ function App() {
         </a>
 
         <div className="topbar-right">
+          <label className="season-select-label" htmlFor="dashboard-season">
+            <span>SEASON</span>
+            <select
+              id="dashboard-season"
+              value={dashboardSeason}
+              onChange={event =>
+                handleDashboardSeasonChange(Number(event.target.value))
+              }
+            >
+              {DASHBOARD_SEASONS.map(season => (
+                <option key={season} value={season}>
+                  {season}
+                </option>
+              ))}
+            </select>
+          </label>
+
           <span className="season-pill">
             <span className="status-dot" />
-            HISTORICAL DATA / {DASHBOARD_SEASON}
+            HISTORICAL DATA / {dashboardSeason}
           </span>
 
           <button
@@ -580,7 +649,7 @@ function App() {
             </div>
 
             <p>Historical season dataset</p>
-            <strong>{DASHBOARD_SEASON} SEASON</strong>
+            <strong>{dashboardSeason} SEASON</strong>
           </div>
         </aside>
 
@@ -643,7 +712,7 @@ function App() {
               <div className="hero-photo-shade" />
 
               <div className="hero-photo-label">
-                <span>RACE VISUALIZATION / {DASHBOARD_SEASON}</span>
+                <span>RACE VISUALIZATION / {dashboardSeason}</span>
                 <strong>PRECISION IN EVERY LAP</strong>
               </div>
             </div>
@@ -663,9 +732,17 @@ function App() {
             </div>
 
             <span className="section-note">
-              {DASHBOARD_SEASON} SEASON DATA · JOLPICA API
+              {latestAvailableRound > 0
+                ? `${dashboardSeason} DATA THROUGH ROUND ${latestAvailableRound} · JOLPICA API`
+                : `${dashboardSeason} DATA · NO COMPLETED ROUNDS`}
             </span>
           </div>
+
+          {latestAvailableRound === 0 && (
+            <EmptyState
+              message={`No race data is available for the ${dashboardSeason} season.`}
+            />
+          )}
 
           <section className="stats-grid">
             <StatCard
@@ -673,6 +750,7 @@ function App() {
               label="Grand Prix"
               value={races.length}
               index="01"
+              season={dashboardSeason}
             />
 
             <StatCard
@@ -680,6 +758,7 @@ function App() {
               label="Drivers"
               value={drivers.length}
               index="02"
+              season={dashboardSeason}
             />
 
             <StatCard
@@ -687,6 +766,7 @@ function App() {
               label="Constructors"
               value={teams.length}
               index="03"
+              season={dashboardSeason}
             />
 
             <StatCard
@@ -694,6 +774,7 @@ function App() {
               label="Driver points"
               value={totalPoints.toLocaleString()}
               index="04"
+              season={dashboardSeason}
             />
           </section>
 
@@ -707,16 +788,16 @@ function App() {
                   <Trophy size={17} />
                 </span>
 
-                <span>DRIVER SPOTLIGHT</span>
+                <span>DRIVER LEADER</span>
                 <span className="leader-rank">P1</span>
               </div>
 
-              <p className="leader-kicker">TOP DRIVER</p>
+              <p className="leader-kicker">CURRENT POINTS LEADER</p>
 
               <h3>{champion?.driver || "—"}</h3>
 
               <p className="leader-team">
-                {champion?.team || `${DASHBOARD_SEASON} season leader`}
+                {champion?.team || `${dashboardSeason} season data`}
               </p>
 
               <div className="leader-score">
@@ -725,7 +806,7 @@ function App() {
               </div>
 
               <div className="leader-bottom">
-                <span>SEASON PERFORMANCE</span>
+                <span>POINTS THROUGH ROUND {latestAvailableRound || "—"}</span>
 
                 <span>
                   {champion?.wins ?? 0} WINS ·
@@ -740,12 +821,12 @@ function App() {
                   <Medal size={17} />
                 </span>
 
-                <span>CONSTRUCTOR SPOTLIGHT</span>
+                <span>CONSTRUCTOR LEADER</span>
                 <span className="leader-rank">P1</span>
               </div>
 
               <p className="leader-kicker">
-                TOP CONSTRUCTOR
+                CURRENT POINTS LEADER
               </p>
 
               <h3>
@@ -753,7 +834,8 @@ function App() {
               </h3>
 
               <p className="leader-team">
-                {DASHBOARD_SEASON} constructor standings
+                {dashboardSeason} standings through Round{" "}
+                {latestAvailableRound || "—"}
               </p>
 
               <div className="leader-score">
@@ -764,7 +846,7 @@ function App() {
               </div>
 
               <div className="leader-bottom">
-                <span>TEAM PERFORMANCE</span>
+                <span>POINTS THROUGH ROUND {latestAvailableRound || "—"}</span>
 
                 <span>
                   {constructorChampion?.wins ?? 0} WINS ·
@@ -778,8 +860,8 @@ function App() {
           <section className="panel" id="championship">
             <SectionHeading
               index="01"
-              title="Driver championship"
-              subtitle={`Top 10 drivers ranked by ${DASHBOARD_SEASON} race-result points`}
+              title="Driver standings"
+              subtitle={`Top 10 drivers by recorded ${dashboardSeason} points through Round ${latestAvailableRound || "—"}`}
             />
 
             <div className="chart-wrap chart-tall">
@@ -922,6 +1004,10 @@ function App() {
               ))}
             </div>
 
+            {drivers.length === 0 && (
+              <EmptyState message="No driver standings are available for this season." />
+            )}
+
             <div className="chart-wrap chart-medium">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart
@@ -1002,8 +1088,16 @@ function App() {
                 <span>SELECT GRAND PRIX</span>
               </div>
 
+              {races.length === 0 && (
+                <EmptyState message="No race rounds are available for this season." />
+              )}
+              {races.length > 0 && raceResults.length === 0 && (
+                <EmptyState message="No classification results are available for this round." />
+              )}
+
               <select
                 value={selectedRound}
+                disabled={races.length === 0}
                 onChange={e => setSelectedRound(e.target.value)}
               >
                 {races.map(race => (
@@ -1130,40 +1224,48 @@ function App() {
                 </thead>
 
                 <tbody>
-                  {raceResults.map(result => (
-                    <tr key={`${result.driver}-${result.round}`}>
-                      <td className="position-cell">
-                        {result.finish_position ?? "—"}
-                      </td>
-
-                      <td>
-                        <strong>{result.driver}</strong>
-                        <small>{result.driver_code}</small>
-                      </td>
-
-                      <td>{result.team}</td>
-
-                      <td>
-                        {result.grid_position ?? "—"}
-                      </td>
-
-                      <td>
-                        <PositionChange
-                          value={result.positions_gained}
-                        />
-                      </td>
-
-                      <td className="points-cell">
-                        {result.points}
-                      </td>
-
-                      <td>
-                        <span className="status-tag">
-                          {result.status}
-                        </span>
+                  {raceResults.length === 0 ? (
+                    <tr>
+                      <td className="empty-table" colSpan={7}>
+                        No classification records are available for this round.
                       </td>
                     </tr>
-                  ))}
+                  ) : (
+                    raceResults.map(result => (
+                      <tr key={`${result.driver}-${result.round}`}>
+                        <td className="position-cell">
+                          {result.finish_position ?? "—"}
+                        </td>
+
+                        <td>
+                          <strong>{result.driver}</strong>
+                          <small>{result.driver_code}</small>
+                        </td>
+
+                        <td>{result.team}</td>
+
+                        <td>
+                          {result.grid_position ?? "—"}
+                        </td>
+
+                        <td>
+                          <PositionChange
+                            value={result.positions_gained}
+                          />
+                        </td>
+
+                        <td className="points-cell">
+                          {result.points}
+                        </td>
+
+                        <td>
+                          <span className="status-tag">
+                            {result.status}
+                          </span>
+                        </td>
+                      </tr>
+                    ))
+                  )}
                 </tbody>
               </table>
             </div>
@@ -1188,7 +1290,7 @@ function App() {
 
                 <p>
                   This experimental model uses {PREDICTION_SEASON} race data,
-                  separate from the {DASHBOARD_SEASON} dashboard dataset.
+                  separate from the {dashboardSeason} dashboard dataset.
                 </p>
               </div>
 
@@ -1377,6 +1479,23 @@ function App() {
                         .join(" · ")}{" "}
                       (model vs baseline MAE).
                     </span>
+                    {backtestAggregate && (
+                      <span
+                        className={`model-verdict ${
+                          backtestAggregate.mae <
+                          backtestAggregate.baseline_mae
+                            ? "model-verdict-positive"
+                            : "model-verdict-warning"
+                        }`}
+                      >
+                      {backtestAggregate.mae < backtestAggregate.baseline_mae
+                        ? "Random Forest outperforms"
+                        : "Random Forest does not outperform"}{" "}
+                      the grid-position baseline across the full rolling
+                      backtest ({backtestAggregate.mae} vs{" "}
+                      {backtestAggregate.baseline_mae} MAE).
+                      </span>
+                    )}
                     <span>{modelInfo.multi_season_backtest.training_policy}</span>
                     <span>{modelInfo.note}</span>
                   </>
@@ -1415,6 +1534,41 @@ function App() {
 
             <div className="simulator-layout">
               <div className="simulator-controls">
+                <label className="field-label">
+                  TYRE COMPOUND SCENARIO
+
+                  <select
+                    value={tyreCompound}
+                    onChange={event =>
+                      handleTyreCompoundChange(event.target.value)
+                    }
+                  >
+                    <option value="Soft">Soft</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                  </select>
+                </label>
+
+                <RangeControl
+                  label="COMPOUND PACE OFFSET VS NEUTRAL BASELINE"
+                  value={compoundPaceOffset}
+                  min={-1}
+                  max={1}
+                  step={0.1}
+                  suffix=" sec / lap"
+                  onChange={setCompoundPaceOffset}
+                />
+
+                <RangeControl
+                  label="COMPOUND WEAR MULTIPLIER"
+                  value={compoundWearMultiplier}
+                  min={0.5}
+                  max={1.5}
+                  step={0.05}
+                  suffix=" x"
+                  onChange={setCompoundWearMultiplier}
+                />
+
                 <RangeControl
                   label="RACE DISTANCE"
                   value={raceLaps}
@@ -1486,11 +1640,18 @@ function App() {
                   suffix=" sec / lap-age step"
                   onChange={setWearRate}
                 />
+
+                <p className="simulator-assumption">
+                  The compound name labels the scenario only. No
+                  compound-specific advantage is assumed because this
+                  project's data has no tyre telemetry. The pace and wear
+                  controls above start neutral and are user-supplied estimates.
+                </p>
               </div>
 
               <div className="simulator-output">
                 <div className="race-time-output">
-                  <span>ESTIMATED TOTAL RACE TIME</span>
+                  <span>ESTIMATED TOTAL RACE TIME · {tyreCompound.toUpperCase()}</span>
 
                   <strong>
                     {strategy.totalMinutes.toFixed(2)}
@@ -1498,8 +1659,8 @@ function App() {
                   </strong>
 
                   <p>
-                    Based on {raceLaps} laps ·
-                    {pitStops} planned stops
+                    {raceLaps} laps · {pitStops} stops ·
+                    {tyreCompound} scenario
                   </p>
                 </div>
 
@@ -1512,6 +1673,11 @@ function App() {
                   <Metric
                     label="Tyre penalty estimate"
                     value={`${strategy.tyrePenalty.toFixed(1)} sec`}
+                  />
+
+                  <Metric
+                    label="Compound pace adjustment"
+                    value={`${strategy.compoundPaceTime > 0 ? "+" : ""}${strategy.compoundPaceTime.toFixed(1)} sec`}
                   />
                 </div>
 
@@ -1535,7 +1701,7 @@ function App() {
             <div className="subheading-row">
               <h3>STRATEGY COMPARISON</h3>
               <span>
-                ESTIMATED TOTAL TIME / MINUTES
+                TOTAL TIME / MINUTES · DELTA VS {pitStops}-STOP PLAN
               </span>
             </div>
 
@@ -1592,14 +1758,31 @@ function App() {
               </ResponsiveContainer>
             </div>
 
+            <div className="strategy-delta-list">
+              {strategyComparisons.map(comparison => (
+                <div
+                  key={comparison.stops}
+                  className={`strategy-delta-row${comparison.stops === pitStops ? " selected" : ""}`}
+                >
+                  <span>{comparison.strategy}</span>
+                  <strong>{comparison.totalMinutes.toFixed(2)} min</strong>
+                  <small>
+                    {comparison.deltaSeconds === 0
+                      ? "Selected plan"
+                      : `${comparison.deltaSeconds > 0 ? "+" : ""}${comparison.deltaSeconds.toFixed(1)} sec vs selected`}
+                  </small>
+                </div>
+              ))}
+            </div>
+
             <p className="limitation-note">
               <strong>SIMULATION LIMITATION</strong>
-              Educational model only. It assumes evenly
-              distributed stints and simplified tyre wear.
-              It excludes fuel load, traffic, weather,
-              safety cars, tyre compounds, driver pace and
-              actual team telemetry. Results are estimates,
-              not real race strategy recommendations.
+              Estimates use evenly distributed stints, a linear lap-age
+              degradation penalty, fixed pit loss, and the editable compound
+              assumptions shown above. The datasets contain no tyre-stint
+              telemetry. Fuel, traffic, weather, safety cars, tyre temperature,
+              driver pace and team tactics are excluded. Results are simulated,
+              not actual race results or strategy recommendations.
             </p>
           </section>
 
@@ -1608,7 +1791,7 @@ function App() {
             <SectionHeading
               index="04"
               title="Constructor standings"
-              subtitle={`${DASHBOARD_SEASON} team performance leaderboard`}
+              subtitle={`${dashboardSeason} team points through Round ${latestAvailableRound || "—"}`}
             />
 
             <DataTable
@@ -1667,18 +1850,19 @@ function App() {
               <strong>ABOUT THIS DATASET</strong>
 
               <p>
-                This dashboard analyses historical {DASHBOARD_SEASON}{" "}
+                This dashboard analyses historical {dashboardSeason}{" "}
                 Formula 1 race-result data collected from
                 the Jolpica API. It includes driver and
                 constructor standings, race classifications,
                 grid-to-finish position changes and an
                 assumption-based pit-stop simulator.
-                Live telemetry and real-time race updates
-                are not currently provided.
+                Standings reflect records through Round{" "}
+                {latestAvailableRound || "—"} and may be provisional.
+                Live telemetry and real-time race updates are not provided.
               </p>
             </div>
 
-            <span className="source-year">{DASHBOARD_SEASON}</span>
+            <span className="source-year">{dashboardSeason}</span>
           </section>
 
           {/* FOOTER */}
@@ -1688,7 +1872,7 @@ function App() {
             </div>
 
             <span>
-              HISTORICAL FORMULA 1 ANALYTICS · {DASHBOARD_SEASON} SEASON
+              HISTORICAL FORMULA 1 ANALYTICS · {dashboardSeason} SEASON
             </span>
 
             <a href="#overview">
@@ -1708,12 +1892,14 @@ function StatCard({
   icon,
   label,
   value,
-  index
+  index,
+  season
 }: {
   icon: React.ReactNode;
   label: string;
   value: string | number;
   index: string;
+  season: number;
 }) {
   return (
     <div className="stat-card">
@@ -1729,7 +1915,7 @@ function StatCard({
 
       <div className="stat-bottom">
         <span className="stat-accent" />
-        <span>{DASHBOARD_SEASON} SEASON</span>
+        <span>{season} SEASON</span>
       </div>
     </div>
   );
@@ -1772,6 +1958,14 @@ function Metric({
       <p>{label}</p>
       <strong>{value}</strong>
     </div>
+  );
+}
+
+function EmptyState({ message }: { message: string }) {
+  return (
+    <p className="empty-state" role="status">
+      {message}
+    </p>
   );
 }
 
@@ -1824,21 +2018,29 @@ function DataTable({
         </thead>
 
         <tbody>
-          {rows.map((row, index) => (
-            <tr key={index}>
-              {row.map((cell, cellIndex) => (
-                <td key={cellIndex}>
-                  {cellIndex === 0 ? (
-                    <span className="rank-number">
-                      {String(cell).padStart(2, "0")}
-                    </span>
-                  ) : (
-                    cell
-                  )}
-                </td>
-              ))}
+          {rows.length === 0 ? (
+            <tr>
+              <td className="empty-table" colSpan={headers.length}>
+                No records available for the selected season.
+              </td>
             </tr>
-          ))}
+          ) : (
+            rows.map((row, index) => (
+              <tr key={index}>
+                {row.map((cell, cellIndex) => (
+                  <td key={cellIndex}>
+                    {cellIndex === 0 ? (
+                      <span className="rank-number">
+                        {String(cell).padStart(2, "0")}
+                      </span>
+                    ) : (
+                      cell
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))
+          )}
         </tbody>
       </table>
     </div>
